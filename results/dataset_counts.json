@@ -1,0 +1,98 @@
+{
+ "trace_sha256": "9d265eae69a31cae203848bea936f018148eed7ca8bf56050c5abe96da0b4e6b",
+ "sessions_in_trace": 2676,
+ "sessions_kept": 2660,
+ "before_cleaning": {
+  "sessions_with_a_pause": 2250,
+  "pauses": 137115,
+  "users": 36,
+  "users_with_200_or_more": 29,
+  "smallest_user": 3,
+  "largest_user_share": 0.2577,
+  "negative_set_to_zero": 17,
+  "long_rate_5s": 0.257,
+  "long_rate_10s": 0.2206,
+  "long_rate_30s": 0.1687,
+  "median_s": 0.167,
+  "p75_s": 5.594,
+  "p90_s": 106.206,
+  "after_no_tool": {
+   "pauses": 16818,
+   "long_rate_5s": 0.925
+  },
+  "after_tool": {
+   "pauses": 120297,
+   "long_rate_5s": 0.1636
+  }
+ },
+ "dropped_repeated_round_index": {
+  "sessions": 16,
+  "pauses": 686,
+  "users": {
+   "user_e761fff2": {
+    "pauses_before": 7452,
+    "dropped": 686
+   }
+  }
+ },
+ "copies": {
+  "rows_not_counted": 8728,
+  "events_with_copies": 5689,
+  "events_whose_copies_differ_in_length": 50,
+  "events_whose_copies_differ_in_label": 23,
+  "sessions_with_a_copy": 90,
+  "sessions_with_only_copies": 11,
+  "largest_share_lost_by_one_user": 0.2756
+ },
+ "users_sharing_events": 0,
+ "after_cleaning": {
+  "sessions_with_a_pause": 2247,
+  "pauses": 127701,
+  "users": 36,
+  "users_with_200_or_more": 29,
+  "smallest_user": 3,
+  "largest_user_share": 0.2511,
+  "negative_set_to_zero": 17,
+  "long_rate_5s": 0.2532,
+  "long_rate_10s": 0.2167,
+  "long_rate_30s": 0.1664,
+  "median_s": 0.162,
+  "p75_s": 5.244,
+  "p90_s": 103.604,
+  "after_no_tool": {
+   "pauses": 15715,
+   "long_rate_5s": 0.925
+  },
+  "after_tool": {
+   "pauses": 111986,
+   "long_rate_5s": 0.1589
+  }
+ },
+ "folds": [
+  {
+   "fold": 0,
+   "users": 7,
+   "pauses": 39530
+  },
+  {
+   "fold": 1,
+   "users": 7,
+   "pauses": 31794
+  },
+  {
+   "fold": 2,
+   "users": 7,
+   "pauses": 23820
+  },
+  {
+   "fold": 3,
+   "users": 7,
+   "pauses": 17238
+  },
+  {
+   "fold": 4,
+   "users": 8,
+   "pauses": 15319
+  }
+ ]
+}
