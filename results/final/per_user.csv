@@ -1,0 +1,2605 @@
+model,part,user,pr_auc
+0 tool or not,all,user_0596f8fb,0.579841
+0 tool or not,all,user_14b3ad03,0.493573
+0 tool or not,all,user_1d4f7b9c,0.645555
+0 tool or not,all,user_204453b8,0.38766
+0 tool or not,all,user_232d59a5,0.416667
+0 tool or not,all,user_28a23203,0.454679
+0 tool or not,all,user_302ef0b1,0.30798
+0 tool or not,all,user_323bb370,0.677719
+0 tool or not,all,user_3f1f317e,0.579292
+0 tool or not,all,user_42ea2bc5,0.806833
+0 tool or not,all,user_4f6150da,0.611936
+0 tool or not,all,user_5aef0aa1,0.722379
+0 tool or not,all,user_713b9ad6,0.497695
+0 tool or not,all,user_8564fcca,0.539741
+0 tool or not,all,user_8f0d1c58,0.689223
+0 tool or not,all,user_945bd434,0.287774
+0 tool or not,all,user_95bac259,0.590698
+0 tool or not,all,user_98c35388,0.541608
+0 tool or not,all,user_9be6c295,0.485612
+0 tool or not,all,user_a11b5273,0.394322
+0 tool or not,all,user_a442b9c8,0.277021
+0 tool or not,all,user_b23004fb,0.66615
+0 tool or not,all,user_b87fa13e,0.628433
+0 tool or not,all,user_b8c64253,0.551873
+0 tool or not,all,user_c70e0b0e,0.602202
+0 tool or not,all,user_d317b646,0.584798
+0 tool or not,all,user_e761fff2,0.465371
+0 tool or not,all,user_ec128d0d,0.609969
+0 tool or not,all,user_ed2c7c76,0.798332
+0 tool or not,after_tool,user_0596f8fb,0.13198
+0 tool or not,after_tool,user_14b3ad03,0.141509
+0 tool or not,after_tool,user_1d4f7b9c,0.130651
+0 tool or not,after_tool,user_204453b8,0.174107
+0 tool or not,after_tool,user_232d59a5,0.086957
+0 tool or not,after_tool,user_28a23203,0.233161
+0 tool or not,after_tool,user_302ef0b1,0.086694
+0 tool or not,after_tool,user_323bb370,0.173337
+0 tool or not,after_tool,user_3f1f317e,0.363279
+0 tool or not,after_tool,user_42ea2bc5,0.060976
+0 tool or not,after_tool,user_4f6150da,0.119331
+0 tool or not,after_tool,user_5aef0aa1,0.277542
+0 tool or not,after_tool,user_713b9ad6,0.30993
+0 tool or not,after_tool,user_8564fcca,0.204893
+0 tool or not,after_tool,user_8f0d1c58,0.079208
+0 tool or not,after_tool,user_945bd434,0.129032
+0 tool or not,after_tool,user_95bac259,0.159464
+0 tool or not,after_tool,user_98c35388,0.442724
+0 tool or not,after_tool,user_9be6c295,0.170292
+0 tool or not,after_tool,user_a11b5273,0.125515
+0 tool or not,after_tool,user_a442b9c8,0.129673
+0 tool or not,after_tool,user_b23004fb,0.161388
+0 tool or not,after_tool,user_b87fa13e,0.309316
+0 tool or not,after_tool,user_b8c64253,0.16051
+0 tool or not,after_tool,user_c70e0b0e,0.475983
+0 tool or not,after_tool,user_d317b646,0.45
+0 tool or not,after_tool,user_e761fff2,0.137114
+0 tool or not,after_tool,user_ec128d0d,0.229645
+0 tool or not,after_tool,user_ed2c7c76,0.149283
+0 tool or not,after_no_tool,user_0596f8fb,0.928571
+0 tool or not,after_no_tool,user_14b3ad03,0.969231
+0 tool or not,after_no_tool,user_1d4f7b9c,0.765354
+0 tool or not,after_no_tool,user_204453b8,0.896552
+0 tool or not,after_no_tool,user_232d59a5,1.0
+0 tool or not,after_no_tool,user_28a23203,1.0
+0 tool or not,after_no_tool,user_302ef0b1,0.898922
+0 tool or not,after_no_tool,user_323bb370,0.918886
+0 tool or not,after_no_tool,user_3f1f317e,0.992337
+0 tool or not,after_no_tool,user_42ea2bc5,0.921739
+0 tool or not,after_no_tool,user_4f6150da,0.991228
+0 tool or not,after_no_tool,user_5aef0aa1,0.981944
+0 tool or not,after_no_tool,user_713b9ad6,0.995392
+0 tool or not,after_no_tool,user_8564fcca,0.933333
+0 tool or not,after_no_tool,user_8f0d1c58,1.0
+0 tool or not,after_no_tool,user_945bd434,0.818182
+0 tool or not,after_no_tool,user_95bac259,0.986547
+0 tool or not,after_no_tool,user_98c35388,0.670588
+0 tool or not,after_no_tool,user_9be6c295,0.939436
+0 tool or not,after_no_tool,user_a11b5273,0.934694
+0 tool or not,after_no_tool,user_a442b9c8,0.896552
+0 tool or not,after_no_tool,user_b23004fb,0.977702
+0 tool or not,after_no_tool,user_b87fa13e,0.919765
+0 tool or not,after_no_tool,user_b8c64253,0.968421
+0 tool or not,after_no_tool,user_c70e0b0e,1.0
+0 tool or not,after_no_tool,user_d317b646,0.962963
+0 tool or not,after_no_tool,user_e761fff2,0.933594
+0 tool or not,after_no_tool,user_ec128d0d,0.955056
+0 tool or not,after_no_tool,user_ed2c7c76,0.942286
+0 tool or not,first_50,user_0596f8fb,0.588571
+0 tool or not,first_50,user_14b3ad03,0.872269
+0 tool or not,first_50,user_1d4f7b9c,0.3
+0 tool or not,first_50,user_204453b8,0.83
+0 tool or not,first_50,user_28a23203,0.593846
+0 tool or not,first_50,user_302ef0b1,0.714444
+0 tool or not,first_50,user_323bb370,0.08
+0 tool or not,first_50,user_3f1f317e,0.533333
+0 tool or not,first_50,user_42ea2bc5,0.906667
+0 tool or not,first_50,user_4f6150da,0.917143
+0 tool or not,first_50,user_5aef0aa1,0.701605
+0 tool or not,first_50,user_713b9ad6,0.588571
+0 tool or not,first_50,user_8564fcca,0.02
+0 tool or not,first_50,user_8f0d1c58,0.635556
+0 tool or not,first_50,user_945bd434,0.262857
+0 tool or not,first_50,user_95bac259,0.346667
+0 tool or not,first_50,user_98c35388,0.557037
+0 tool or not,first_50,user_a11b5273,0.12
+0 tool or not,first_50,user_a442b9c8,0.28
+0 tool or not,first_50,user_b23004fb,0.923636
+0 tool or not,first_50,user_b87fa13e,0.08
+0 tool or not,first_50,user_b8c64253,0.537143
+0 tool or not,first_50,user_c70e0b0e,0.48
+0 tool or not,first_50,user_d317b646,0.53
+0 tool or not,first_50,user_ec128d0d,0.766667
+0 tool or not,first_50,user_ed2c7c76,0.12
+0 tool or not,50_to_200,user_0596f8fb,0.502381
+0 tool or not,50_to_200,user_14b3ad03,0.385806
+0 tool or not,50_to_200,user_1d4f7b9c,0.213333
+0 tool or not,50_to_200,user_204453b8,0.27619
+0 tool or not,50_to_200,user_232d59a5,0.582222
+0 tool or not,50_to_200,user_28a23203,0.44
+0 tool or not,50_to_200,user_302ef0b1,0.664746
+0 tool or not,50_to_200,user_323bb370,0.046667
+0 tool or not,50_to_200,user_3f1f317e,0.670566
+0 tool or not,50_to_200,user_42ea2bc5,0.883876
+0 tool or not,50_to_200,user_4f6150da,0.965766
+0 tool or not,50_to_200,user_5aef0aa1,0.771536
+0 tool or not,50_to_200,user_713b9ad6,0.232258
+0 tool or not,50_to_200,user_8564fcca,0.387302
+0 tool or not,50_to_200,user_8f0d1c58,0.806061
+0 tool or not,50_to_200,user_945bd434,0.243333
+0 tool or not,50_to_200,user_95bac259,0.437628
+0 tool or not,50_to_200,user_98c35388,0.550864
+0 tool or not,50_to_200,user_a11b5273,0.073333
+0 tool or not,50_to_200,user_a442b9c8,0.41
+0 tool or not,50_to_200,user_b23004fb,0.83
+0 tool or not,50_to_200,user_b87fa13e,0.505306
+0 tool or not,50_to_200,user_b8c64253,0.653333
+0 tool or not,50_to_200,user_c70e0b0e,0.629593
+0 tool or not,50_to_200,user_d317b646,0.317647
+0 tool or not,50_to_200,user_e761fff2,0.033333
+0 tool or not,50_to_200,user_ec128d0d,0.728485
+0 tool or not,50_to_200,user_ed2c7c76,0.373636
+0 tool or not,200_to_1000,user_0596f8fb,0.82
+0 tool or not,200_to_1000,user_14b3ad03,0.429149
+0 tool or not,200_to_1000,user_1d4f7b9c,0.65462
+0 tool or not,200_to_1000,user_204453b8,0.323517
+0 tool or not,200_to_1000,user_232d59a5,0.463095
+0 tool or not,200_to_1000,user_28a23203,0.619048
+0 tool or not,200_to_1000,user_302ef0b1,0.286171
+0 tool or not,200_to_1000,user_323bb370,0.582048
+0 tool or not,200_to_1000,user_3f1f317e,0.697446
+0 tool or not,200_to_1000,user_42ea2bc5,0.784513
+0 tool or not,200_to_1000,user_4f6150da,0.544479
+0 tool or not,200_to_1000,user_5aef0aa1,0.73883
+0 tool or not,200_to_1000,user_713b9ad6,0.530763
+0 tool or not,200_to_1000,user_8564fcca,0.668831
+0 tool or not,200_to_1000,user_8f0d1c58,0.613636
+0 tool or not,200_to_1000,user_945bd434,0.445455
+0 tool or not,200_to_1000,user_95bac259,0.672193
+0 tool or not,200_to_1000,user_98c35388,0.537468
+0 tool or not,200_to_1000,user_9be6c295,0.03375
+0 tool or not,200_to_1000,user_a11b5273,0.348235
+0 tool or not,200_to_1000,user_a442b9c8,0.290665
+0 tool or not,200_to_1000,user_b23004fb,0.748581
+0 tool or not,200_to_1000,user_b87fa13e,0.630671
+0 tool or not,200_to_1000,user_b8c64253,0.538707
+0 tool or not,200_to_1000,user_c70e0b0e,0.632941
+0 tool or not,200_to_1000,user_d317b646,0.597005
+0 tool or not,200_to_1000,user_e761fff2,0.32371
+0 tool or not,200_to_1000,user_ec128d0d,0.622317
+0 tool or not,200_to_1000,user_ed2c7c76,0.612931
+0 tool or not,over_1000,user_1d4f7b9c,0.663201
+0 tool or not,over_1000,user_302ef0b1,0.305023
+0 tool or not,over_1000,user_323bb370,0.685602
+0 tool or not,over_1000,user_3f1f317e,0.559053
+0 tool or not,over_1000,user_4f6150da,0.594886
+0 tool or not,over_1000,user_5aef0aa1,0.716118
+0 tool or not,over_1000,user_713b9ad6,0.496975
+0 tool or not,over_1000,user_95bac259,0.558775
+0 tool or not,over_1000,user_9be6c295,0.49311
+0 tool or not,over_1000,user_a11b5273,0.418152
+0 tool or not,over_1000,user_a442b9c8,0.259711
+0 tool or not,over_1000,user_b23004fb,0.64101
+0 tool or not,over_1000,user_b87fa13e,0.64378
+0 tool or not,over_1000,user_d317b646,0.771731
+0 tool or not,over_1000,user_e761fff2,0.515989
+0 tool or not,over_1000,user_ed2c7c76,0.819314
+1 local table,all,user_0596f8fb,0.213638
+1 local table,all,user_14b3ad03,0.202338
+1 local table,all,user_1d4f7b9c,0.661006
+1 local table,all,user_204453b8,0.209866
+1 local table,all,user_232d59a5,0.366937
+1 local table,all,user_28a23203,0.234974
+1 local table,all,user_302ef0b1,0.396693
+1 local table,all,user_323bb370,0.773362
+1 local table,all,user_3f1f317e,0.797844
+1 local table,all,user_42ea2bc5,0.633062
+1 local table,all,user_4f6150da,0.686183
+1 local table,all,user_5aef0aa1,0.804553
+1 local table,all,user_713b9ad6,0.760172
+1 local table,all,user_8564fcca,0.476708
+1 local table,all,user_8f0d1c58,0.193117
+1 local table,all,user_945bd434,0.150691
+1 local table,all,user_95bac259,0.571195
+1 local table,all,user_98c35388,0.477898
+1 local table,all,user_9be6c295,0.739107
+1 local table,all,user_a11b5273,0.402107
+1 local table,all,user_a442b9c8,0.283777
+1 local table,all,user_b23004fb,0.769461
+1 local table,all,user_b87fa13e,0.699072
+1 local table,all,user_b8c64253,0.338267
+1 local table,all,user_c70e0b0e,0.464044
+1 local table,all,user_d317b646,0.651608
+1 local table,all,user_e761fff2,0.625566
+1 local table,all,user_ec128d0d,0.484663
+1 local table,all,user_ed2c7c76,0.855722
+1 local table,after_tool,user_0596f8fb,0.11513
+1 local table,after_tool,user_14b3ad03,0.160004
+1 local table,after_tool,user_1d4f7b9c,0.206899
+1 local table,after_tool,user_204453b8,0.186594
+1 local table,after_tool,user_232d59a5,0.367829
+1 local table,after_tool,user_28a23203,0.189578
+1 local table,after_tool,user_302ef0b1,0.144864
+1 local table,after_tool,user_323bb370,0.246113
+1 local table,after_tool,user_3f1f317e,0.698087
+1 local table,after_tool,user_42ea2bc5,0.073549
+1 local table,after_tool,user_4f6150da,0.196553
+1 local table,after_tool,user_5aef0aa1,0.341537
+1 local table,after_tool,user_713b9ad6,0.652767
+1 local table,after_tool,user_8564fcca,0.341856
+1 local table,after_tool,user_8f0d1c58,0.074289
+1 local table,after_tool,user_945bd434,0.127106
+1 local table,after_tool,user_95bac259,0.223983
+1 local table,after_tool,user_98c35388,0.443738
+1 local table,after_tool,user_9be6c295,0.485206
+1 local table,after_tool,user_a11b5273,0.182097
+1 local table,after_tool,user_a442b9c8,0.280457
+1 local table,after_tool,user_b23004fb,0.321555
+1 local table,after_tool,user_b87fa13e,0.433329
+1 local table,after_tool,user_b8c64253,0.242984
+1 local table,after_tool,user_c70e0b0e,0.433992
+1 local table,after_tool,user_d317b646,0.618133
+1 local table,after_tool,user_e761fff2,0.266469
+1 local table,after_tool,user_ec128d0d,0.380537
+1 local table,after_tool,user_ed2c7c76,0.190369
+1 local table,after_no_tool,user_0596f8fb,0.964286
+1 local table,after_no_tool,user_14b3ad03,0.986884
+1 local table,after_no_tool,user_1d4f7b9c,0.740566
+1 local table,after_no_tool,user_204453b8,0.867191
+1 local table,after_no_tool,user_232d59a5,1.0
+1 local table,after_no_tool,user_28a23203,1.0
+1 local table,after_no_tool,user_302ef0b1,0.885618
+1 local table,after_no_tool,user_323bb370,0.920024
+1 local table,after_no_tool,user_3f1f317e,0.986074
+1 local table,after_no_tool,user_42ea2bc5,0.850784
+1 local table,after_no_tool,user_4f6150da,0.979224
+1 local table,after_no_tool,user_5aef0aa1,0.970517
+1 local table,after_no_tool,user_713b9ad6,0.991934
+1 local table,after_no_tool,user_8564fcca,0.977598
+1 local table,after_no_tool,user_8f0d1c58,1.0
+1 local table,after_no_tool,user_945bd434,0.715953
+1 local table,after_no_tool,user_95bac259,0.968896
+1 local table,after_no_tool,user_98c35388,0.63013
+1 local table,after_no_tool,user_9be6c295,0.940666
+1 local table,after_no_tool,user_a11b5273,0.912696
+1 local table,after_no_tool,user_a442b9c8,0.921375
+1 local table,after_no_tool,user_b23004fb,0.955144
+1 local table,after_no_tool,user_b87fa13e,0.889967
+1 local table,after_no_tool,user_b8c64253,0.968776
+1 local table,after_no_tool,user_c70e0b0e,1.0
+1 local table,after_no_tool,user_d317b646,0.97301
+1 local table,after_no_tool,user_e761fff2,0.974763
+1 local table,after_no_tool,user_ec128d0d,0.906598
+1 local table,after_no_tool,user_ed2c7c76,0.949147
+1 local table,first_50,user_0596f8fb,0.28
+1 local table,first_50,user_14b3ad03,0.72
+1 local table,first_50,user_1d4f7b9c,0.3
+1 local table,first_50,user_204453b8,0.32
+1 local table,first_50,user_28a23203,0.52
+1 local table,first_50,user_302ef0b1,0.12
+1 local table,first_50,user_323bb370,0.08
+1 local table,first_50,user_3f1f317e,0.3
+1 local table,first_50,user_42ea2bc5,0.3
+1 local table,first_50,user_4f6150da,0.42
+1 local table,first_50,user_5aef0aa1,0.46
+1 local table,first_50,user_713b9ad6,0.28
+1 local table,first_50,user_8564fcca,0.02
+1 local table,first_50,user_8f0d1c58,0.18
+1 local table,first_50,user_945bd434,0.14
+1 local table,first_50,user_95bac259,0.3
+1 local table,first_50,user_98c35388,0.54
+1 local table,first_50,user_a11b5273,0.12
+1 local table,first_50,user_a442b9c8,0.2
+1 local table,first_50,user_b23004fb,0.44
+1 local table,first_50,user_b87fa13e,0.08
+1 local table,first_50,user_b8c64253,0.28
+1 local table,first_50,user_c70e0b0e,0.48
+1 local table,first_50,user_d317b646,0.5
+1 local table,first_50,user_ec128d0d,0.3
+1 local table,first_50,user_ed2c7c76,0.12
+1 local table,50_to_200,user_0596f8fb,0.169039
+1 local table,50_to_200,user_14b3ad03,0.170586
+1 local table,50_to_200,user_1d4f7b9c,0.256094
+1 local table,50_to_200,user_204453b8,0.181254
+1 local table,50_to_200,user_232d59a5,0.246054
+1 local table,50_to_200,user_28a23203,0.165157
+1 local table,50_to_200,user_302ef0b1,0.149368
+1 local table,50_to_200,user_323bb370,0.039387
+1 local table,50_to_200,user_3f1f317e,0.339583
+1 local table,50_to_200,user_42ea2bc5,0.322155
+1 local table,50_to_200,user_4f6150da,0.46742
+1 local table,50_to_200,user_5aef0aa1,0.565434
+1 local table,50_to_200,user_713b9ad6,0.219184
+1 local table,50_to_200,user_8564fcca,0.245571
+1 local table,50_to_200,user_8f0d1c58,0.181536
+1 local table,50_to_200,user_945bd434,0.163245
+1 local table,50_to_200,user_95bac259,0.28984
+1 local table,50_to_200,user_98c35388,0.546908
+1 local table,50_to_200,user_a11b5273,0.104968
+1 local table,50_to_200,user_a442b9c8,0.215444
+1 local table,50_to_200,user_b23004fb,0.302622
+1 local table,50_to_200,user_b87fa13e,0.362847
+1 local table,50_to_200,user_b8c64253,0.283358
+1 local table,50_to_200,user_c70e0b0e,0.484228
+1 local table,50_to_200,user_d317b646,0.233519
+1 local table,50_to_200,user_e761fff2,0.045732
+1 local table,50_to_200,user_ec128d0d,0.175286
+1 local table,50_to_200,user_ed2c7c76,0.33525
+1 local table,200_to_1000,user_0596f8fb,0.629822
+1 local table,200_to_1000,user_14b3ad03,0.202563
+1 local table,200_to_1000,user_1d4f7b9c,0.204969
+1 local table,200_to_1000,user_204453b8,0.215924
+1 local table,200_to_1000,user_232d59a5,0.405146
+1 local table,200_to_1000,user_28a23203,0.420635
+1 local table,200_to_1000,user_302ef0b1,0.176396
+1 local table,200_to_1000,user_323bb370,0.432933
+1 local table,200_to_1000,user_3f1f317e,0.878425
+1 local table,200_to_1000,user_42ea2bc5,0.702524
+1 local table,200_to_1000,user_4f6150da,0.641819
+1 local table,200_to_1000,user_5aef0aa1,0.762171
+1 local table,200_to_1000,user_713b9ad6,0.727514
+1 local table,200_to_1000,user_8564fcca,0.493307
+1 local table,200_to_1000,user_8f0d1c58,0.44095
+1 local table,200_to_1000,user_945bd434,0.146203
+1 local table,200_to_1000,user_95bac259,0.498253
+1 local table,200_to_1000,user_98c35388,0.452228
+1 local table,200_to_1000,user_9be6c295,0.047867
+1 local table,200_to_1000,user_a11b5273,0.428262
+1 local table,200_to_1000,user_a442b9c8,0.249686
+1 local table,200_to_1000,user_b23004fb,0.696632
+1 local table,200_to_1000,user_b87fa13e,0.591675
+1 local table,200_to_1000,user_b8c64253,0.342277
+1 local table,200_to_1000,user_c70e0b0e,0.437879
+1 local table,200_to_1000,user_d317b646,0.638427
+1 local table,200_to_1000,user_e761fff2,0.352492
+1 local table,200_to_1000,user_ec128d0d,0.512564
+1 local table,200_to_1000,user_ed2c7c76,0.541583
+1 local table,over_1000,user_1d4f7b9c,0.703353
+1 local table,over_1000,user_302ef0b1,0.40712
+1 local table,over_1000,user_323bb370,0.792142
+1 local table,over_1000,user_3f1f317e,0.714675
+1 local table,over_1000,user_4f6150da,0.702906
+1 local table,over_1000,user_5aef0aa1,0.828711
+1 local table,over_1000,user_713b9ad6,0.794571
+1 local table,over_1000,user_95bac259,0.678763
+1 local table,over_1000,user_9be6c295,0.74074
+1 local table,over_1000,user_a11b5273,0.440294
+1 local table,over_1000,user_a442b9c8,0.306756
+1 local table,over_1000,user_b23004fb,0.819718
+1 local table,over_1000,user_b87fa13e,0.753496
+1 local table,over_1000,user_d317b646,0.793066
+1 local table,over_1000,user_e761fff2,0.677177
+1 local table,over_1000,user_ed2c7c76,0.87136
+2 tool table,all,user_0596f8fb,0.672036
+2 tool table,all,user_14b3ad03,0.688917
+2 tool table,all,user_1d4f7b9c,0.715237
+2 tool table,all,user_204453b8,0.535053
+2 tool table,all,user_232d59a5,0.583381
+2 tool table,all,user_28a23203,0.960044
+2 tool table,all,user_302ef0b1,0.374064
+2 tool table,all,user_323bb370,0.747558
+2 tool table,all,user_3f1f317e,0.869586
+2 tool table,all,user_42ea2bc5,0.824329
+2 tool table,all,user_4f6150da,0.753546
+2 tool table,all,user_5aef0aa1,0.782277
+2 tool table,all,user_713b9ad6,0.599155
+2 tool table,all,user_8564fcca,0.69097
+2 tool table,all,user_8f0d1c58,0.809627
+2 tool table,all,user_945bd434,0.644245
+2 tool table,all,user_95bac259,0.765579
+2 tool table,all,user_98c35388,0.610193
+2 tool table,all,user_9be6c295,0.673254
+2 tool table,all,user_a11b5273,0.522257
+2 tool table,all,user_a442b9c8,0.520648
+2 tool table,all,user_b23004fb,0.81197
+2 tool table,all,user_b87fa13e,0.732509
+2 tool table,all,user_b8c64253,0.79646
+2 tool table,all,user_c70e0b0e,0.730592
+2 tool table,all,user_d317b646,0.649985
+2 tool table,all,user_e761fff2,0.644277
+2 tool table,all,user_ec128d0d,0.786755
+2 tool table,all,user_ed2c7c76,0.831456
+2 tool table,after_tool,user_0596f8fb,0.33951
+2 tool table,after_tool,user_14b3ad03,0.410149
+2 tool table,after_tool,user_1d4f7b9c,0.431763
+2 tool table,after_tool,user_204453b8,0.378336
+2 tool table,after_tool,user_232d59a5,0.313763
+2 tool table,after_tool,user_28a23203,0.933354
+2 tool table,after_tool,user_302ef0b1,0.154316
+2 tool table,after_tool,user_323bb370,0.309038
+2 tool table,after_tool,user_3f1f317e,0.79356
+2 tool table,after_tool,user_42ea2bc5,0.118397
+2 tool table,after_tool,user_4f6150da,0.413144
+2 tool table,after_tool,user_5aef0aa1,0.372118
+2 tool table,after_tool,user_713b9ad6,0.407428
+2 tool table,after_tool,user_8564fcca,0.38149
+2 tool table,after_tool,user_8f0d1c58,0.330772
+2 tool table,after_tool,user_945bd434,0.596951
+2 tool table,after_tool,user_95bac259,0.457515
+2 tool table,after_tool,user_98c35388,0.543304
+2 tool table,after_tool,user_9be6c295,0.436387
+2 tool table,after_tool,user_a11b5273,0.293151
+2 tool table,after_tool,user_a442b9c8,0.403162
+2 tool table,after_tool,user_b23004fb,0.438169
+2 tool table,after_tool,user_b87fa13e,0.47549
+2 tool table,after_tool,user_b8c64253,0.576291
+2 tool table,after_tool,user_c70e0b0e,0.631043
+2 tool table,after_tool,user_d317b646,0.507795
+2 tool table,after_tool,user_e761fff2,0.383952
+2 tool table,after_tool,user_ec128d0d,0.547722
+2 tool table,after_tool,user_ed2c7c76,0.248029
+2 tool table,after_no_tool,user_0596f8fb,0.928571
+2 tool table,after_no_tool,user_14b3ad03,0.969231
+2 tool table,after_no_tool,user_1d4f7b9c,0.765354
+2 tool table,after_no_tool,user_204453b8,0.896552
+2 tool table,after_no_tool,user_232d59a5,1.0
+2 tool table,after_no_tool,user_28a23203,1.0
+2 tool table,after_no_tool,user_302ef0b1,0.898922
+2 tool table,after_no_tool,user_323bb370,0.918886
+2 tool table,after_no_tool,user_3f1f317e,0.992337
+2 tool table,after_no_tool,user_42ea2bc5,0.921739
+2 tool table,after_no_tool,user_4f6150da,0.991228
+2 tool table,after_no_tool,user_5aef0aa1,0.981944
+2 tool table,after_no_tool,user_713b9ad6,0.995392
+2 tool table,after_no_tool,user_8564fcca,0.933333
+2 tool table,after_no_tool,user_8f0d1c58,1.0
+2 tool table,after_no_tool,user_945bd434,0.818182
+2 tool table,after_no_tool,user_95bac259,0.986547
+2 tool table,after_no_tool,user_98c35388,0.670588
+2 tool table,after_no_tool,user_9be6c295,0.939436
+2 tool table,after_no_tool,user_a11b5273,0.934694
+2 tool table,after_no_tool,user_a442b9c8,0.896552
+2 tool table,after_no_tool,user_b23004fb,0.977702
+2 tool table,after_no_tool,user_b87fa13e,0.919765
+2 tool table,after_no_tool,user_b8c64253,0.968421
+2 tool table,after_no_tool,user_c70e0b0e,1.0
+2 tool table,after_no_tool,user_d317b646,0.962963
+2 tool table,after_no_tool,user_e761fff2,0.933594
+2 tool table,after_no_tool,user_ec128d0d,0.955056
+2 tool table,after_no_tool,user_ed2c7c76,0.942286
+2 tool table,first_50,user_0596f8fb,0.822394
+2 tool table,first_50,user_14b3ad03,0.930198
+2 tool table,first_50,user_1d4f7b9c,0.468395
+2 tool table,first_50,user_204453b8,0.835106
+2 tool table,first_50,user_28a23203,0.916575
+2 tool table,first_50,user_302ef0b1,0.719444
+2 tool table,first_50,user_323bb370,0.77
+2 tool table,first_50,user_3f1f317e,0.587311
+2 tool table,first_50,user_42ea2bc5,0.920721
+2 tool table,first_50,user_4f6150da,0.978022
+2 tool table,first_50,user_5aef0aa1,0.85139
+2 tool table,first_50,user_713b9ad6,0.643512
+2 tool table,first_50,user_8564fcca,0.071429
+2 tool table,first_50,user_8f0d1c58,0.902778
+2 tool table,first_50,user_945bd434,0.505291
+2 tool table,first_50,user_95bac259,0.386984
+2 tool table,first_50,user_98c35388,0.700397
+2 tool table,first_50,user_a11b5273,0.433333
+2 tool table,first_50,user_a442b9c8,0.541379
+2 tool table,first_50,user_b23004fb,0.935065
+2 tool table,first_50,user_b87fa13e,0.100765
+2 tool table,first_50,user_b8c64253,0.771429
+2 tool table,first_50,user_c70e0b0e,0.753024
+2 tool table,first_50,user_d317b646,0.612793
+2 tool table,first_50,user_ec128d0d,0.809524
+2 tool table,first_50,user_ed2c7c76,0.742375
+2 tool table,50_to_200,user_0596f8fb,0.541962
+2 tool table,50_to_200,user_14b3ad03,0.901434
+2 tool table,50_to_200,user_1d4f7b9c,0.475381
+2 tool table,50_to_200,user_204453b8,0.360248
+2 tool table,50_to_200,user_232d59a5,0.612852
+2 tool table,50_to_200,user_28a23203,0.99697
+2 tool table,50_to_200,user_302ef0b1,0.67864
+2 tool table,50_to_200,user_323bb370,0.107692
+2 tool table,50_to_200,user_3f1f317e,0.772087
+2 tool table,50_to_200,user_42ea2bc5,0.912944
+2 tool table,50_to_200,user_4f6150da,0.99248
+2 tool table,50_to_200,user_5aef0aa1,0.860737
+2 tool table,50_to_200,user_713b9ad6,0.344311
+2 tool table,50_to_200,user_8564fcca,0.54933
+2 tool table,50_to_200,user_8f0d1c58,0.879238
+2 tool table,50_to_200,user_945bd434,0.694528
+2 tool table,50_to_200,user_95bac259,0.653975
+2 tool table,50_to_200,user_98c35388,0.594916
+2 tool table,50_to_200,user_a11b5273,0.528151
+2 tool table,50_to_200,user_a442b9c8,0.854267
+2 tool table,50_to_200,user_b23004fb,0.875839
+2 tool table,50_to_200,user_b87fa13e,0.681369
+2 tool table,50_to_200,user_b8c64253,0.856864
+2 tool table,50_to_200,user_c70e0b0e,0.782779
+2 tool table,50_to_200,user_d317b646,0.354262
+2 tool table,50_to_200,user_e761fff2,0.05087
+2 tool table,50_to_200,user_ec128d0d,0.879979
+2 tool table,50_to_200,user_ed2c7c76,0.760101
+2 tool table,200_to_1000,user_0596f8fb,0.830435
+2 tool table,200_to_1000,user_14b3ad03,0.606287
+2 tool table,200_to_1000,user_1d4f7b9c,0.753919
+2 tool table,200_to_1000,user_204453b8,0.537929
+2 tool table,200_to_1000,user_232d59a5,0.643243
+2 tool table,200_to_1000,user_28a23203,1.0
+2 tool table,200_to_1000,user_302ef0b1,0.668477
+2 tool table,200_to_1000,user_323bb370,0.657454
+2 tool table,200_to_1000,user_3f1f317e,0.961796
+2 tool table,200_to_1000,user_42ea2bc5,0.799842
+2 tool table,200_to_1000,user_4f6150da,0.804924
+2 tool table,200_to_1000,user_5aef0aa1,0.796359
+2 tool table,200_to_1000,user_713b9ad6,0.635482
+2 tool table,200_to_1000,user_8564fcca,0.787438
+2 tool table,200_to_1000,user_8f0d1c58,0.62028
+2 tool table,200_to_1000,user_945bd434,0.674036
+2 tool table,200_to_1000,user_95bac259,0.844734
+2 tool table,200_to_1000,user_98c35388,0.600724
+2 tool table,200_to_1000,user_9be6c295,0.254264
+2 tool table,200_to_1000,user_a11b5273,0.535134
+2 tool table,200_to_1000,user_a442b9c8,0.487427
+2 tool table,200_to_1000,user_b23004fb,0.860972
+2 tool table,200_to_1000,user_b87fa13e,0.768083
+2 tool table,200_to_1000,user_b8c64253,0.790024
+2 tool table,200_to_1000,user_c70e0b0e,0.640408
+2 tool table,200_to_1000,user_d317b646,0.667423
+2 tool table,200_to_1000,user_e761fff2,0.53837
+2 tool table,200_to_1000,user_ec128d0d,0.781633
+2 tool table,200_to_1000,user_ed2c7c76,0.690742
+2 tool table,over_1000,user_1d4f7b9c,0.724797
+2 tool table,over_1000,user_302ef0b1,0.359332
+2 tool table,over_1000,user_323bb370,0.754114
+2 tool table,over_1000,user_3f1f317e,0.72264
+2 tool table,over_1000,user_4f6150da,0.706265
+2 tool table,over_1000,user_5aef0aa1,0.773171
+2 tool table,over_1000,user_713b9ad6,0.603397
+2 tool table,over_1000,user_95bac259,0.750124
+2 tool table,over_1000,user_9be6c295,0.682684
+2 tool table,over_1000,user_a11b5273,0.526182
+2 tool table,over_1000,user_a442b9c8,0.498015
+2 tool table,over_1000,user_b23004fb,0.797291
+2 tool table,over_1000,user_b87fa13e,0.731941
+2 tool table,over_1000,user_d317b646,0.879192
+2 tool table,over_1000,user_e761fff2,0.668796
+2 tool table,over_1000,user_ed2c7c76,0.845786
+3 trees no record,all,user_0596f8fb,0.774346
+3 trees no record,all,user_14b3ad03,0.833145
+3 trees no record,all,user_1d4f7b9c,0.8067
+3 trees no record,all,user_204453b8,0.696264
+3 trees no record,all,user_232d59a5,0.864558
+3 trees no record,all,user_28a23203,0.960672
+3 trees no record,all,user_302ef0b1,0.587689
+3 trees no record,all,user_323bb370,0.859506
+3 trees no record,all,user_3f1f317e,0.923651
+3 trees no record,all,user_42ea2bc5,0.938942
+3 trees no record,all,user_4f6150da,0.853251
+3 trees no record,all,user_5aef0aa1,0.868578
+3 trees no record,all,user_713b9ad6,0.710475
+3 trees no record,all,user_8564fcca,0.804125
+3 trees no record,all,user_8f0d1c58,0.89608
+3 trees no record,all,user_945bd434,0.714363
+3 trees no record,all,user_95bac259,0.849877
+3 trees no record,all,user_98c35388,0.691472
+3 trees no record,all,user_9be6c295,0.785901
+3 trees no record,all,user_a11b5273,0.745051
+3 trees no record,all,user_a442b9c8,0.647199
+3 trees no record,all,user_b23004fb,0.905746
+3 trees no record,all,user_b87fa13e,0.849709
+3 trees no record,all,user_b8c64253,0.883049
+3 trees no record,all,user_c70e0b0e,0.901434
+3 trees no record,all,user_d317b646,0.833737
+3 trees no record,all,user_e761fff2,0.76373
+3 trees no record,all,user_ec128d0d,0.897096
+3 trees no record,all,user_ed2c7c76,0.89784
+3 trees no record,after_tool,user_0596f8fb,0.541346
+3 trees no record,after_tool,user_14b3ad03,0.632793
+3 trees no record,after_tool,user_1d4f7b9c,0.57465
+3 trees no record,after_tool,user_204453b8,0.552489
+3 trees no record,after_tool,user_232d59a5,0.721492
+3 trees no record,after_tool,user_28a23203,0.934313
+3 trees no record,after_tool,user_302ef0b1,0.371007
+3 trees no record,after_tool,user_323bb370,0.457202
+3 trees no record,after_tool,user_3f1f317e,0.870583
+3 trees no record,after_tool,user_42ea2bc5,0.311289
+3 trees no record,after_tool,user_4f6150da,0.577531
+3 trees no record,after_tool,user_5aef0aa1,0.529674
+3 trees no record,after_tool,user_713b9ad6,0.517101
+3 trees no record,after_tool,user_8564fcca,0.592373
+3 trees no record,after_tool,user_8f0d1c58,0.56615
+3 trees no record,after_tool,user_945bd434,0.663436
+3 trees no record,after_tool,user_95bac259,0.579829
+3 trees no record,after_tool,user_98c35388,0.666563
+3 trees no record,after_tool,user_9be6c295,0.588669
+3 trees no record,after_tool,user_a11b5273,0.571389
+3 trees no record,after_tool,user_a442b9c8,0.553515
+3 trees no record,after_tool,user_b23004fb,0.643536
+3 trees no record,after_tool,user_b87fa13e,0.660455
+3 trees no record,after_tool,user_b8c64253,0.738747
+3 trees no record,after_tool,user_c70e0b0e,0.850759
+3 trees no record,after_tool,user_d317b646,0.749201
+3 trees no record,after_tool,user_e761fff2,0.534796
+3 trees no record,after_tool,user_ec128d0d,0.750506
+3 trees no record,after_tool,user_ed2c7c76,0.414014
+3 trees no record,after_no_tool,user_0596f8fb,0.878162
+3 trees no record,after_no_tool,user_14b3ad03,0.965239
+3 trees no record,after_no_tool,user_1d4f7b9c,0.828967
+3 trees no record,after_no_tool,user_204453b8,0.983415
+3 trees no record,after_no_tool,user_232d59a5,1.0
+3 trees no record,after_no_tool,user_28a23203,1.0
+3 trees no record,after_no_tool,user_302ef0b1,0.899156
+3 trees no record,after_no_tool,user_323bb370,0.975313
+3 trees no record,after_no_tool,user_3f1f317e,0.990875
+3 trees no record,after_no_tool,user_42ea2bc5,0.994321
+3 trees no record,after_no_tool,user_4f6150da,0.994278
+3 trees no record,after_no_tool,user_5aef0aa1,0.985701
+3 trees no record,after_no_tool,user_713b9ad6,0.997304
+3 trees no record,after_no_tool,user_8564fcca,0.937229
+3 trees no record,after_no_tool,user_8f0d1c58,1.0
+3 trees no record,after_no_tool,user_945bd434,0.864366
+3 trees no record,after_no_tool,user_95bac259,0.993985
+3 trees no record,after_no_tool,user_98c35388,0.765713
+3 trees no record,after_no_tool,user_9be6c295,0.945948
+3 trees no record,after_no_tool,user_a11b5273,0.955235
+3 trees no record,after_no_tool,user_a442b9c8,0.881801
+3 trees no record,after_no_tool,user_b23004fb,0.988889
+3 trees no record,after_no_tool,user_b87fa13e,0.962754
+3 trees no record,after_no_tool,user_b8c64253,0.974974
+3 trees no record,after_no_tool,user_c70e0b0e,1.0
+3 trees no record,after_no_tool,user_d317b646,0.972135
+3 trees no record,after_no_tool,user_e761fff2,0.955866
+3 trees no record,after_no_tool,user_ec128d0d,0.977077
+3 trees no record,after_no_tool,user_ed2c7c76,0.954246
+3 trees no record,first_50,user_0596f8fb,0.973469
+3 trees no record,first_50,user_14b3ad03,0.945185
+3 trees no record,first_50,user_1d4f7b9c,0.490709
+3 trees no record,first_50,user_204453b8,0.876256
+3 trees no record,first_50,user_28a23203,0.989471
+3 trees no record,first_50,user_302ef0b1,0.798538
+3 trees no record,first_50,user_323bb370,0.793478
+3 trees no record,first_50,user_3f1f317e,0.729593
+3 trees no record,first_50,user_42ea2bc5,0.966667
+3 trees no record,first_50,user_4f6150da,0.997835
+3 trees no record,first_50,user_5aef0aa1,0.949203
+3 trees no record,first_50,user_713b9ad6,0.856621
+3 trees no record,first_50,user_8564fcca,1.0
+3 trees no record,first_50,user_8f0d1c58,0.988889
+3 trees no record,first_50,user_945bd434,0.674347
+3 trees no record,first_50,user_95bac259,0.452392
+3 trees no record,first_50,user_98c35388,0.701458
+3 trees no record,first_50,user_a11b5273,0.548148
+3 trees no record,first_50,user_a442b9c8,0.631837
+3 trees no record,first_50,user_b23004fb,0.978275
+3 trees no record,first_50,user_b87fa13e,0.202381
+3 trees no record,first_50,user_b8c64253,0.956349
+3 trees no record,first_50,user_c70e0b0e,0.998333
+3 trees no record,first_50,user_d317b646,0.78413
+3 trees no record,first_50,user_ec128d0d,0.880104
+3 trees no record,first_50,user_ed2c7c76,0.719156
+3 trees no record,50_to_200,user_0596f8fb,0.632882
+3 trees no record,50_to_200,user_14b3ad03,0.976605
+3 trees no record,50_to_200,user_1d4f7b9c,0.643524
+3 trees no record,50_to_200,user_204453b8,0.549492
+3 trees no record,50_to_200,user_232d59a5,0.787679
+3 trees no record,50_to_200,user_28a23203,0.914985
+3 trees no record,50_to_200,user_302ef0b1,0.807022
+3 trees no record,50_to_200,user_323bb370,0.293724
+3 trees no record,50_to_200,user_3f1f317e,0.920526
+3 trees no record,50_to_200,user_42ea2bc5,0.97118
+3 trees no record,50_to_200,user_4f6150da,0.994995
+3 trees no record,50_to_200,user_5aef0aa1,0.906138
+3 trees no record,50_to_200,user_713b9ad6,0.689502
+3 trees no record,50_to_200,user_8564fcca,0.678148
+3 trees no record,50_to_200,user_8f0d1c58,0.895206
+3 trees no record,50_to_200,user_945bd434,0.718901
+3 trees no record,50_to_200,user_95bac259,0.717905
+3 trees no record,50_to_200,user_98c35388,0.674428
+3 trees no record,50_to_200,user_a11b5273,0.772495
+3 trees no record,50_to_200,user_a442b9c8,0.902859
+3 trees no record,50_to_200,user_b23004fb,0.924687
+3 trees no record,50_to_200,user_b87fa13e,0.886492
+3 trees no record,50_to_200,user_b8c64253,0.904882
+3 trees no record,50_to_200,user_c70e0b0e,0.925338
+3 trees no record,50_to_200,user_d317b646,0.704831
+3 trees no record,50_to_200,user_e761fff2,0.0349
+3 trees no record,50_to_200,user_ec128d0d,0.899704
+3 trees no record,50_to_200,user_ed2c7c76,0.87775
+3 trees no record,200_to_1000,user_0596f8fb,0.889449
+3 trees no record,200_to_1000,user_14b3ad03,0.765071
+3 trees no record,200_to_1000,user_1d4f7b9c,0.826828
+3 trees no record,200_to_1000,user_204453b8,0.690709
+3 trees no record,200_to_1000,user_232d59a5,0.885412
+3 trees no record,200_to_1000,user_28a23203,1.0
+3 trees no record,200_to_1000,user_302ef0b1,0.788734
+3 trees no record,200_to_1000,user_323bb370,0.803521
+3 trees no record,200_to_1000,user_3f1f317e,0.975399
+3 trees no record,200_to_1000,user_42ea2bc5,0.929996
+3 trees no record,200_to_1000,user_4f6150da,0.888977
+3 trees no record,200_to_1000,user_5aef0aa1,0.859265
+3 trees no record,200_to_1000,user_713b9ad6,0.744593
+3 trees no record,200_to_1000,user_8564fcca,0.849633
+3 trees no record,200_to_1000,user_8f0d1c58,0.80856
+3 trees no record,200_to_1000,user_945bd434,0.742929
+3 trees no record,200_to_1000,user_95bac259,0.892135
+3 trees no record,200_to_1000,user_98c35388,0.697101
+3 trees no record,200_to_1000,user_9be6c295,0.275933
+3 trees no record,200_to_1000,user_a11b5273,0.801536
+3 trees no record,200_to_1000,user_a442b9c8,0.61459
+3 trees no record,200_to_1000,user_b23004fb,0.928053
+3 trees no record,200_to_1000,user_b87fa13e,0.846305
+3 trees no record,200_to_1000,user_b8c64253,0.873941
+3 trees no record,200_to_1000,user_c70e0b0e,0.768383
+3 trees no record,200_to_1000,user_d317b646,0.823937
+3 trees no record,200_to_1000,user_e761fff2,0.615312
+3 trees no record,200_to_1000,user_ec128d0d,0.891067
+3 trees no record,200_to_1000,user_ed2c7c76,0.769615
+3 trees no record,over_1000,user_1d4f7b9c,0.807524
+3 trees no record,over_1000,user_302ef0b1,0.575834
+3 trees no record,over_1000,user_323bb370,0.862865
+3 trees no record,over_1000,user_3f1f317e,0.827288
+3 trees no record,over_1000,user_4f6150da,0.816213
+3 trees no record,over_1000,user_5aef0aa1,0.867653
+3 trees no record,over_1000,user_713b9ad6,0.696664
+3 trees no record,over_1000,user_95bac259,0.85776
+3 trees no record,over_1000,user_9be6c295,0.793449
+3 trees no record,over_1000,user_a11b5273,0.731635
+3 trees no record,over_1000,user_a442b9c8,0.630289
+3 trees no record,over_1000,user_b23004fb,0.89914
+3 trees no record,over_1000,user_b87fa13e,0.852003
+3 trees no record,over_1000,user_d317b646,0.925118
+3 trees no record,over_1000,user_e761fff2,0.782555
+3 trees no record,over_1000,user_ed2c7c76,0.909055
+4 gru no record,all,user_0596f8fb,0.728452
+4 gru no record,all,user_14b3ad03,0.825534
+4 gru no record,all,user_1d4f7b9c,0.845777
+4 gru no record,all,user_204453b8,0.691832
+4 gru no record,all,user_232d59a5,0.811314
+4 gru no record,all,user_28a23203,0.944762
+4 gru no record,all,user_302ef0b1,0.62131
+4 gru no record,all,user_323bb370,0.871797
+4 gru no record,all,user_3f1f317e,0.923557
+4 gru no record,all,user_42ea2bc5,0.931343
+4 gru no record,all,user_4f6150da,0.852382
+4 gru no record,all,user_5aef0aa1,0.870013
+4 gru no record,all,user_713b9ad6,0.745815
+4 gru no record,all,user_8564fcca,0.811229
+4 gru no record,all,user_8f0d1c58,0.923778
+4 gru no record,all,user_945bd434,0.685914
+4 gru no record,all,user_95bac259,0.862761
+4 gru no record,all,user_98c35388,0.699686
+4 gru no record,all,user_9be6c295,0.801432
+4 gru no record,all,user_a11b5273,0.740815
+4 gru no record,all,user_a442b9c8,0.675399
+4 gru no record,all,user_b23004fb,0.912877
+4 gru no record,all,user_b87fa13e,0.870789
+4 gru no record,all,user_b8c64253,0.911384
+4 gru no record,all,user_c70e0b0e,0.915077
+4 gru no record,all,user_d317b646,0.715523
+4 gru no record,all,user_e761fff2,0.745461
+4 gru no record,all,user_ec128d0d,0.88852
+4 gru no record,all,user_ed2c7c76,0.904785
+4 gru no record,after_tool,user_0596f8fb,0.445313
+4 gru no record,after_tool,user_14b3ad03,0.637564
+4 gru no record,after_tool,user_1d4f7b9c,0.631408
+4 gru no record,after_tool,user_204453b8,0.519935
+4 gru no record,after_tool,user_232d59a5,0.610705
+4 gru no record,after_tool,user_28a23203,0.893449
+4 gru no record,after_tool,user_302ef0b1,0.392689
+4 gru no record,after_tool,user_323bb370,0.459772
+4 gru no record,after_tool,user_3f1f317e,0.869473
+4 gru no record,after_tool,user_42ea2bc5,0.297425
+4 gru no record,after_tool,user_4f6150da,0.551051
+4 gru no record,after_tool,user_5aef0aa1,0.526777
+4 gru no record,after_tool,user_713b9ad6,0.565407
+4 gru no record,after_tool,user_8564fcca,0.659351
+4 gru no record,after_tool,user_8f0d1c58,0.642429
+4 gru no record,after_tool,user_945bd434,0.632666
+4 gru no record,after_tool,user_95bac259,0.596454
+4 gru no record,after_tool,user_98c35388,0.667189
+4 gru no record,after_tool,user_9be6c295,0.617705
+4 gru no record,after_tool,user_a11b5273,0.5688
+4 gru no record,after_tool,user_a442b9c8,0.582052
+4 gru no record,after_tool,user_b23004fb,0.679989
+4 gru no record,after_tool,user_b87fa13e,0.694887
+4 gru no record,after_tool,user_b8c64253,0.789993
+4 gru no record,after_tool,user_c70e0b0e,0.875139
+4 gru no record,after_tool,user_d317b646,0.561282
+4 gru no record,after_tool,user_e761fff2,0.501035
+4 gru no record,after_tool,user_ec128d0d,0.726908
+4 gru no record,after_tool,user_ed2c7c76,0.394829
+4 gru no record,after_no_tool,user_0596f8fb,0.889476
+4 gru no record,after_no_tool,user_14b3ad03,0.953531
+4 gru no record,after_no_tool,user_1d4f7b9c,0.880325
+4 gru no record,after_no_tool,user_204453b8,0.979889
+4 gru no record,after_no_tool,user_232d59a5,1.0
+4 gru no record,after_no_tool,user_28a23203,1.0
+4 gru no record,after_no_tool,user_302ef0b1,0.924868
+4 gru no record,after_no_tool,user_323bb370,0.986048
+4 gru no record,after_no_tool,user_3f1f317e,0.996387
+4 gru no record,after_no_tool,user_42ea2bc5,0.989357
+4 gru no record,after_no_tool,user_4f6150da,0.994146
+4 gru no record,after_no_tool,user_5aef0aa1,0.987339
+4 gru no record,after_no_tool,user_713b9ad6,0.994104
+4 gru no record,after_no_tool,user_8564fcca,0.890661
+4 gru no record,after_no_tool,user_8f0d1c58,1.0
+4 gru no record,after_no_tool,user_945bd434,0.797523
+4 gru no record,after_no_tool,user_95bac259,0.997966
+4 gru no record,after_no_tool,user_98c35388,0.781697
+4 gru no record,after_no_tool,user_9be6c295,0.943224
+4 gru no record,after_no_tool,user_a11b5273,0.942352
+4 gru no record,after_no_tool,user_a442b9c8,0.897956
+4 gru no record,after_no_tool,user_b23004fb,0.986275
+4 gru no record,after_no_tool,user_b87fa13e,0.978405
+4 gru no record,after_no_tool,user_b8c64253,0.999086
+4 gru no record,after_no_tool,user_c70e0b0e,1.0
+4 gru no record,after_no_tool,user_d317b646,0.956151
+4 gru no record,after_no_tool,user_e761fff2,0.938855
+4 gru no record,after_no_tool,user_ec128d0d,0.967013
+4 gru no record,after_no_tool,user_ed2c7c76,0.963107
+4 gru no record,first_50,user_0596f8fb,0.83024
+4 gru no record,first_50,user_14b3ad03,0.929221
+4 gru no record,first_50,user_1d4f7b9c,0.505967
+4 gru no record,first_50,user_204453b8,0.907943
+4 gru no record,first_50,user_28a23203,0.98827
+4 gru no record,first_50,user_302ef0b1,0.799302
+4 gru no record,first_50,user_323bb370,0.782055
+4 gru no record,first_50,user_3f1f317e,0.707144
+4 gru no record,first_50,user_42ea2bc5,0.966602
+4 gru no record,first_50,user_4f6150da,0.996636
+4 gru no record,first_50,user_5aef0aa1,0.914253
+4 gru no record,first_50,user_713b9ad6,0.814503
+4 gru no record,first_50,user_8564fcca,0.244444
+4 gru no record,first_50,user_8f0d1c58,0.970221
+4 gru no record,first_50,user_945bd434,0.547391
+4 gru no record,first_50,user_95bac259,0.427557
+4 gru no record,first_50,user_98c35388,0.688782
+4 gru no record,first_50,user_a11b5273,0.567483
+4 gru no record,first_50,user_a442b9c8,0.629495
+4 gru no record,first_50,user_b23004fb,0.985148
+4 gru no record,first_50,user_b87fa13e,0.174874
+4 gru no record,first_50,user_b8c64253,0.925733
+4 gru no record,first_50,user_c70e0b0e,0.996275
+4 gru no record,first_50,user_d317b646,0.624823
+4 gru no record,first_50,user_ec128d0d,0.862262
+4 gru no record,first_50,user_ed2c7c76,0.779411
+4 gru no record,50_to_200,user_0596f8fb,0.628505
+4 gru no record,50_to_200,user_14b3ad03,0.933782
+4 gru no record,50_to_200,user_1d4f7b9c,0.580204
+4 gru no record,50_to_200,user_204453b8,0.594766
+4 gru no record,50_to_200,user_232d59a5,0.686481
+4 gru no record,50_to_200,user_28a23203,0.907547
+4 gru no record,50_to_200,user_302ef0b1,0.786257
+4 gru no record,50_to_200,user_323bb370,0.326462
+4 gru no record,50_to_200,user_3f1f317e,0.938453
+4 gru no record,50_to_200,user_42ea2bc5,0.947415
+4 gru no record,50_to_200,user_4f6150da,0.993901
+4 gru no record,50_to_200,user_5aef0aa1,0.90482
+4 gru no record,50_to_200,user_713b9ad6,0.806826
+4 gru no record,50_to_200,user_8564fcca,0.699219
+4 gru no record,50_to_200,user_8f0d1c58,0.936423
+4 gru no record,50_to_200,user_945bd434,0.722153
+4 gru no record,50_to_200,user_95bac259,0.706148
+4 gru no record,50_to_200,user_98c35388,0.674063
+4 gru no record,50_to_200,user_a11b5273,0.766827
+4 gru no record,50_to_200,user_a442b9c8,0.915038
+4 gru no record,50_to_200,user_b23004fb,0.912724
+4 gru no record,50_to_200,user_b87fa13e,0.892271
+4 gru no record,50_to_200,user_b8c64253,0.888466
+4 gru no record,50_to_200,user_c70e0b0e,0.922744
+4 gru no record,50_to_200,user_d317b646,0.336471
+4 gru no record,50_to_200,user_e761fff2,0.043536
+4 gru no record,50_to_200,user_ec128d0d,0.944762
+4 gru no record,50_to_200,user_ed2c7c76,0.882949
+4 gru no record,200_to_1000,user_0596f8fb,0.879276
+4 gru no record,200_to_1000,user_14b3ad03,0.743436
+4 gru no record,200_to_1000,user_1d4f7b9c,0.847706
+4 gru no record,200_to_1000,user_204453b8,0.680824
+4 gru no record,200_to_1000,user_232d59a5,0.852114
+4 gru no record,200_to_1000,user_28a23203,1.0
+4 gru no record,200_to_1000,user_302ef0b1,0.710813
+4 gru no record,200_to_1000,user_323bb370,0.814428
+4 gru no record,200_to_1000,user_3f1f317e,0.973733
+4 gru no record,200_to_1000,user_42ea2bc5,0.923431
+4 gru no record,200_to_1000,user_4f6150da,0.900878
+4 gru no record,200_to_1000,user_5aef0aa1,0.860711
+4 gru no record,200_to_1000,user_713b9ad6,0.781984
+4 gru no record,200_to_1000,user_8564fcca,0.854397
+4 gru no record,200_to_1000,user_8f0d1c58,0.806483
+4 gru no record,200_to_1000,user_945bd434,0.751324
+4 gru no record,200_to_1000,user_95bac259,0.909853
+4 gru no record,200_to_1000,user_98c35388,0.710772
+4 gru no record,200_to_1000,user_9be6c295,0.279644
+4 gru no record,200_to_1000,user_a11b5273,0.790331
+4 gru no record,200_to_1000,user_a442b9c8,0.632118
+4 gru no record,200_to_1000,user_b23004fb,0.916501
+4 gru no record,200_to_1000,user_b87fa13e,0.883292
+4 gru no record,200_to_1000,user_b8c64253,0.91297
+4 gru no record,200_to_1000,user_c70e0b0e,0.802185
+4 gru no record,200_to_1000,user_d317b646,0.70939
+4 gru no record,200_to_1000,user_e761fff2,0.602517
+4 gru no record,200_to_1000,user_ec128d0d,0.879434
+4 gru no record,200_to_1000,user_ed2c7c76,0.756476
+4 gru no record,over_1000,user_1d4f7b9c,0.842645
+4 gru no record,over_1000,user_302ef0b1,0.616128
+4 gru no record,over_1000,user_323bb370,0.875646
+4 gru no record,over_1000,user_3f1f317e,0.833291
+4 gru no record,over_1000,user_4f6150da,0.812006
+4 gru no record,over_1000,user_5aef0aa1,0.867731
+4 gru no record,over_1000,user_713b9ad6,0.726553
+4 gru no record,over_1000,user_95bac259,0.872413
+4 gru no record,over_1000,user_9be6c295,0.804601
+4 gru no record,over_1000,user_a11b5273,0.728475
+4 gru no record,over_1000,user_a442b9c8,0.664724
+4 gru no record,over_1000,user_b23004fb,0.909638
+4 gru no record,over_1000,user_b87fa13e,0.867037
+4 gru no record,over_1000,user_d317b646,0.896636
+4 gru no record,over_1000,user_e761fff2,0.771952
+4 gru no record,over_1000,user_ed2c7c76,0.915661
+5 trees,all,user_0596f8fb,0.76201
+5 trees,all,user_14b3ad03,0.839816
+5 trees,all,user_1d4f7b9c,0.816062
+5 trees,all,user_204453b8,0.696382
+5 trees,all,user_232d59a5,0.845146
+5 trees,all,user_28a23203,0.992136
+5 trees,all,user_302ef0b1,0.598343
+5 trees,all,user_323bb370,0.86136
+5 trees,all,user_3f1f317e,0.919884
+5 trees,all,user_42ea2bc5,0.9374
+5 trees,all,user_4f6150da,0.858552
+5 trees,all,user_5aef0aa1,0.893531
+5 trees,all,user_713b9ad6,0.870672
+5 trees,all,user_8564fcca,0.813506
+5 trees,all,user_8f0d1c58,0.907112
+5 trees,all,user_945bd434,0.731757
+5 trees,all,user_95bac259,0.862264
+5 trees,all,user_98c35388,0.696357
+5 trees,all,user_9be6c295,0.809342
+5 trees,all,user_a11b5273,0.736239
+5 trees,all,user_a442b9c8,0.683254
+5 trees,all,user_b23004fb,0.918283
+5 trees,all,user_b87fa13e,0.850926
+5 trees,all,user_b8c64253,0.885719
+5 trees,all,user_c70e0b0e,0.890394
+5 trees,all,user_d317b646,0.833384
+5 trees,all,user_e761fff2,0.766031
+5 trees,all,user_ec128d0d,0.892427
+5 trees,all,user_ed2c7c76,0.906426
+5 trees,after_tool,user_0596f8fb,0.499865
+5 trees,after_tool,user_14b3ad03,0.681257
+5 trees,after_tool,user_1d4f7b9c,0.620419
+5 trees,after_tool,user_204453b8,0.554608
+5 trees,after_tool,user_232d59a5,0.692706
+5 trees,after_tool,user_28a23203,0.986553
+5 trees,after_tool,user_302ef0b1,0.4014
+5 trees,after_tool,user_323bb370,0.451007
+5 trees,after_tool,user_3f1f317e,0.864613
+5 trees,after_tool,user_42ea2bc5,0.324057
+5 trees,after_tool,user_4f6150da,0.581613
+5 trees,after_tool,user_5aef0aa1,0.600196
+5 trees,after_tool,user_713b9ad6,0.76838
+5 trees,after_tool,user_8564fcca,0.638834
+5 trees,after_tool,user_8f0d1c58,0.560888
+5 trees,after_tool,user_945bd434,0.710661
+5 trees,after_tool,user_95bac259,0.608316
+5 trees,after_tool,user_98c35388,0.690767
+5 trees,after_tool,user_9be6c295,0.625907
+5 trees,after_tool,user_a11b5273,0.561451
+5 trees,after_tool,user_a442b9c8,0.600896
+5 trees,after_tool,user_b23004fb,0.680861
+5 trees,after_tool,user_b87fa13e,0.66094
+5 trees,after_tool,user_b8c64253,0.733143
+5 trees,after_tool,user_c70e0b0e,0.833241
+5 trees,after_tool,user_d317b646,0.739277
+5 trees,after_tool,user_e761fff2,0.539482
+5 trees,after_tool,user_ec128d0d,0.747622
+5 trees,after_tool,user_ed2c7c76,0.446288
+5 trees,after_no_tool,user_0596f8fb,0.85287
+5 trees,after_no_tool,user_14b3ad03,0.9549
+5 trees,after_no_tool,user_1d4f7b9c,0.829109
+5 trees,after_no_tool,user_204453b8,0.960214
+5 trees,after_no_tool,user_232d59a5,1.0
+5 trees,after_no_tool,user_28a23203,1.0
+5 trees,after_no_tool,user_302ef0b1,0.878336
+5 trees,after_no_tool,user_323bb370,0.976928
+5 trees,after_no_tool,user_3f1f317e,0.998112
+5 trees,after_no_tool,user_42ea2bc5,0.993394
+5 trees,after_no_tool,user_4f6150da,0.993694
+5 trees,after_no_tool,user_5aef0aa1,0.989089
+5 trees,after_no_tool,user_713b9ad6,0.99898
+5 trees,after_no_tool,user_8564fcca,0.870106
+5 trees,after_no_tool,user_8f0d1c58,1.0
+5 trees,after_no_tool,user_945bd434,0.886588
+5 trees,after_no_tool,user_95bac259,0.993246
+5 trees,after_no_tool,user_98c35388,0.727035
+5 trees,after_no_tool,user_9be6c295,0.957486
+5 trees,after_no_tool,user_a11b5273,0.944861
+5 trees,after_no_tool,user_a442b9c8,0.855959
+5 trees,after_no_tool,user_b23004fb,0.987372
+5 trees,after_no_tool,user_b87fa13e,0.958742
+5 trees,after_no_tool,user_b8c64253,0.980204
+5 trees,after_no_tool,user_c70e0b0e,1.0
+5 trees,after_no_tool,user_d317b646,0.966873
+5 trees,after_no_tool,user_e761fff2,0.957814
+5 trees,after_no_tool,user_ec128d0d,0.960833
+5 trees,after_no_tool,user_ed2c7c76,0.957976
+5 trees,first_50,user_0596f8fb,0.923237
+5 trees,first_50,user_14b3ad03,0.928376
+5 trees,first_50,user_1d4f7b9c,0.485652
+5 trees,first_50,user_204453b8,0.879889
+5 trees,first_50,user_28a23203,0.983189
+5 trees,first_50,user_302ef0b1,0.756197
+5 trees,first_50,user_323bb370,0.795455
+5 trees,first_50,user_3f1f317e,0.699148
+5 trees,first_50,user_42ea2bc5,0.964603
+5 trees,first_50,user_4f6150da,0.997835
+5 trees,first_50,user_5aef0aa1,0.943987
+5 trees,first_50,user_713b9ad6,0.832913
+5 trees,first_50,user_8564fcca,1.0
+5 trees,first_50,user_8f0d1c58,0.947712
+5 trees,first_50,user_945bd434,0.575272
+5 trees,first_50,user_95bac259,0.388085
+5 trees,first_50,user_98c35388,0.706172
+5 trees,first_50,user_a11b5273,0.586772
+5 trees,first_50,user_a442b9c8,0.721095
+5 trees,first_50,user_b23004fb,0.960911
+5 trees,first_50,user_b87fa13e,0.193669
+5 trees,first_50,user_b8c64253,0.951765
+5 trees,first_50,user_c70e0b0e,0.996597
+5 trees,first_50,user_d317b646,0.834204
+5 trees,first_50,user_ec128d0d,0.870658
+5 trees,first_50,user_ed2c7c76,0.776111
+5 trees,50_to_200,user_0596f8fb,0.659063
+5 trees,50_to_200,user_14b3ad03,0.981105
+5 trees,50_to_200,user_1d4f7b9c,0.603381
+5 trees,50_to_200,user_204453b8,0.577509
+5 trees,50_to_200,user_232d59a5,0.684253
+5 trees,50_to_200,user_28a23203,0.99697
+5 trees,50_to_200,user_302ef0b1,0.736754
+5 trees,50_to_200,user_323bb370,0.19489
+5 trees,50_to_200,user_3f1f317e,0.948911
+5 trees,50_to_200,user_42ea2bc5,0.955701
+5 trees,50_to_200,user_4f6150da,0.996701
+5 trees,50_to_200,user_5aef0aa1,0.912731
+5 trees,50_to_200,user_713b9ad6,0.790784
+5 trees,50_to_200,user_8564fcca,0.770437
+5 trees,50_to_200,user_8f0d1c58,0.915006
+5 trees,50_to_200,user_945bd434,0.783901
+5 trees,50_to_200,user_95bac259,0.755966
+5 trees,50_to_200,user_98c35388,0.665111
+5 trees,50_to_200,user_a11b5273,0.708714
+5 trees,50_to_200,user_a442b9c8,0.912286
+5 trees,50_to_200,user_b23004fb,0.921775
+5 trees,50_to_200,user_b87fa13e,0.903014
+5 trees,50_to_200,user_b8c64253,0.900848
+5 trees,50_to_200,user_c70e0b0e,0.886362
+5 trees,50_to_200,user_d317b646,0.663917
+5 trees,50_to_200,user_e761fff2,0.036657
+5 trees,50_to_200,user_ec128d0d,0.896927
+5 trees,50_to_200,user_ed2c7c76,0.880255
+5 trees,200_to_1000,user_0596f8fb,0.884343
+5 trees,200_to_1000,user_14b3ad03,0.753199
+5 trees,200_to_1000,user_1d4f7b9c,0.833862
+5 trees,200_to_1000,user_204453b8,0.69154
+5 trees,200_to_1000,user_232d59a5,0.891234
+5 trees,200_to_1000,user_28a23203,1.0
+5 trees,200_to_1000,user_302ef0b1,0.75032
+5 trees,200_to_1000,user_323bb370,0.812066
+5 trees,200_to_1000,user_3f1f317e,0.962991
+5 trees,200_to_1000,user_42ea2bc5,0.928825
+5 trees,200_to_1000,user_4f6150da,0.892324
+5 trees,200_to_1000,user_5aef0aa1,0.877743
+5 trees,200_to_1000,user_713b9ad6,0.901103
+5 trees,200_to_1000,user_8564fcca,0.825207
+5 trees,200_to_1000,user_8f0d1c58,0.768587
+5 trees,200_to_1000,user_945bd434,0.721526
+5 trees,200_to_1000,user_95bac259,0.897998
+5 trees,200_to_1000,user_98c35388,0.729764
+5 trees,200_to_1000,user_9be6c295,0.306695
+5 trees,200_to_1000,user_a11b5273,0.804468
+5 trees,200_to_1000,user_a442b9c8,0.628814
+5 trees,200_to_1000,user_b23004fb,0.935702
+5 trees,200_to_1000,user_b87fa13e,0.855682
+5 trees,200_to_1000,user_b8c64253,0.880447
+5 trees,200_to_1000,user_c70e0b0e,0.855645
+5 trees,200_to_1000,user_d317b646,0.825255
+5 trees,200_to_1000,user_e761fff2,0.637657
+5 trees,200_to_1000,user_ec128d0d,0.887783
+5 trees,200_to_1000,user_ed2c7c76,0.742817
+5 trees,over_1000,user_1d4f7b9c,0.809011
+5 trees,over_1000,user_302ef0b1,0.58795
+5 trees,over_1000,user_323bb370,0.865805
+5 trees,over_1000,user_3f1f317e,0.821842
+5 trees,over_1000,user_4f6150da,0.82166
+5 trees,over_1000,user_5aef0aa1,0.89766
+5 trees,over_1000,user_713b9ad6,0.863002
+5 trees,over_1000,user_95bac259,0.866984
+5 trees,over_1000,user_9be6c295,0.81192
+5 trees,over_1000,user_a11b5273,0.720435
+5 trees,over_1000,user_a442b9c8,0.678194
+5 trees,over_1000,user_b23004fb,0.913763
+5 trees,over_1000,user_b87fa13e,0.851648
+5 trees,over_1000,user_d317b646,0.924235
+5 trees,over_1000,user_e761fff2,0.785452
+5 trees,over_1000,user_ed2c7c76,0.923275
+6 gru,all,user_0596f8fb,0.774816
+6 gru,all,user_14b3ad03,0.812902
+6 gru,all,user_1d4f7b9c,0.852358
+6 gru,all,user_204453b8,0.709153
+6 gru,all,user_232d59a5,0.820425
+6 gru,all,user_28a23203,0.982709
+6 gru,all,user_302ef0b1,0.635819
+6 gru,all,user_323bb370,0.87392
+6 gru,all,user_3f1f317e,0.927975
+6 gru,all,user_42ea2bc5,0.933787
+6 gru,all,user_4f6150da,0.857958
+6 gru,all,user_5aef0aa1,0.888589
+6 gru,all,user_713b9ad6,0.860442
+6 gru,all,user_8564fcca,0.82191
+6 gru,all,user_8f0d1c58,0.92104
+6 gru,all,user_945bd434,0.765154
+6 gru,all,user_95bac259,0.872543
+6 gru,all,user_98c35388,0.701127
+6 gru,all,user_9be6c295,0.812957
+6 gru,all,user_a11b5273,0.737288
+6 gru,all,user_a442b9c8,0.699263
+6 gru,all,user_b23004fb,0.919035
+6 gru,all,user_b87fa13e,0.873678
+6 gru,all,user_b8c64253,0.911814
+6 gru,all,user_c70e0b0e,0.887996
+6 gru,all,user_d317b646,0.8253
+6 gru,all,user_e761fff2,0.768492
+6 gru,all,user_ec128d0d,0.891073
+6 gru,all,user_ed2c7c76,0.905868
+6 gru,after_tool,user_0596f8fb,0.495064
+6 gru,after_tool,user_14b3ad03,0.606339
+6 gru,after_tool,user_1d4f7b9c,0.641614
+6 gru,after_tool,user_204453b8,0.552626
+6 gru,after_tool,user_232d59a5,0.643724
+6 gru,after_tool,user_28a23203,0.968285
+6 gru,after_tool,user_302ef0b1,0.416284
+6 gru,after_tool,user_323bb370,0.469964
+6 gru,after_tool,user_3f1f317e,0.880061
+6 gru,after_tool,user_42ea2bc5,0.331403
+6 gru,after_tool,user_4f6150da,0.577568
+6 gru,after_tool,user_5aef0aa1,0.581174
+6 gru,after_tool,user_713b9ad6,0.749388
+6 gru,after_tool,user_8564fcca,0.666241
+6 gru,after_tool,user_8f0d1c58,0.654322
+6 gru,after_tool,user_945bd434,0.765438
+6 gru,after_tool,user_95bac259,0.637911
+6 gru,after_tool,user_98c35388,0.675312
+6 gru,after_tool,user_9be6c295,0.645384
+6 gru,after_tool,user_a11b5273,0.565533
+6 gru,after_tool,user_a442b9c8,0.608974
+6 gru,after_tool,user_b23004fb,0.697173
+6 gru,after_tool,user_b87fa13e,0.704464
+6 gru,after_tool,user_b8c64253,0.789484
+6 gru,after_tool,user_c70e0b0e,0.824299
+6 gru,after_tool,user_d317b646,0.729731
+6 gru,after_tool,user_e761fff2,0.544835
+6 gru,after_tool,user_ec128d0d,0.730206
+6 gru,after_tool,user_ed2c7c76,0.392419
+6 gru,after_no_tool,user_0596f8fb,0.95533
+6 gru,after_no_tool,user_14b3ad03,0.946744
+6 gru,after_no_tool,user_1d4f7b9c,0.888942
+6 gru,after_no_tool,user_204453b8,0.979739
+6 gru,after_no_tool,user_232d59a5,1.0
+6 gru,after_no_tool,user_28a23203,1.0
+6 gru,after_no_tool,user_302ef0b1,0.928723
+6 gru,after_no_tool,user_323bb370,0.98677
+6 gru,after_no_tool,user_3f1f317e,0.987779
+6 gru,after_no_tool,user_42ea2bc5,0.984291
+6 gru,after_no_tool,user_4f6150da,0.995075
+6 gru,after_no_tool,user_5aef0aa1,0.987215
+6 gru,after_no_tool,user_713b9ad6,0.995217
+6 gru,after_no_tool,user_8564fcca,0.885212
+6 gru,after_no_tool,user_8f0d1c58,1.0
+6 gru,after_no_tool,user_945bd434,0.821597
+6 gru,after_no_tool,user_95bac259,0.997982
+6 gru,after_no_tool,user_98c35388,0.788786
+6 gru,after_no_tool,user_9be6c295,0.942605
+6 gru,after_no_tool,user_a11b5273,0.936344
+6 gru,after_no_tool,user_a442b9c8,0.928514
+6 gru,after_no_tool,user_b23004fb,0.984579
+6 gru,after_no_tool,user_b87fa13e,0.977774
+6 gru,after_no_tool,user_b8c64253,0.99977
+6 gru,after_no_tool,user_c70e0b0e,1.0
+6 gru,after_no_tool,user_d317b646,0.968217
+6 gru,after_no_tool,user_e761fff2,0.95086
+6 gru,after_no_tool,user_ec128d0d,0.972539
+6 gru,after_no_tool,user_ed2c7c76,0.967488
+6 gru,first_50,user_0596f8fb,0.885499
+6 gru,first_50,user_14b3ad03,0.921963
+6 gru,first_50,user_1d4f7b9c,0.583662
+6 gru,first_50,user_204453b8,0.887945
+6 gru,first_50,user_28a23203,0.990964
+6 gru,first_50,user_302ef0b1,0.783141
+6 gru,first_50,user_323bb370,0.780476
+6 gru,first_50,user_3f1f317e,0.702596
+6 gru,first_50,user_42ea2bc5,0.962401
+6 gru,first_50,user_4f6150da,0.997239
+6 gru,first_50,user_5aef0aa1,0.909298
+6 gru,first_50,user_713b9ad6,0.850395
+6 gru,first_50,user_8564fcca,0.287037
+6 gru,first_50,user_8f0d1c58,0.978302
+6 gru,first_50,user_945bd434,0.617353
+6 gru,first_50,user_95bac259,0.451146
+6 gru,first_50,user_98c35388,0.703813
+6 gru,first_50,user_a11b5273,0.527
+6 gru,first_50,user_a442b9c8,0.662917
+6 gru,first_50,user_b23004fb,0.979424
+6 gru,first_50,user_b87fa13e,0.156184
+6 gru,first_50,user_b8c64253,0.913547
+6 gru,first_50,user_c70e0b0e,1.0
+6 gru,first_50,user_d317b646,0.763078
+6 gru,first_50,user_ec128d0d,0.861551
+6 gru,first_50,user_ed2c7c76,0.766222
+6 gru,50_to_200,user_0596f8fb,0.694919
+6 gru,50_to_200,user_14b3ad03,0.948418
+6 gru,50_to_200,user_1d4f7b9c,0.611546
+6 gru,50_to_200,user_204453b8,0.608654
+6 gru,50_to_200,user_232d59a5,0.680238
+6 gru,50_to_200,user_28a23203,0.974684
+6 gru,50_to_200,user_302ef0b1,0.774625
+6 gru,50_to_200,user_323bb370,0.345368
+6 gru,50_to_200,user_3f1f317e,0.937612
+6 gru,50_to_200,user_42ea2bc5,0.94837
+6 gru,50_to_200,user_4f6150da,0.994595
+6 gru,50_to_200,user_5aef0aa1,0.906158
+6 gru,50_to_200,user_713b9ad6,0.781765
+6 gru,50_to_200,user_8564fcca,0.704244
+6 gru,50_to_200,user_8f0d1c58,0.942113
+6 gru,50_to_200,user_945bd434,0.839992
+6 gru,50_to_200,user_95bac259,0.685052
+6 gru,50_to_200,user_98c35388,0.66999
+6 gru,50_to_200,user_a11b5273,0.744532
+6 gru,50_to_200,user_a442b9c8,0.930597
+6 gru,50_to_200,user_b23004fb,0.920768
+6 gru,50_to_200,user_b87fa13e,0.907841
+6 gru,50_to_200,user_b8c64253,0.896184
+6 gru,50_to_200,user_c70e0b0e,0.905797
+6 gru,50_to_200,user_d317b646,0.709415
+6 gru,50_to_200,user_e761fff2,0.040694
+6 gru,50_to_200,user_ec128d0d,0.942463
+6 gru,50_to_200,user_ed2c7c76,0.859603
+6 gru,200_to_1000,user_0596f8fb,0.881064
+6 gru,200_to_1000,user_14b3ad03,0.727933
+6 gru,200_to_1000,user_1d4f7b9c,0.853191
+6 gru,200_to_1000,user_204453b8,0.707863
+6 gru,200_to_1000,user_232d59a5,0.861198
+6 gru,200_to_1000,user_28a23203,1.0
+6 gru,200_to_1000,user_302ef0b1,0.736445
+6 gru,200_to_1000,user_323bb370,0.818308
+6 gru,200_to_1000,user_3f1f317e,0.977454
+6 gru,200_to_1000,user_42ea2bc5,0.924445
+6 gru,200_to_1000,user_4f6150da,0.895852
+6 gru,200_to_1000,user_5aef0aa1,0.866314
+6 gru,200_to_1000,user_713b9ad6,0.887081
+6 gru,200_to_1000,user_8564fcca,0.869175
+6 gru,200_to_1000,user_8f0d1c58,0.820938
+6 gru,200_to_1000,user_945bd434,0.745292
+6 gru,200_to_1000,user_95bac259,0.919278
+6 gru,200_to_1000,user_98c35388,0.722616
+6 gru,200_to_1000,user_9be6c295,0.288135
+6 gru,200_to_1000,user_a11b5273,0.792672
+6 gru,200_to_1000,user_a442b9c8,0.647895
+6 gru,200_to_1000,user_b23004fb,0.91489
+6 gru,200_to_1000,user_b87fa13e,0.887577
+6 gru,200_to_1000,user_b8c64253,0.914598
+6 gru,200_to_1000,user_c70e0b0e,0.788204
+6 gru,200_to_1000,user_d317b646,0.816606
+6 gru,200_to_1000,user_e761fff2,0.629111
+6 gru,200_to_1000,user_ec128d0d,0.880734
+6 gru,200_to_1000,user_ed2c7c76,0.739499
+6 gru,over_1000,user_1d4f7b9c,0.85599
+6 gru,over_1000,user_302ef0b1,0.629091
+6 gru,over_1000,user_323bb370,0.877434
+6 gru,over_1000,user_3f1f317e,0.824065
+6 gru,over_1000,user_4f6150da,0.824236
+6 gru,over_1000,user_5aef0aa1,0.894582
+6 gru,over_1000,user_713b9ad6,0.84999
+6 gru,over_1000,user_95bac259,0.884747
+6 gru,over_1000,user_9be6c295,0.815212
+6 gru,over_1000,user_a11b5273,0.726196
+6 gru,over_1000,user_a442b9c8,0.685963
+6 gru,over_1000,user_b23004fb,0.917802
+6 gru,over_1000,user_b87fa13e,0.868687
+6 gru,over_1000,user_d317b646,0.914119
+6 gru,over_1000,user_e761fff2,0.788103
+6 gru,over_1000,user_ed2c7c76,0.916636
+7 local trees,all,user_0596f8fb,0.50384
+7 local trees,all,user_14b3ad03,0.533979
+7 local trees,all,user_1d4f7b9c,0.722436
+7 local trees,all,user_204453b8,0.382639
+7 local trees,all,user_232d59a5,0.48784
+7 local trees,all,user_28a23203,0.845215
+7 local trees,all,user_302ef0b1,0.572934
+7 local trees,all,user_323bb370,0.850593
+7 local trees,all,user_3f1f317e,0.821754
+7 local trees,all,user_42ea2bc5,0.872525
+7 local trees,all,user_4f6150da,0.752809
+7 local trees,all,user_5aef0aa1,0.850955
+7 local trees,all,user_713b9ad6,0.826684
+7 local trees,all,user_8564fcca,0.692326
+7 local trees,all,user_8f0d1c58,0.664084
+7 local trees,all,user_945bd434,0.490555
+7 local trees,all,user_95bac259,0.748115
+7 local trees,all,user_98c35388,0.58758
+7 local trees,all,user_9be6c295,0.782018
+7 local trees,all,user_a11b5273,0.612256
+7 local trees,all,user_a442b9c8,0.526368
+7 local trees,all,user_b23004fb,0.86927
+7 local trees,all,user_b87fa13e,0.753213
+7 local trees,all,user_b8c64253,0.763677
+7 local trees,all,user_c70e0b0e,0.769086
+7 local trees,all,user_d317b646,0.68148
+7 local trees,all,user_e761fff2,0.654368
+7 local trees,all,user_ec128d0d,0.685347
+7 local trees,all,user_ed2c7c76,0.853323
+7 local trees,after_tool,user_0596f8fb,0.200489
+7 local trees,after_tool,user_14b3ad03,0.32897
+7 local trees,after_tool,user_1d4f7b9c,0.421541
+7 local trees,after_tool,user_204453b8,0.25025
+7 local trees,after_tool,user_232d59a5,0.259091
+7 local trees,after_tool,user_28a23203,0.789107
+7 local trees,after_tool,user_302ef0b1,0.346662
+7 local trees,after_tool,user_323bb370,0.399604
+7 local trees,after_tool,user_3f1f317e,0.695023
+7 local trees,after_tool,user_42ea2bc5,0.093307
+7 local trees,after_tool,user_4f6150da,0.290732
+7 local trees,after_tool,user_5aef0aa1,0.461132
+7 local trees,after_tool,user_713b9ad6,0.719849
+7 local trees,after_tool,user_8564fcca,0.526195
+7 local trees,after_tool,user_8f0d1c58,0.1051
+7 local trees,after_tool,user_945bd434,0.411746
+7 local trees,after_tool,user_95bac259,0.399505
+7 local trees,after_tool,user_98c35388,0.53235
+7 local trees,after_tool,user_9be6c295,0.575924
+7 local trees,after_tool,user_a11b5273,0.367823
+7 local trees,after_tool,user_a442b9c8,0.381028
+7 local trees,after_tool,user_b23004fb,0.517675
+7 local trees,after_tool,user_b87fa13e,0.53083
+7 local trees,after_tool,user_b8c64253,0.488946
+7 local trees,after_tool,user_c70e0b0e,0.772609
+7 local trees,after_tool,user_d317b646,0.607093
+7 local trees,after_tool,user_e761fff2,0.397403
+7 local trees,after_tool,user_ec128d0d,0.391293
+7 local trees,after_tool,user_ed2c7c76,0.282895
+7 local trees,after_no_tool,user_0596f8fb,0.988058
+7 local trees,after_no_tool,user_14b3ad03,0.9645
+7 local trees,after_no_tool,user_1d4f7b9c,0.769456
+7 local trees,after_no_tool,user_204453b8,0.927843
+7 local trees,after_no_tool,user_232d59a5,1.0
+7 local trees,after_no_tool,user_28a23203,1.0
+7 local trees,after_no_tool,user_302ef0b1,0.922389
+7 local trees,after_no_tool,user_323bb370,0.977173
+7 local trees,after_no_tool,user_3f1f317e,0.990949
+7 local trees,after_no_tool,user_42ea2bc5,0.957762
+7 local trees,after_no_tool,user_4f6150da,0.983602
+7 local trees,after_no_tool,user_5aef0aa1,0.987442
+7 local trees,after_no_tool,user_713b9ad6,0.997706
+7 local trees,after_no_tool,user_8564fcca,0.939407
+7 local trees,after_no_tool,user_8f0d1c58,1.0
+7 local trees,after_no_tool,user_945bd434,0.887073
+7 local trees,after_no_tool,user_95bac259,0.995818
+7 local trees,after_no_tool,user_98c35388,0.796194
+7 local trees,after_no_tool,user_9be6c295,0.951798
+7 local trees,after_no_tool,user_a11b5273,0.936039
+7 local trees,after_no_tool,user_a442b9c8,0.937183
+7 local trees,after_no_tool,user_b23004fb,0.979856
+7 local trees,after_no_tool,user_b87fa13e,0.900095
+7 local trees,after_no_tool,user_b8c64253,0.959448
+7 local trees,after_no_tool,user_c70e0b0e,1.0
+7 local trees,after_no_tool,user_d317b646,0.981937
+7 local trees,after_no_tool,user_e761fff2,0.93105
+7 local trees,after_no_tool,user_ec128d0d,0.929118
+7 local trees,after_no_tool,user_ed2c7c76,0.937959
+7 local trees,first_50,user_0596f8fb,0.460775
+7 local trees,first_50,user_14b3ad03,0.803908
+7 local trees,first_50,user_1d4f7b9c,0.360904
+7 local trees,first_50,user_204453b8,0.284566
+7 local trees,first_50,user_28a23203,0.731446
+7 local trees,first_50,user_302ef0b1,0.249692
+7 local trees,first_50,user_323bb370,0.073889
+7 local trees,first_50,user_3f1f317e,0.311447
+7 local trees,first_50,user_42ea2bc5,0.28185
+7 local trees,first_50,user_4f6150da,0.758123
+7 local trees,first_50,user_5aef0aa1,0.39046
+7 local trees,first_50,user_713b9ad6,0.385995
+7 local trees,first_50,user_8564fcca,0.02
+7 local trees,first_50,user_8f0d1c58,0.322371
+7 local trees,first_50,user_945bd434,0.287261
+7 local trees,first_50,user_95bac259,0.249583
+7 local trees,first_50,user_98c35388,0.468967
+7 local trees,first_50,user_a11b5273,0.267432
+7 local trees,first_50,user_a442b9c8,0.252132
+7 local trees,first_50,user_b23004fb,0.453627
+7 local trees,first_50,user_b87fa13e,0.112102
+7 local trees,first_50,user_b8c64253,0.364338
+7 local trees,first_50,user_c70e0b0e,0.625507
+7 local trees,first_50,user_d317b646,0.555251
+7 local trees,first_50,user_ec128d0d,0.237498
+7 local trees,first_50,user_ed2c7c76,0.260652
+7 local trees,50_to_200,user_0596f8fb,0.3885
+7 local trees,50_to_200,user_14b3ad03,0.79643
+7 local trees,50_to_200,user_1d4f7b9c,0.407695
+7 local trees,50_to_200,user_204453b8,0.22068
+7 local trees,50_to_200,user_232d59a5,0.240065
+7 local trees,50_to_200,user_28a23203,0.832137
+7 local trees,50_to_200,user_302ef0b1,0.315685
+7 local trees,50_to_200,user_323bb370,0.059504
+7 local trees,50_to_200,user_3f1f317e,0.665293
+7 local trees,50_to_200,user_42ea2bc5,0.901986
+7 local trees,50_to_200,user_4f6150da,0.781194
+7 local trees,50_to_200,user_5aef0aa1,0.829524
+7 local trees,50_to_200,user_713b9ad6,0.704749
+7 local trees,50_to_200,user_8564fcca,0.586635
+7 local trees,50_to_200,user_8f0d1c58,0.802885
+7 local trees,50_to_200,user_945bd434,0.489298
+7 local trees,50_to_200,user_95bac259,0.37188
+7 local trees,50_to_200,user_98c35388,0.572842
+7 local trees,50_to_200,user_a11b5273,0.094185
+7 local trees,50_to_200,user_a442b9c8,0.423254
+7 local trees,50_to_200,user_b23004fb,0.860983
+7 local trees,50_to_200,user_b87fa13e,0.440448
+7 local trees,50_to_200,user_b8c64253,0.558572
+7 local trees,50_to_200,user_c70e0b0e,0.805812
+7 local trees,50_to_200,user_d317b646,0.519369
+7 local trees,50_to_200,user_e761fff2,0.045541
+7 local trees,50_to_200,user_ec128d0d,0.225089
+7 local trees,50_to_200,user_ed2c7c76,0.496539
+7 local trees,200_to_1000,user_0596f8fb,0.875437
+7 local trees,200_to_1000,user_14b3ad03,0.526769
+7 local trees,200_to_1000,user_1d4f7b9c,0.487554
+7 local trees,200_to_1000,user_204453b8,0.47302
+7 local trees,200_to_1000,user_232d59a5,0.646472
+7 local trees,200_to_1000,user_28a23203,1.0
+7 local trees,200_to_1000,user_302ef0b1,0.724711
+7 local trees,200_to_1000,user_323bb370,0.67888
+7 local trees,200_to_1000,user_3f1f317e,0.905987
+7 local trees,200_to_1000,user_42ea2bc5,0.891251
+7 local trees,200_to_1000,user_4f6150da,0.640046
+7 local trees,200_to_1000,user_5aef0aa1,0.84008
+7 local trees,200_to_1000,user_713b9ad6,0.869137
+7 local trees,200_to_1000,user_8564fcca,0.769947
+7 local trees,200_to_1000,user_8f0d1c58,0.732959
+7 local trees,200_to_1000,user_945bd434,0.770465
+7 local trees,200_to_1000,user_95bac259,0.78711
+7 local trees,200_to_1000,user_98c35388,0.604728
+7 local trees,200_to_1000,user_9be6c295,0.069875
+7 local trees,200_to_1000,user_a11b5273,0.608724
+7 local trees,200_to_1000,user_a442b9c8,0.561124
+7 local trees,200_to_1000,user_b23004fb,0.845042
+7 local trees,200_to_1000,user_b87fa13e,0.752863
+7 local trees,200_to_1000,user_b8c64253,0.820827
+7 local trees,200_to_1000,user_c70e0b0e,0.81612
+7 local trees,200_to_1000,user_d317b646,0.661055
+7 local trees,200_to_1000,user_e761fff2,0.514345
+7 local trees,200_to_1000,user_ec128d0d,0.761939
+7 local trees,200_to_1000,user_ed2c7c76,0.673615
+7 local trees,over_1000,user_1d4f7b9c,0.737304
+7 local trees,over_1000,user_302ef0b1,0.571231
+7 local trees,over_1000,user_323bb370,0.862313
+7 local trees,over_1000,user_3f1f317e,0.797616
+7 local trees,over_1000,user_4f6150da,0.784868
+7 local trees,over_1000,user_5aef0aa1,0.8624
+7 local trees,over_1000,user_713b9ad6,0.826972
+7 local trees,over_1000,user_95bac259,0.793409
+7 local trees,over_1000,user_9be6c295,0.784081
+7 local trees,over_1000,user_a11b5273,0.652033
+7 local trees,over_1000,user_a442b9c8,0.553173
+7 local trees,over_1000,user_b23004fb,0.880248
+7 local trees,over_1000,user_b87fa13e,0.773363
+7 local trees,over_1000,user_d317b646,0.846761
+7 local trees,over_1000,user_e761fff2,0.704681
+7 local trees,over_1000,user_ed2c7c76,0.871863
+6 gru memory wiped,all,user_0596f8fb,0.706361
+6 gru memory wiped,all,user_14b3ad03,0.829798
+6 gru memory wiped,all,user_1d4f7b9c,0.822681
+6 gru memory wiped,all,user_204453b8,0.671284
+6 gru memory wiped,all,user_232d59a5,0.839657
+6 gru memory wiped,all,user_28a23203,0.97452
+6 gru memory wiped,all,user_302ef0b1,0.60637
+6 gru memory wiped,all,user_323bb370,0.836248
+6 gru memory wiped,all,user_3f1f317e,0.924825
+6 gru memory wiped,all,user_42ea2bc5,0.936749
+6 gru memory wiped,all,user_4f6150da,0.849083
+6 gru memory wiped,all,user_5aef0aa1,0.882234
+6 gru memory wiped,all,user_713b9ad6,0.862445
+6 gru memory wiped,all,user_8564fcca,0.816151
+6 gru memory wiped,all,user_8f0d1c58,0.906742
+6 gru memory wiped,all,user_945bd434,0.731138
+6 gru memory wiped,all,user_95bac259,0.865567
+6 gru memory wiped,all,user_98c35388,0.704184
+6 gru memory wiped,all,user_9be6c295,0.807323
+6 gru memory wiped,all,user_a11b5273,0.722634
+6 gru memory wiped,all,user_a442b9c8,0.669146
+6 gru memory wiped,all,user_b23004fb,0.912309
+6 gru memory wiped,all,user_b87fa13e,0.849681
+6 gru memory wiped,all,user_b8c64253,0.885979
+6 gru memory wiped,all,user_c70e0b0e,0.88653
+6 gru memory wiped,all,user_d317b646,0.811235
+6 gru memory wiped,all,user_e761fff2,0.760142
+6 gru memory wiped,all,user_ec128d0d,0.896997
+6 gru memory wiped,all,user_ed2c7c76,0.880137
+6 gru memory wiped,after_tool,user_0596f8fb,0.443259
+6 gru memory wiped,after_tool,user_14b3ad03,0.63742
+6 gru memory wiped,after_tool,user_1d4f7b9c,0.620928
+6 gru memory wiped,after_tool,user_204453b8,0.496836
+6 gru memory wiped,after_tool,user_232d59a5,0.661953
+6 gru memory wiped,after_tool,user_28a23203,0.954777
+6 gru memory wiped,after_tool,user_302ef0b1,0.392675
+6 gru memory wiped,after_tool,user_323bb370,0.422715
+6 gru memory wiped,after_tool,user_3f1f317e,0.875382
+6 gru memory wiped,after_tool,user_42ea2bc5,0.363628
+6 gru memory wiped,after_tool,user_4f6150da,0.567068
+6 gru memory wiped,after_tool,user_5aef0aa1,0.574373
+6 gru memory wiped,after_tool,user_713b9ad6,0.759
+6 gru memory wiped,after_tool,user_8564fcca,0.607427
+6 gru memory wiped,after_tool,user_8f0d1c58,0.591111
+6 gru memory wiped,after_tool,user_945bd434,0.697664
+6 gru memory wiped,after_tool,user_95bac259,0.609221
+6 gru memory wiped,after_tool,user_98c35388,0.668878
+6 gru memory wiped,after_tool,user_9be6c295,0.6236
+6 gru memory wiped,after_tool,user_a11b5273,0.535682
+6 gru memory wiped,after_tool,user_a442b9c8,0.580552
+6 gru memory wiped,after_tool,user_b23004fb,0.646907
+6 gru memory wiped,after_tool,user_b87fa13e,0.661746
+6 gru memory wiped,after_tool,user_b8c64253,0.749345
+6 gru memory wiped,after_tool,user_c70e0b0e,0.819476
+6 gru memory wiped,after_tool,user_d317b646,0.705549
+6 gru memory wiped,after_tool,user_e761fff2,0.528654
+6 gru memory wiped,after_tool,user_ec128d0d,0.740717
+6 gru memory wiped,after_tool,user_ed2c7c76,0.405357
+6 gru memory wiped,after_no_tool,user_0596f8fb,0.831671
+6 gru memory wiped,after_no_tool,user_14b3ad03,0.958604
+6 gru memory wiped,after_no_tool,user_1d4f7b9c,0.837403
+6 gru memory wiped,after_no_tool,user_204453b8,0.98877
+6 gru memory wiped,after_no_tool,user_232d59a5,1.0
+6 gru memory wiped,after_no_tool,user_28a23203,1.0
+6 gru memory wiped,after_no_tool,user_302ef0b1,0.914259
+6 gru memory wiped,after_no_tool,user_323bb370,0.943084
+6 gru memory wiped,after_no_tool,user_3f1f317e,0.985089
+6 gru memory wiped,after_no_tool,user_42ea2bc5,0.991489
+6 gru memory wiped,after_no_tool,user_4f6150da,0.99278
+6 gru memory wiped,after_no_tool,user_5aef0aa1,0.979089
+6 gru memory wiped,after_no_tool,user_713b9ad6,0.989873
+6 gru memory wiped,after_no_tool,user_8564fcca,0.914276
+6 gru memory wiped,after_no_tool,user_8f0d1c58,1.0
+6 gru memory wiped,after_no_tool,user_945bd434,0.859075
+6 gru memory wiped,after_no_tool,user_95bac259,0.998525
+6 gru memory wiped,after_no_tool,user_98c35388,0.81273
+6 gru memory wiped,after_no_tool,user_9be6c295,0.957299
+6 gru memory wiped,after_no_tool,user_a11b5273,0.945143
+6 gru memory wiped,after_no_tool,user_a442b9c8,0.863491
+6 gru memory wiped,after_no_tool,user_b23004fb,0.989525
+6 gru memory wiped,after_no_tool,user_b87fa13e,0.955873
+6 gru memory wiped,after_no_tool,user_b8c64253,0.97919
+6 gru memory wiped,after_no_tool,user_c70e0b0e,1.0
+6 gru memory wiped,after_no_tool,user_d317b646,0.968524
+6 gru memory wiped,after_no_tool,user_e761fff2,0.965568
+6 gru memory wiped,after_no_tool,user_ec128d0d,0.979864
+6 gru memory wiped,after_no_tool,user_ed2c7c76,0.930369
+6 gru memory wiped,first_50,user_0596f8fb,0.883503
+6 gru memory wiped,first_50,user_14b3ad03,0.931143
+6 gru memory wiped,first_50,user_1d4f7b9c,0.554852
+6 gru memory wiped,first_50,user_204453b8,0.869334
+6 gru memory wiped,first_50,user_28a23203,0.985139
+6 gru memory wiped,first_50,user_302ef0b1,0.757833
+6 gru memory wiped,first_50,user_323bb370,0.777341
+6 gru memory wiped,first_50,user_3f1f317e,0.668861
+6 gru memory wiped,first_50,user_42ea2bc5,0.976211
+6 gru memory wiped,first_50,user_4f6150da,0.997294
+6 gru memory wiped,first_50,user_5aef0aa1,0.918341
+6 gru memory wiped,first_50,user_713b9ad6,0.878274
+6 gru memory wiped,first_50,user_8564fcca,0.180556
+6 gru memory wiped,first_50,user_8f0d1c58,0.992181
+6 gru memory wiped,first_50,user_945bd434,0.635525
+6 gru memory wiped,first_50,user_95bac259,0.457476
+6 gru memory wiped,first_50,user_98c35388,0.717865
+6 gru memory wiped,first_50,user_a11b5273,0.510103
+6 gru memory wiped,first_50,user_a442b9c8,0.64769
+6 gru memory wiped,first_50,user_b23004fb,0.96111
+6 gru memory wiped,first_50,user_b87fa13e,0.178303
+6 gru memory wiped,first_50,user_b8c64253,0.929498
+6 gru memory wiped,first_50,user_c70e0b0e,0.998889
+6 gru memory wiped,first_50,user_d317b646,0.752987
+6 gru memory wiped,first_50,user_ec128d0d,0.865619
+6 gru memory wiped,first_50,user_ed2c7c76,0.752372
+6 gru memory wiped,50_to_200,user_0596f8fb,0.568765
+6 gru memory wiped,50_to_200,user_14b3ad03,0.960675
+6 gru memory wiped,50_to_200,user_1d4f7b9c,0.664014
+6 gru memory wiped,50_to_200,user_204453b8,0.535998
+6 gru memory wiped,50_to_200,user_232d59a5,0.736645
+6 gru memory wiped,50_to_200,user_28a23203,0.976226
+6 gru memory wiped,50_to_200,user_302ef0b1,0.734508
+6 gru memory wiped,50_to_200,user_323bb370,0.314781
+6 gru memory wiped,50_to_200,user_3f1f317e,0.939271
+6 gru memory wiped,50_to_200,user_42ea2bc5,0.950986
+6 gru memory wiped,50_to_200,user_4f6150da,0.994285
+6 gru memory wiped,50_to_200,user_5aef0aa1,0.890357
+6 gru memory wiped,50_to_200,user_713b9ad6,0.718688
+6 gru memory wiped,50_to_200,user_8564fcca,0.733618
+6 gru memory wiped,50_to_200,user_8f0d1c58,0.920353
+6 gru memory wiped,50_to_200,user_945bd434,0.799076
+6 gru memory wiped,50_to_200,user_95bac259,0.733239
+6 gru memory wiped,50_to_200,user_98c35388,0.668719
+6 gru memory wiped,50_to_200,user_a11b5273,0.708863
+6 gru memory wiped,50_to_200,user_a442b9c8,0.917197
+6 gru memory wiped,50_to_200,user_b23004fb,0.917997
+6 gru memory wiped,50_to_200,user_b87fa13e,0.897739
+6 gru memory wiped,50_to_200,user_b8c64253,0.885978
+6 gru memory wiped,50_to_200,user_c70e0b0e,0.907377
+6 gru memory wiped,50_to_200,user_d317b646,0.666292
+6 gru memory wiped,50_to_200,user_e761fff2,0.038235
+6 gru memory wiped,50_to_200,user_ec128d0d,0.913032
+6 gru memory wiped,50_to_200,user_ed2c7c76,0.864247
+6 gru memory wiped,200_to_1000,user_0596f8fb,0.879219
+6 gru memory wiped,200_to_1000,user_14b3ad03,0.762949
+6 gru memory wiped,200_to_1000,user_1d4f7b9c,0.846161
+6 gru memory wiped,200_to_1000,user_204453b8,0.679829
+6 gru memory wiped,200_to_1000,user_232d59a5,0.864396
+6 gru memory wiped,200_to_1000,user_28a23203,1.0
+6 gru memory wiped,200_to_1000,user_302ef0b1,0.774886
+6 gru memory wiped,200_to_1000,user_323bb370,0.783735
+6 gru memory wiped,200_to_1000,user_3f1f317e,0.975225
+6 gru memory wiped,200_to_1000,user_42ea2bc5,0.928152
+6 gru memory wiped,200_to_1000,user_4f6150da,0.88519
+6 gru memory wiped,200_to_1000,user_5aef0aa1,0.86196
+6 gru memory wiped,200_to_1000,user_713b9ad6,0.900761
+6 gru memory wiped,200_to_1000,user_8564fcca,0.843667
+6 gru memory wiped,200_to_1000,user_8f0d1c58,0.797352
+6 gru memory wiped,200_to_1000,user_945bd434,0.722515
+6 gru memory wiped,200_to_1000,user_95bac259,0.912962
+6 gru memory wiped,200_to_1000,user_98c35388,0.72516
+6 gru memory wiped,200_to_1000,user_9be6c295,0.297317
+6 gru memory wiped,200_to_1000,user_a11b5273,0.797485
+6 gru memory wiped,200_to_1000,user_a442b9c8,0.621869
+6 gru memory wiped,200_to_1000,user_b23004fb,0.931488
+6 gru memory wiped,200_to_1000,user_b87fa13e,0.865802
+6 gru memory wiped,200_to_1000,user_b8c64253,0.888007
+6 gru memory wiped,200_to_1000,user_c70e0b0e,0.813106
+6 gru memory wiped,200_to_1000,user_d317b646,0.800577
+6 gru memory wiped,200_to_1000,user_e761fff2,0.628939
+6 gru memory wiped,200_to_1000,user_ec128d0d,0.887953
+6 gru memory wiped,200_to_1000,user_ed2c7c76,0.734057
+6 gru memory wiped,over_1000,user_1d4f7b9c,0.813592
+6 gru memory wiped,over_1000,user_302ef0b1,0.596949
+6 gru memory wiped,over_1000,user_323bb370,0.840468
+6 gru memory wiped,over_1000,user_3f1f317e,0.818829
+6 gru memory wiped,over_1000,user_4f6150da,0.81358
+6 gru memory wiped,over_1000,user_5aef0aa1,0.887198
+6 gru memory wiped,over_1000,user_713b9ad6,0.848054
+6 gru memory wiped,over_1000,user_95bac259,0.860078
+6 gru memory wiped,over_1000,user_9be6c295,0.809604
+6 gru memory wiped,over_1000,user_a11b5273,0.714045
+6 gru memory wiped,over_1000,user_a442b9c8,0.648828
+6 gru memory wiped,over_1000,user_b23004fb,0.908434
+6 gru memory wiped,over_1000,user_b87fa13e,0.845423
+6 gru memory wiped,over_1000,user_d317b646,0.909407
+6 gru memory wiped,over_1000,user_e761fff2,0.778762
+6 gru memory wiped,over_1000,user_ed2c7c76,0.894256
+5 trees + session,all,user_0596f8fb,0.791398
+5 trees + session,all,user_14b3ad03,0.838401
+5 trees + session,all,user_1d4f7b9c,0.821816
+5 trees + session,all,user_204453b8,0.703293
+5 trees + session,all,user_232d59a5,0.831517
+5 trees + session,all,user_28a23203,0.990482
+5 trees + session,all,user_302ef0b1,0.602585
+5 trees + session,all,user_323bb370,0.86777
+5 trees + session,all,user_3f1f317e,0.917706
+5 trees + session,all,user_42ea2bc5,0.937619
+5 trees + session,all,user_4f6150da,0.859844
+5 trees + session,all,user_5aef0aa1,0.89171
+5 trees + session,all,user_713b9ad6,0.870632
+5 trees + session,all,user_8564fcca,0.851879
+5 trees + session,all,user_8f0d1c58,0.930384
+5 trees + session,all,user_945bd434,0.724995
+5 trees + session,all,user_95bac259,0.864584
+5 trees + session,all,user_98c35388,0.701787
+5 trees + session,all,user_9be6c295,0.811515
+5 trees + session,all,user_a11b5273,0.740566
+5 trees + session,all,user_a442b9c8,0.682168
+5 trees + session,all,user_b23004fb,0.916911
+5 trees + session,all,user_b87fa13e,0.852507
+5 trees + session,all,user_b8c64253,0.887667
+5 trees + session,all,user_c70e0b0e,0.892689
+5 trees + session,all,user_d317b646,0.829809
+5 trees + session,all,user_e761fff2,0.76325
+5 trees + session,all,user_ec128d0d,0.898173
+5 trees + session,all,user_ed2c7c76,0.914049
+5 trees + session,after_tool,user_0596f8fb,0.52715
+5 trees + session,after_tool,user_14b3ad03,0.677924
+5 trees + session,after_tool,user_1d4f7b9c,0.657056
+5 trees + session,after_tool,user_204453b8,0.561773
+5 trees + session,after_tool,user_232d59a5,0.653705
+5 trees + session,after_tool,user_28a23203,0.983752
+5 trees + session,after_tool,user_302ef0b1,0.394491
+5 trees + session,after_tool,user_323bb370,0.465449
+5 trees + session,after_tool,user_3f1f317e,0.858721
+5 trees + session,after_tool,user_42ea2bc5,0.348636
+5 trees + session,after_tool,user_4f6150da,0.580449
+5 trees + session,after_tool,user_5aef0aa1,0.606451
+5 trees + session,after_tool,user_713b9ad6,0.769136
+5 trees + session,after_tool,user_8564fcca,0.681142
+5 trees + session,after_tool,user_8f0d1c58,0.63172
+5 trees + session,after_tool,user_945bd434,0.719691
+5 trees + session,after_tool,user_95bac259,0.61925
+5 trees + session,after_tool,user_98c35388,0.692152
+5 trees + session,after_tool,user_9be6c295,0.630586
+5 trees + session,after_tool,user_a11b5273,0.573654
+5 trees + session,after_tool,user_a442b9c8,0.592634
+5 trees + session,after_tool,user_b23004fb,0.677437
+5 trees + session,after_tool,user_b87fa13e,0.678914
+5 trees + session,after_tool,user_b8c64253,0.742957
+5 trees + session,after_tool,user_c70e0b0e,0.831093
+5 trees + session,after_tool,user_d317b646,0.735312
+5 trees + session,after_tool,user_e761fff2,0.541448
+5 trees + session,after_tool,user_ec128d0d,0.756411
+5 trees + session,after_tool,user_ed2c7c76,0.422593
+5 trees + session,after_no_tool,user_0596f8fb,0.906976
+5 trees + session,after_no_tool,user_14b3ad03,0.957915
+5 trees + session,after_no_tool,user_1d4f7b9c,0.833436
+5 trees + session,after_no_tool,user_204453b8,0.939519
+5 trees + session,after_no_tool,user_232d59a5,1.0
+5 trees + session,after_no_tool,user_28a23203,1.0
+5 trees + session,after_no_tool,user_302ef0b1,0.894434
+5 trees + session,after_no_tool,user_323bb370,0.982739
+5 trees + session,after_no_tool,user_3f1f317e,0.998148
+5 trees + session,after_no_tool,user_42ea2bc5,0.994267
+5 trees + session,after_no_tool,user_4f6150da,0.993178
+5 trees + session,after_no_tool,user_5aef0aa1,0.98279
+5 trees + session,after_no_tool,user_713b9ad6,0.998476
+5 trees + session,after_no_tool,user_8564fcca,0.951011
+5 trees + session,after_no_tool,user_8f0d1c58,1.0
+5 trees + session,after_no_tool,user_945bd434,0.823361
+5 trees + session,after_no_tool,user_95bac259,0.992391
+5 trees + session,after_no_tool,user_98c35388,0.752108
+5 trees + session,after_no_tool,user_9be6c295,0.956277
+5 trees + session,after_no_tool,user_a11b5273,0.942448
+5 trees + session,after_no_tool,user_a442b9c8,0.866001
+5 trees + session,after_no_tool,user_b23004fb,0.987395
+5 trees + session,after_no_tool,user_b87fa13e,0.951388
+5 trees + session,after_no_tool,user_b8c64253,0.971764
+5 trees + session,after_no_tool,user_c70e0b0e,1.0
+5 trees + session,after_no_tool,user_d317b646,0.962228
+5 trees + session,after_no_tool,user_e761fff2,0.948346
+5 trees + session,after_no_tool,user_ec128d0d,0.973699
+5 trees + session,after_no_tool,user_ed2c7c76,0.970769
+5 trees + session,first_50,user_0596f8fb,0.940769
+5 trees + session,first_50,user_14b3ad03,0.934245
+5 trees + session,first_50,user_1d4f7b9c,0.496509
+5 trees + session,first_50,user_204453b8,0.892106
+5 trees + session,first_50,user_28a23203,0.987627
+5 trees + session,first_50,user_302ef0b1,0.701316
+5 trees + session,first_50,user_323bb370,0.821429
+5 trees + session,first_50,user_3f1f317e,0.708397
+5 trees + session,first_50,user_42ea2bc5,0.958301
+5 trees + session,first_50,user_4f6150da,0.997835
+5 trees + session,first_50,user_5aef0aa1,0.932651
+5 trees + session,first_50,user_713b9ad6,0.810974
+5 trees + session,first_50,user_8564fcca,1.0
+5 trees + session,first_50,user_8f0d1c58,1.0
+5 trees + session,first_50,user_945bd434,0.63519
+5 trees + session,first_50,user_95bac259,0.473035
+5 trees + session,first_50,user_98c35388,0.734497
+5 trees + session,first_50,user_a11b5273,0.568633
+5 trees + session,first_50,user_a442b9c8,0.683813
+5 trees + session,first_50,user_b23004fb,0.96766
+5 trees + session,first_50,user_b87fa13e,0.150613
+5 trees + session,first_50,user_b8c64253,0.953431
+5 trees + session,first_50,user_c70e0b0e,0.998333
+5 trees + session,first_50,user_d317b646,0.808628
+5 trees + session,first_50,user_ec128d0d,0.856304
+5 trees + session,first_50,user_ed2c7c76,0.767806
+5 trees + session,50_to_200,user_0596f8fb,0.706787
+5 trees + session,50_to_200,user_14b3ad03,0.965635
+5 trees + session,50_to_200,user_1d4f7b9c,0.632676
+5 trees + session,50_to_200,user_204453b8,0.620899
+5 trees + session,50_to_200,user_232d59a5,0.668787
+5 trees + session,50_to_200,user_28a23203,0.991119
+5 trees + session,50_to_200,user_302ef0b1,0.735987
+5 trees + session,50_to_200,user_323bb370,0.248717
+5 trees + session,50_to_200,user_3f1f317e,0.94585
+5 trees + session,50_to_200,user_42ea2bc5,0.950776
+5 trees + session,50_to_200,user_4f6150da,0.995073
+5 trees + session,50_to_200,user_5aef0aa1,0.903026
+5 trees + session,50_to_200,user_713b9ad6,0.79866
+5 trees + session,50_to_200,user_8564fcca,0.795788
+5 trees + session,50_to_200,user_8f0d1c58,0.963915
+5 trees + session,50_to_200,user_945bd434,0.759813
+5 trees + session,50_to_200,user_95bac259,0.708391
+5 trees + session,50_to_200,user_98c35388,0.668191
+5 trees + session,50_to_200,user_a11b5273,0.725416
+5 trees + session,50_to_200,user_a442b9c8,0.909473
+5 trees + session,50_to_200,user_b23004fb,0.913166
+5 trees + session,50_to_200,user_b87fa13e,0.909398
+5 trees + session,50_to_200,user_b8c64253,0.885293
+5 trees + session,50_to_200,user_c70e0b0e,0.89695
+5 trees + session,50_to_200,user_d317b646,0.695332
+5 trees + session,50_to_200,user_e761fff2,0.056478
+5 trees + session,50_to_200,user_ec128d0d,0.891879
+5 trees + session,50_to_200,user_ed2c7c76,0.887569
+5 trees + session,200_to_1000,user_0596f8fb,0.904444
+5 trees + session,200_to_1000,user_14b3ad03,0.737952
+5 trees + session,200_to_1000,user_1d4f7b9c,0.842093
+5 trees + session,200_to_1000,user_204453b8,0.687034
+5 trees + session,200_to_1000,user_232d59a5,0.881237
+5 trees + session,200_to_1000,user_28a23203,1.0
+5 trees + session,200_to_1000,user_302ef0b1,0.7641
+5 trees + session,200_to_1000,user_323bb370,0.8153
+5 trees + session,200_to_1000,user_3f1f317e,0.955904
+5 trees + session,200_to_1000,user_42ea2bc5,0.931052
+5 trees + session,200_to_1000,user_4f6150da,0.897459
+5 trees + session,200_to_1000,user_5aef0aa1,0.865096
+5 trees + session,200_to_1000,user_713b9ad6,0.895778
+5 trees + session,200_to_1000,user_8564fcca,0.871331
+5 trees + session,200_to_1000,user_8f0d1c58,0.756065
+5 trees + session,200_to_1000,user_945bd434,0.714356
+5 trees + session,200_to_1000,user_95bac259,0.903196
+5 trees + session,200_to_1000,user_98c35388,0.753019
+5 trees + session,200_to_1000,user_9be6c295,0.305287
+5 trees + session,200_to_1000,user_a11b5273,0.807612
+5 trees + session,200_to_1000,user_a442b9c8,0.639573
+5 trees + session,200_to_1000,user_b23004fb,0.930933
+5 trees + session,200_to_1000,user_b87fa13e,0.860401
+5 trees + session,200_to_1000,user_b8c64253,0.88328
+5 trees + session,200_to_1000,user_c70e0b0e,0.855956
+5 trees + session,200_to_1000,user_d317b646,0.821867
+5 trees + session,200_to_1000,user_e761fff2,0.63538
+5 trees + session,200_to_1000,user_ec128d0d,0.895308
+5 trees + session,200_to_1000,user_ed2c7c76,0.746484
+5 trees + session,over_1000,user_1d4f7b9c,0.809803
+5 trees + session,over_1000,user_302ef0b1,0.592003
+5 trees + session,over_1000,user_323bb370,0.87165
+5 trees + session,over_1000,user_3f1f317e,0.824688
+5 trees + session,over_1000,user_4f6150da,0.819842
+5 trees + session,over_1000,user_5aef0aa1,0.898801
+5 trees + session,over_1000,user_713b9ad6,0.862115
+5 trees + session,over_1000,user_95bac259,0.870158
+5 trees + session,over_1000,user_9be6c295,0.814512
+5 trees + session,over_1000,user_a11b5273,0.724522
+5 trees + session,over_1000,user_a442b9c8,0.679682
+5 trees + session,over_1000,user_b23004fb,0.913341
+5 trees + session,over_1000,user_b87fa13e,0.848524
+5 trees + session,over_1000,user_d317b646,0.918427
+5 trees + session,over_1000,user_e761fff2,0.782015
+5 trees + session,over_1000,user_ed2c7c76,0.922112
+5+ trees,all,user_0596f8fb,0.757983
+5+ trees,all,user_14b3ad03,0.853104
+5+ trees,all,user_1d4f7b9c,0.831033
+5+ trees,all,user_204453b8,0.71182
+5+ trees,all,user_232d59a5,0.825299
+5+ trees,all,user_28a23203,0.966992
+5+ trees,all,user_302ef0b1,0.61714
+5+ trees,all,user_323bb370,0.872521
+5+ trees,all,user_3f1f317e,0.928837
+5+ trees,all,user_42ea2bc5,0.937426
+5+ trees,all,user_4f6150da,0.862477
+5+ trees,all,user_5aef0aa1,0.898429
+5+ trees,all,user_713b9ad6,0.888554
+5+ trees,all,user_8564fcca,0.855058
+5+ trees,all,user_8f0d1c58,0.918091
+5+ trees,all,user_945bd434,0.730524
+5+ trees,all,user_95bac259,0.879775
+5+ trees,all,user_98c35388,0.716588
+5+ trees,all,user_9be6c295,0.822063
+5+ trees,all,user_a11b5273,0.738943
+5+ trees,all,user_a442b9c8,0.715307
+5+ trees,all,user_b23004fb,0.926464
+5+ trees,all,user_b87fa13e,0.865186
+5+ trees,all,user_b8c64253,0.905541
+5+ trees,all,user_c70e0b0e,0.90771
+5+ trees,all,user_d317b646,0.830413
+5+ trees,all,user_e761fff2,0.7783
+5+ trees,all,user_ec128d0d,0.878828
+5+ trees,all,user_ed2c7c76,0.920742
+5+ trees,after_tool,user_0596f8fb,0.495911
+5+ trees,after_tool,user_14b3ad03,0.696277
+5+ trees,after_tool,user_1d4f7b9c,0.669551
+5+ trees,after_tool,user_204453b8,0.583698
+5+ trees,after_tool,user_232d59a5,0.646543
+5+ trees,after_tool,user_28a23203,0.936305
+5+ trees,after_tool,user_302ef0b1,0.418541
+5+ trees,after_tool,user_323bb370,0.511215
+5+ trees,after_tool,user_3f1f317e,0.880588
+5+ trees,after_tool,user_42ea2bc5,0.350123
+5+ trees,after_tool,user_4f6150da,0.590677
+5+ trees,after_tool,user_5aef0aa1,0.621355
+5+ trees,after_tool,user_713b9ad6,0.809137
+5+ trees,after_tool,user_8564fcca,0.725708
+5+ trees,after_tool,user_8f0d1c58,0.595549
+5+ trees,after_tool,user_945bd434,0.726417
+5+ trees,after_tool,user_95bac259,0.648436
+5+ trees,after_tool,user_98c35388,0.715897
+5+ trees,after_tool,user_9be6c295,0.651704
+5+ trees,after_tool,user_a11b5273,0.564024
+5+ trees,after_tool,user_a442b9c8,0.635369
+5+ trees,after_tool,user_b23004fb,0.717933
+5+ trees,after_tool,user_b87fa13e,0.699322
+5+ trees,after_tool,user_b8c64253,0.779492
+5+ trees,after_tool,user_c70e0b0e,0.865277
+5+ trees,after_tool,user_d317b646,0.740297
+5+ trees,after_tool,user_e761fff2,0.557356
+5+ trees,after_tool,user_ec128d0d,0.72961
+5+ trees,after_tool,user_ed2c7c76,0.470522
+5+ trees,after_no_tool,user_0596f8fb,0.893694
+5+ trees,after_no_tool,user_14b3ad03,0.969892
+5+ trees,after_no_tool,user_1d4f7b9c,0.843811
+5+ trees,after_no_tool,user_204453b8,0.916729
+5+ trees,after_no_tool,user_232d59a5,1.0
+5+ trees,after_no_tool,user_28a23203,1.0
+5+ trees,after_no_tool,user_302ef0b1,0.906981
+5+ trees,after_no_tool,user_323bb370,0.971034
+5+ trees,after_no_tool,user_3f1f317e,0.9963
+5+ trees,after_no_tool,user_42ea2bc5,0.994801
+5+ trees,after_no_tool,user_4f6150da,0.995298
+5+ trees,after_no_tool,user_5aef0aa1,0.989716
+5+ trees,after_no_tool,user_713b9ad6,0.999033
+5+ trees,after_no_tool,user_8564fcca,0.928097
+5+ trees,after_no_tool,user_8f0d1c58,1.0
+5+ trees,after_no_tool,user_945bd434,0.680768
+5+ trees,after_no_tool,user_95bac259,0.997549
+5+ trees,after_no_tool,user_98c35388,0.775133
+5+ trees,after_no_tool,user_9be6c295,0.956254
+5+ trees,after_no_tool,user_a11b5273,0.950064
+5+ trees,after_no_tool,user_a442b9c8,0.904218
+5+ trees,after_no_tool,user_b23004fb,0.987044
+5+ trees,after_no_tool,user_b87fa13e,0.964107
+5+ trees,after_no_tool,user_b8c64253,0.989468
+5+ trees,after_no_tool,user_c70e0b0e,1.0
+5+ trees,after_no_tool,user_d317b646,0.952302
+5+ trees,after_no_tool,user_e761fff2,0.95873
+5+ trees,after_no_tool,user_ec128d0d,0.93154
+5+ trees,after_no_tool,user_ed2c7c76,0.971335
+5+ trees,first_50,user_0596f8fb,0.933539
+5+ trees,first_50,user_14b3ad03,0.962489
+5+ trees,first_50,user_1d4f7b9c,0.5956
+5+ trees,first_50,user_204453b8,0.86263
+5+ trees,first_50,user_28a23203,0.97814
+5+ trees,first_50,user_302ef0b1,0.812222
+5+ trees,first_50,user_323bb370,0.816667
+5+ trees,first_50,user_3f1f317e,0.676023
+5+ trees,first_50,user_42ea2bc5,0.965926
+5+ trees,first_50,user_4f6150da,0.997835
+5+ trees,first_50,user_5aef0aa1,0.862823
+5+ trees,first_50,user_713b9ad6,0.881942
+5+ trees,first_50,user_8564fcca,0.333333
+5+ trees,first_50,user_8f0d1c58,0.988889
+5+ trees,first_50,user_945bd434,0.650119
+5+ trees,first_50,user_95bac259,0.428296
+5+ trees,first_50,user_98c35388,0.702852
+5+ trees,first_50,user_a11b5273,0.582749
+5+ trees,first_50,user_a442b9c8,0.718018
+5+ trees,first_50,user_b23004fb,0.974747
+5+ trees,first_50,user_b87fa13e,0.185902
+5+ trees,first_50,user_b8c64253,0.923789
+5+ trees,first_50,user_c70e0b0e,0.998333
+5+ trees,first_50,user_d317b646,0.830968
+5+ trees,first_50,user_ec128d0d,0.881105
+5+ trees,first_50,user_ed2c7c76,0.755556
+5+ trees,50_to_200,user_0596f8fb,0.640688
+5+ trees,50_to_200,user_14b3ad03,0.977983
+5+ trees,50_to_200,user_1d4f7b9c,0.653583
+5+ trees,50_to_200,user_204453b8,0.634879
+5+ trees,50_to_200,user_232d59a5,0.6978
+5+ trees,50_to_200,user_28a23203,0.96174
+5+ trees,50_to_200,user_302ef0b1,0.782885
+5+ trees,50_to_200,user_323bb370,0.404707
+5+ trees,50_to_200,user_3f1f317e,0.935941
+5+ trees,50_to_200,user_42ea2bc5,0.962137
+5+ trees,50_to_200,user_4f6150da,0.995446
+5+ trees,50_to_200,user_5aef0aa1,0.91304
+5+ trees,50_to_200,user_713b9ad6,0.798056
+5+ trees,50_to_200,user_8564fcca,0.834963
+5+ trees,50_to_200,user_8f0d1c58,0.921236
+5+ trees,50_to_200,user_945bd434,0.779329
+5+ trees,50_to_200,user_95bac259,0.795949
+5+ trees,50_to_200,user_98c35388,0.67673
+5+ trees,50_to_200,user_a11b5273,0.749411
+5+ trees,50_to_200,user_a442b9c8,0.907922
+5+ trees,50_to_200,user_b23004fb,0.92369
+5+ trees,50_to_200,user_b87fa13e,0.907746
+5+ trees,50_to_200,user_b8c64253,0.902809
+5+ trees,50_to_200,user_c70e0b0e,0.928152
+5+ trees,50_to_200,user_d317b646,0.706464
+5+ trees,50_to_200,user_e761fff2,0.033785
+5+ trees,50_to_200,user_ec128d0d,0.891717
+5+ trees,50_to_200,user_ed2c7c76,0.894886
+5+ trees,200_to_1000,user_0596f8fb,0.884533
+5+ trees,200_to_1000,user_14b3ad03,0.756734
+5+ trees,200_to_1000,user_1d4f7b9c,0.866749
+5+ trees,200_to_1000,user_204453b8,0.715387
+5+ trees,200_to_1000,user_232d59a5,0.884181
+5+ trees,200_to_1000,user_28a23203,1.0
+5+ trees,200_to_1000,user_302ef0b1,0.752222
+5+ trees,200_to_1000,user_323bb370,0.821385
+5+ trees,200_to_1000,user_3f1f317e,0.972931
+5+ trees,200_to_1000,user_42ea2bc5,0.928065
+5+ trees,200_to_1000,user_4f6150da,0.893731
+5+ trees,200_to_1000,user_5aef0aa1,0.882825
+5+ trees,200_to_1000,user_713b9ad6,0.927148
+5+ trees,200_to_1000,user_8564fcca,0.860338
+5+ trees,200_to_1000,user_8f0d1c58,0.802492
+5+ trees,200_to_1000,user_945bd434,0.676427
+5+ trees,200_to_1000,user_95bac259,0.917027
+5+ trees,200_to_1000,user_98c35388,0.748981
+5+ trees,200_to_1000,user_9be6c295,0.388261
+5+ trees,200_to_1000,user_a11b5273,0.807818
+5+ trees,200_to_1000,user_a442b9c8,0.658937
+5+ trees,200_to_1000,user_b23004fb,0.918975
+5+ trees,200_to_1000,user_b87fa13e,0.885495
+5+ trees,200_to_1000,user_b8c64253,0.905401
+5+ trees,200_to_1000,user_c70e0b0e,0.80661
+5+ trees,200_to_1000,user_d317b646,0.824942
+5+ trees,200_to_1000,user_e761fff2,0.663507
+5+ trees,200_to_1000,user_ec128d0d,0.870599
+5+ trees,200_to_1000,user_ed2c7c76,0.775636
+5+ trees,over_1000,user_1d4f7b9c,0.820359
+5+ trees,over_1000,user_302ef0b1,0.606322
+5+ trees,over_1000,user_323bb370,0.877296
+5+ trees,over_1000,user_3f1f317e,0.834437
+5+ trees,over_1000,user_4f6150da,0.827923
+5+ trees,over_1000,user_5aef0aa1,0.904087
+5+ trees,over_1000,user_713b9ad6,0.87416
+5+ trees,over_1000,user_95bac259,0.874193
+5+ trees,over_1000,user_9be6c295,0.823573
+5+ trees,over_1000,user_a11b5273,0.725785
+5+ trees,over_1000,user_a442b9c8,0.714526
+5+ trees,over_1000,user_b23004fb,0.926674
+5+ trees,over_1000,user_b87fa13e,0.856807
+5+ trees,over_1000,user_d317b646,0.905046
+5+ trees,over_1000,user_e761fff2,0.793124
+5+ trees,over_1000,user_ed2c7c76,0.931768
+6+ gru,all,user_0596f8fb,0.77547
+6+ gru,all,user_14b3ad03,0.827915
+6+ gru,all,user_1d4f7b9c,0.847845
+6+ gru,all,user_204453b8,0.720783
+6+ gru,all,user_232d59a5,0.78425
+6+ gru,all,user_28a23203,0.958312
+6+ gru,all,user_302ef0b1,0.633121
+6+ gru,all,user_323bb370,0.878184
+6+ gru,all,user_3f1f317e,0.93045
+6+ gru,all,user_42ea2bc5,0.93735
+6+ gru,all,user_4f6150da,0.867634
+6+ gru,all,user_5aef0aa1,0.88862
+6+ gru,all,user_713b9ad6,0.87457
+6+ gru,all,user_8564fcca,0.836054
+6+ gru,all,user_8f0d1c58,0.918348
+6+ gru,all,user_945bd434,0.771256
+6+ gru,all,user_95bac259,0.878034
+6+ gru,all,user_98c35388,0.715
+6+ gru,all,user_9be6c295,0.821058
+6+ gru,all,user_a11b5273,0.742058
+6+ gru,all,user_a442b9c8,0.714379
+6+ gru,all,user_b23004fb,0.918573
+6+ gru,all,user_b87fa13e,0.870442
+6+ gru,all,user_b8c64253,0.901824
+6+ gru,all,user_c70e0b0e,0.888286
+6+ gru,all,user_d317b646,0.8315
+6+ gru,all,user_e761fff2,0.767705
+6+ gru,all,user_ec128d0d,0.894727
+6+ gru,all,user_ed2c7c76,0.924621
+6+ gru,after_tool,user_0596f8fb,0.47667
+6+ gru,after_tool,user_14b3ad03,0.625754
+6+ gru,after_tool,user_1d4f7b9c,0.648531
+6+ gru,after_tool,user_204453b8,0.570052
+6+ gru,after_tool,user_232d59a5,0.551593
+6+ gru,after_tool,user_28a23203,0.911267
+6+ gru,after_tool,user_302ef0b1,0.429629
+6+ gru,after_tool,user_323bb370,0.478583
+6+ gru,after_tool,user_3f1f317e,0.884284
+6+ gru,after_tool,user_42ea2bc5,0.361606
+6+ gru,after_tool,user_4f6150da,0.600917
+6+ gru,after_tool,user_5aef0aa1,0.609552
+6+ gru,after_tool,user_713b9ad6,0.780121
+6+ gru,after_tool,user_8564fcca,0.689655
+6+ gru,after_tool,user_8f0d1c58,0.606789
+6+ gru,after_tool,user_945bd434,0.782288
+6+ gru,after_tool,user_95bac259,0.659628
+6+ gru,after_tool,user_98c35388,0.685405
+6+ gru,after_tool,user_9be6c295,0.651482
+6+ gru,after_tool,user_a11b5273,0.562794
+6+ gru,after_tool,user_a442b9c8,0.625103
+6+ gru,after_tool,user_b23004fb,0.68302
+6+ gru,after_tool,user_b87fa13e,0.694312
+6+ gru,after_tool,user_b8c64253,0.763027
+6+ gru,after_tool,user_c70e0b0e,0.819554
+6+ gru,after_tool,user_d317b646,0.739208
+6+ gru,after_tool,user_e761fff2,0.5399
+6+ gru,after_tool,user_ec128d0d,0.731646
+6+ gru,after_tool,user_ed2c7c76,0.473156
+6+ gru,after_no_tool,user_0596f8fb,0.957952
+6+ gru,after_no_tool,user_14b3ad03,0.970251
+6+ gru,after_no_tool,user_1d4f7b9c,0.874978
+6+ gru,after_no_tool,user_204453b8,0.986959
+6+ gru,after_no_tool,user_232d59a5,1.0
+6+ gru,after_no_tool,user_28a23203,1.0
+6+ gru,after_no_tool,user_302ef0b1,0.92347
+6+ gru,after_no_tool,user_323bb370,0.98905
+6+ gru,after_no_tool,user_3f1f317e,0.993534
+6+ gru,after_no_tool,user_42ea2bc5,0.988846
+6+ gru,after_no_tool,user_4f6150da,0.994405
+6+ gru,after_no_tool,user_5aef0aa1,0.973488
+6+ gru,after_no_tool,user_713b9ad6,0.995682
+6+ gru,after_no_tool,user_8564fcca,0.903122
+6+ gru,after_no_tool,user_8f0d1c58,1.0
+6+ gru,after_no_tool,user_945bd434,0.811015
+6+ gru,after_no_tool,user_95bac259,0.983471
+6+ gru,after_no_tool,user_98c35388,0.818139
+6+ gru,after_no_tool,user_9be6c295,0.955021
+6+ gru,after_no_tool,user_a11b5273,0.947071
+6+ gru,after_no_tool,user_a442b9c8,0.934588
+6+ gru,after_no_tool,user_b23004fb,0.987697
+6+ gru,after_no_tool,user_b87fa13e,0.976249
+6+ gru,after_no_tool,user_b8c64253,0.999047
+6+ gru,after_no_tool,user_c70e0b0e,1.0
+6+ gru,after_no_tool,user_d317b646,0.9612
+6+ gru,after_no_tool,user_e761fff2,0.943425
+6+ gru,after_no_tool,user_ec128d0d,0.978921
+6+ gru,after_no_tool,user_ed2c7c76,0.977686
+6+ gru,first_50,user_0596f8fb,0.910365
+6+ gru,first_50,user_14b3ad03,0.965193
+6+ gru,first_50,user_1d4f7b9c,0.484024
+6+ gru,first_50,user_204453b8,0.886706
+6+ gru,first_50,user_28a23203,0.990133
+6+ gru,first_50,user_302ef0b1,0.802401
+6+ gru,first_50,user_323bb370,0.787391
+6+ gru,first_50,user_3f1f317e,0.717761
+6+ gru,first_50,user_42ea2bc5,0.946118
+6+ gru,first_50,user_4f6150da,0.995261
+6+ gru,first_50,user_5aef0aa1,0.875053
+6+ gru,first_50,user_713b9ad6,0.833791
+6+ gru,first_50,user_8564fcca,0.222222
+6+ gru,first_50,user_8f0d1c58,0.988889
+6+ gru,first_50,user_945bd434,0.623308
+6+ gru,first_50,user_95bac259,0.521614
+6+ gru,first_50,user_98c35388,0.744619
+6+ gru,first_50,user_a11b5273,0.496003
+6+ gru,first_50,user_a442b9c8,0.644604
+6+ gru,first_50,user_b23004fb,0.977414
+6+ gru,first_50,user_b87fa13e,0.143835
+6+ gru,first_50,user_b8c64253,0.859768
+6+ gru,first_50,user_c70e0b0e,0.994553
+6+ gru,first_50,user_d317b646,0.79169
+6+ gru,first_50,user_ec128d0d,0.880529
+6+ gru,first_50,user_ed2c7c76,0.750911
+6+ gru,50_to_200,user_0596f8fb,0.652406
+6+ gru,50_to_200,user_14b3ad03,0.935118
+6+ gru,50_to_200,user_1d4f7b9c,0.656299
+6+ gru,50_to_200,user_204453b8,0.642091
+6+ gru,50_to_200,user_232d59a5,0.688374
+6+ gru,50_to_200,user_28a23203,0.949026
+6+ gru,50_to_200,user_302ef0b1,0.758787
+6+ gru,50_to_200,user_323bb370,0.426337
+6+ gru,50_to_200,user_3f1f317e,0.934193
+6+ gru,50_to_200,user_42ea2bc5,0.941889
+6+ gru,50_to_200,user_4f6150da,0.993788
+6+ gru,50_to_200,user_5aef0aa1,0.914061
+6+ gru,50_to_200,user_713b9ad6,0.732417
+6+ gru,50_to_200,user_8564fcca,0.764813
+6+ gru,50_to_200,user_8f0d1c58,0.938955
+6+ gru,50_to_200,user_945bd434,0.827471
+6+ gru,50_to_200,user_95bac259,0.71572
+6+ gru,50_to_200,user_98c35388,0.706255
+6+ gru,50_to_200,user_a11b5273,0.754015
+6+ gru,50_to_200,user_a442b9c8,0.924516
+6+ gru,50_to_200,user_b23004fb,0.926675
+6+ gru,50_to_200,user_b87fa13e,0.911685
+6+ gru,50_to_200,user_b8c64253,0.880598
+6+ gru,50_to_200,user_c70e0b0e,0.901372
+6+ gru,50_to_200,user_d317b646,0.753673
+6+ gru,50_to_200,user_e761fff2,0.040449
+6+ gru,50_to_200,user_ec128d0d,0.942922
+6+ gru,50_to_200,user_ed2c7c76,0.845119
+6+ gru,200_to_1000,user_0596f8fb,0.899585
+6+ gru,200_to_1000,user_14b3ad03,0.732036
+6+ gru,200_to_1000,user_1d4f7b9c,0.86201
+6+ gru,200_to_1000,user_204453b8,0.719102
+6+ gru,200_to_1000,user_232d59a5,0.859367
+6+ gru,200_to_1000,user_28a23203,1.0
+6+ gru,200_to_1000,user_302ef0b1,0.764095
+6+ gru,200_to_1000,user_323bb370,0.823639
+6+ gru,200_to_1000,user_3f1f317e,0.978467
+6+ gru,200_to_1000,user_42ea2bc5,0.930502
+6+ gru,200_to_1000,user_4f6150da,0.90325
+6+ gru,200_to_1000,user_5aef0aa1,0.868525
+6+ gru,200_to_1000,user_713b9ad6,0.913728
+6+ gru,200_to_1000,user_8564fcca,0.872326
+6+ gru,200_to_1000,user_8f0d1c58,0.825869
+6+ gru,200_to_1000,user_945bd434,0.768666
+6+ gru,200_to_1000,user_95bac259,0.921554
+6+ gru,200_to_1000,user_98c35388,0.716234
+6+ gru,200_to_1000,user_9be6c295,0.415853
+6+ gru,200_to_1000,user_a11b5273,0.793737
+6+ gru,200_to_1000,user_a442b9c8,0.675131
+6+ gru,200_to_1000,user_b23004fb,0.923033
+6+ gru,200_to_1000,user_b87fa13e,0.894971
+6+ gru,200_to_1000,user_b8c64253,0.907001
+6+ gru,200_to_1000,user_c70e0b0e,0.79454
+6+ gru,200_to_1000,user_d317b646,0.821549
+6+ gru,200_to_1000,user_e761fff2,0.635469
+6+ gru,200_to_1000,user_ec128d0d,0.88339
+6+ gru,200_to_1000,user_ed2c7c76,0.75057
+6+ gru,over_1000,user_1d4f7b9c,0.844305
+6+ gru,over_1000,user_302ef0b1,0.623159
+6+ gru,over_1000,user_323bb370,0.881953
+6+ gru,over_1000,user_3f1f317e,0.831352
+6+ gru,over_1000,user_4f6150da,0.831092
+6+ gru,over_1000,user_5aef0aa1,0.893338
+6+ gru,over_1000,user_713b9ad6,0.859165
+6+ gru,over_1000,user_95bac259,0.880203
+6+ gru,over_1000,user_9be6c295,0.822281
+6+ gru,over_1000,user_a11b5273,0.734107
+6+ gru,over_1000,user_a442b9c8,0.698461
+6+ gru,over_1000,user_b23004fb,0.915983
+6+ gru,over_1000,user_b87fa13e,0.862724
+6+ gru,over_1000,user_d317b646,0.909029
+6+ gru,over_1000,user_e761fff2,0.791046
+6+ gru,over_1000,user_ed2c7c76,0.935039
+mean 5 and 6,all,user_0596f8fb,0.785437
+mean 5 and 6,all,user_14b3ad03,0.836845
+mean 5 and 6,all,user_1d4f7b9c,0.851665
+mean 5 and 6,all,user_204453b8,0.712435
+mean 5 and 6,all,user_232d59a5,0.842356
+mean 5 and 6,all,user_28a23203,0.994138
+mean 5 and 6,all,user_302ef0b1,0.650485
+mean 5 and 6,all,user_323bb370,0.874298
+mean 5 and 6,all,user_3f1f317e,0.928612
+mean 5 and 6,all,user_42ea2bc5,0.942154
+mean 5 and 6,all,user_4f6150da,0.863075
+mean 5 and 6,all,user_5aef0aa1,0.896937
+mean 5 and 6,all,user_713b9ad6,0.868351
+mean 5 and 6,all,user_8564fcca,0.820732
+mean 5 and 6,all,user_8f0d1c58,0.923492
+mean 5 and 6,all,user_945bd434,0.746317
+mean 5 and 6,all,user_95bac259,0.875651
+mean 5 and 6,all,user_98c35388,0.70437
+mean 5 and 6,all,user_9be6c295,0.817955
+mean 5 and 6,all,user_a11b5273,0.74992
+mean 5 and 6,all,user_a442b9c8,0.702792
+mean 5 and 6,all,user_b23004fb,0.929234
+mean 5 and 6,all,user_b87fa13e,0.871248
+mean 5 and 6,all,user_b8c64253,0.91521
+mean 5 and 6,all,user_c70e0b0e,0.90134
+mean 5 and 6,all,user_d317b646,0.839548
+mean 5 and 6,all,user_e761fff2,0.779638
+mean 5 and 6,all,user_ec128d0d,0.896884
+mean 5 and 6,all,user_ed2c7c76,0.911498
+mean 5 and 6,after_tool,user_0596f8fb,0.518319
+mean 5 and 6,after_tool,user_14b3ad03,0.679498
+mean 5 and 6,after_tool,user_1d4f7b9c,0.642323
+mean 5 and 6,after_tool,user_204453b8,0.570765
+mean 5 and 6,after_tool,user_232d59a5,0.687053
+mean 5 and 6,after_tool,user_28a23203,0.990128
+mean 5 and 6,after_tool,user_302ef0b1,0.460115
+mean 5 and 6,after_tool,user_323bb370,0.475202
+mean 5 and 6,after_tool,user_3f1f317e,0.880045
+mean 5 and 6,after_tool,user_42ea2bc5,0.408175
+mean 5 and 6,after_tool,user_4f6150da,0.593101
+mean 5 and 6,after_tool,user_5aef0aa1,0.609218
+mean 5 and 6,after_tool,user_713b9ad6,0.763547
+mean 5 and 6,after_tool,user_8564fcca,0.661026
+mean 5 and 6,after_tool,user_8f0d1c58,0.639726
+mean 5 and 6,after_tool,user_945bd434,0.749157
+mean 5 and 6,after_tool,user_95bac259,0.640758
+mean 5 and 6,after_tool,user_98c35388,0.687799
+mean 5 and 6,after_tool,user_9be6c295,0.646863
+mean 5 and 6,after_tool,user_a11b5273,0.583463
+mean 5 and 6,after_tool,user_a442b9c8,0.620255
+mean 5 and 6,after_tool,user_b23004fb,0.722523
+mean 5 and 6,after_tool,user_b87fa13e,0.706077
+mean 5 and 6,after_tool,user_b8c64253,0.791639
+mean 5 and 6,after_tool,user_c70e0b0e,0.850251
+mean 5 and 6,after_tool,user_d317b646,0.757479
+mean 5 and 6,after_tool,user_e761fff2,0.562679
+mean 5 and 6,after_tool,user_ec128d0d,0.745987
+mean 5 and 6,after_tool,user_ed2c7c76,0.449018
+mean 5 and 6,after_no_tool,user_0596f8fb,0.91332
+mean 5 and 6,after_no_tool,user_14b3ad03,0.949168
+mean 5 and 6,after_no_tool,user_1d4f7b9c,0.878139
+mean 5 and 6,after_no_tool,user_204453b8,0.976066
+mean 5 and 6,after_no_tool,user_232d59a5,1.0
+mean 5 and 6,after_no_tool,user_28a23203,1.0
+mean 5 and 6,after_no_tool,user_302ef0b1,0.910468
+mean 5 and 6,after_no_tool,user_323bb370,0.987182
+mean 5 and 6,after_no_tool,user_3f1f317e,0.995881
+mean 5 and 6,after_no_tool,user_42ea2bc5,0.992349
+mean 5 and 6,after_no_tool,user_4f6150da,0.995074
+mean 5 and 6,after_no_tool,user_5aef0aa1,0.989611
+mean 5 and 6,after_no_tool,user_713b9ad6,0.997332
+mean 5 and 6,after_no_tool,user_8564fcca,0.874592
+mean 5 and 6,after_no_tool,user_8f0d1c58,1.0
+mean 5 and 6,after_no_tool,user_945bd434,0.839498
+mean 5 and 6,after_no_tool,user_95bac259,0.997633
+mean 5 and 6,after_no_tool,user_98c35388,0.781959
+mean 5 and 6,after_no_tool,user_9be6c295,0.95245
+mean 5 and 6,after_no_tool,user_a11b5273,0.944118
+mean 5 and 6,after_no_tool,user_a442b9c8,0.89375
+mean 5 and 6,after_no_tool,user_b23004fb,0.990526
+mean 5 and 6,after_no_tool,user_b87fa13e,0.973366
+mean 5 and 6,after_no_tool,user_b8c64253,0.999295
+mean 5 and 6,after_no_tool,user_c70e0b0e,1.0
+mean 5 and 6,after_no_tool,user_d317b646,0.966053
+mean 5 and 6,after_no_tool,user_e761fff2,0.960073
+mean 5 and 6,after_no_tool,user_ec128d0d,0.97175
+mean 5 and 6,after_no_tool,user_ed2c7c76,0.963718
+mean 5 and 6,first_50,user_0596f8fb,0.920322
+mean 5 and 6,first_50,user_14b3ad03,0.926169
+mean 5 and 6,first_50,user_1d4f7b9c,0.542092
+mean 5 and 6,first_50,user_204453b8,0.881057
+mean 5 and 6,first_50,user_28a23203,0.988187
+mean 5 and 6,first_50,user_302ef0b1,0.783141
+mean 5 and 6,first_50,user_323bb370,0.782821
+mean 5 and 6,first_50,user_3f1f317e,0.697356
+mean 5 and 6,first_50,user_42ea2bc5,0.965238
+mean 5 and 6,first_50,user_4f6150da,0.998557
+mean 5 and 6,first_50,user_5aef0aa1,0.927034
+mean 5 and 6,first_50,user_713b9ad6,0.844832
+mean 5 and 6,first_50,user_8564fcca,0.444444
+mean 5 and 6,first_50,user_8f0d1c58,0.982828
+mean 5 and 6,first_50,user_945bd434,0.643947
+mean 5 and 6,first_50,user_95bac259,0.430622
+mean 5 and 6,first_50,user_98c35388,0.683285
+mean 5 and 6,first_50,user_a11b5273,0.546882
+mean 5 and 6,first_50,user_a442b9c8,0.697693
+mean 5 and 6,first_50,user_b23004fb,0.971225
+mean 5 and 6,first_50,user_b87fa13e,0.160714
+mean 5 and 6,first_50,user_b8c64253,0.942951
+mean 5 and 6,first_50,user_c70e0b0e,1.0
+mean 5 and 6,first_50,user_d317b646,0.806711
+mean 5 and 6,first_50,user_ec128d0d,0.86895
+mean 5 and 6,first_50,user_ed2c7c76,0.776614
+mean 5 and 6,50_to_200,user_0596f8fb,0.689189
+mean 5 and 6,50_to_200,user_14b3ad03,0.976161
+mean 5 and 6,50_to_200,user_1d4f7b9c,0.625524
+mean 5 and 6,50_to_200,user_204453b8,0.640093
+mean 5 and 6,50_to_200,user_232d59a5,0.689408
+mean 5 and 6,50_to_200,user_28a23203,0.996708
+mean 5 and 6,50_to_200,user_302ef0b1,0.780696
+mean 5 and 6,50_to_200,user_323bb370,0.30172
+mean 5 and 6,50_to_200,user_3f1f317e,0.948178
+mean 5 and 6,50_to_200,user_42ea2bc5,0.957749
+mean 5 and 6,50_to_200,user_4f6150da,0.996229
+mean 5 and 6,50_to_200,user_5aef0aa1,0.913058
+mean 5 and 6,50_to_200,user_713b9ad6,0.769783
+mean 5 and 6,50_to_200,user_8564fcca,0.73509
+mean 5 and 6,50_to_200,user_8f0d1c58,0.942642
+mean 5 and 6,50_to_200,user_945bd434,0.814516
+mean 5 and 6,50_to_200,user_95bac259,0.715625
+mean 5 and 6,50_to_200,user_98c35388,0.671801
+mean 5 and 6,50_to_200,user_a11b5273,0.775273
+mean 5 and 6,50_to_200,user_a442b9c8,0.925949
+mean 5 and 6,50_to_200,user_b23004fb,0.924252
+mean 5 and 6,50_to_200,user_b87fa13e,0.911041
+mean 5 and 6,50_to_200,user_b8c64253,0.899474
+mean 5 and 6,50_to_200,user_c70e0b0e,0.912035
+mean 5 and 6,50_to_200,user_d317b646,0.739151
+mean 5 and 6,50_to_200,user_e761fff2,0.036554
+mean 5 and 6,50_to_200,user_ec128d0d,0.917796
+mean 5 and 6,50_to_200,user_ed2c7c76,0.88199
+mean 5 and 6,200_to_1000,user_0596f8fb,0.882053
+mean 5 and 6,200_to_1000,user_14b3ad03,0.750728
+mean 5 and 6,200_to_1000,user_1d4f7b9c,0.850748
+mean 5 and 6,200_to_1000,user_204453b8,0.708606
+mean 5 and 6,200_to_1000,user_232d59a5,0.881383
+mean 5 and 6,200_to_1000,user_28a23203,1.0
+mean 5 and 6,200_to_1000,user_302ef0b1,0.748773
+mean 5 and 6,200_to_1000,user_323bb370,0.824276
+mean 5 and 6,200_to_1000,user_3f1f317e,0.975598
+mean 5 and 6,200_to_1000,user_42ea2bc5,0.934675
+mean 5 and 6,200_to_1000,user_4f6150da,0.898421
+mean 5 and 6,200_to_1000,user_5aef0aa1,0.876006
+mean 5 and 6,200_to_1000,user_713b9ad6,0.896024
+mean 5 and 6,200_to_1000,user_8564fcca,0.850799
+mean 5 and 6,200_to_1000,user_8f0d1c58,0.802549
+mean 5 and 6,200_to_1000,user_945bd434,0.723291
+mean 5 and 6,200_to_1000,user_95bac259,0.917843
+mean 5 and 6,200_to_1000,user_98c35388,0.730683
+mean 5 and 6,200_to_1000,user_9be6c295,0.298545
+mean 5 and 6,200_to_1000,user_a11b5273,0.811904
+mean 5 and 6,200_to_1000,user_a442b9c8,0.646199
+mean 5 and 6,200_to_1000,user_b23004fb,0.936062
+mean 5 and 6,200_to_1000,user_b87fa13e,0.884404
+mean 5 and 6,200_to_1000,user_b8c64253,0.916323
+mean 5 and 6,200_to_1000,user_c70e0b0e,0.836195
+mean 5 and 6,200_to_1000,user_d317b646,0.830817
+mean 5 and 6,200_to_1000,user_e761fff2,0.639201
+mean 5 and 6,200_to_1000,user_ec128d0d,0.888775
+mean 5 and 6,200_to_1000,user_ed2c7c76,0.741742
+mean 5 and 6,over_1000,user_1d4f7b9c,0.849832
+mean 5 and 6,over_1000,user_302ef0b1,0.642054
+mean 5 and 6,over_1000,user_323bb370,0.87776
+mean 5 and 6,over_1000,user_3f1f317e,0.830285
+mean 5 and 6,over_1000,user_4f6150da,0.827941
+mean 5 and 6,over_1000,user_5aef0aa1,0.90225
+mean 5 and 6,over_1000,user_713b9ad6,0.858455
+mean 5 and 6,over_1000,user_95bac259,0.882249
+mean 5 and 6,over_1000,user_9be6c295,0.820276
+mean 5 and 6,over_1000,user_a11b5273,0.736229
+mean 5 and 6,over_1000,user_a442b9c8,0.695131
+mean 5 and 6,over_1000,user_b23004fb,0.926512
+mean 5 and 6,over_1000,user_b87fa13e,0.869327
+mean 5 and 6,over_1000,user_d317b646,0.924133
+mean 5 and 6,over_1000,user_e761fff2,0.798209
+mean 5 and 6,over_1000,user_ed2c7c76,0.926687
+mean 5+ and 6+,all,user_0596f8fb,0.765419
+mean 5+ and 6+,all,user_14b3ad03,0.845126
+mean 5+ and 6+,all,user_1d4f7b9c,0.848323
+mean 5+ and 6+,all,user_204453b8,0.729946
+mean 5+ and 6+,all,user_232d59a5,0.824926
+mean 5+ and 6+,all,user_28a23203,0.967469
+mean 5+ and 6+,all,user_302ef0b1,0.645995
+mean 5+ and 6+,all,user_323bb370,0.882639
+mean 5+ and 6+,all,user_3f1f317e,0.933266
+mean 5+ and 6+,all,user_42ea2bc5,0.94165
+mean 5+ and 6+,all,user_4f6150da,0.869491
+mean 5+ and 6+,all,user_5aef0aa1,0.896406
+mean 5+ and 6+,all,user_713b9ad6,0.886903
+mean 5+ and 6+,all,user_8564fcca,0.847394
+mean 5+ and 6+,all,user_8f0d1c58,0.919008
+mean 5+ and 6+,all,user_945bd434,0.747104
+mean 5+ and 6+,all,user_95bac259,0.884794
+mean 5+ and 6+,all,user_98c35388,0.723861
+mean 5+ and 6+,all,user_9be6c295,0.826378
+mean 5+ and 6+,all,user_a11b5273,0.751115
+mean 5+ and 6+,all,user_a442b9c8,0.724612
+mean 5+ and 6+,all,user_b23004fb,0.929225
+mean 5+ and 6+,all,user_b87fa13e,0.873968
+mean 5+ and 6+,all,user_b8c64253,0.914589
+mean 5+ and 6+,all,user_c70e0b0e,0.902952
+mean 5+ and 6+,all,user_d317b646,0.835294
+mean 5+ and 6+,all,user_e761fff2,0.782812
+mean 5+ and 6+,all,user_ec128d0d,0.892737
+mean 5+ and 6+,all,user_ed2c7c76,0.927707
+mean 5+ and 6+,after_tool,user_0596f8fb,0.489503
+mean 5+ and 6+,after_tool,user_14b3ad03,0.670344
+mean 5+ and 6+,after_tool,user_1d4f7b9c,0.666785
+mean 5+ and 6+,after_tool,user_204453b8,0.593329
+mean 5+ and 6+,after_tool,user_232d59a5,0.650987
+mean 5+ and 6+,after_tool,user_28a23203,0.934036
+mean 5+ and 6+,after_tool,user_302ef0b1,0.457645
+mean 5+ and 6+,after_tool,user_323bb370,0.517048
+mean 5+ and 6+,after_tool,user_3f1f317e,0.888137
+mean 5+ and 6+,after_tool,user_42ea2bc5,0.392621
+mean 5+ and 6+,after_tool,user_4f6150da,0.605464
+mean 5+ and 6+,after_tool,user_5aef0aa1,0.627388
+mean 5+ and 6+,after_tool,user_713b9ad6,0.806226
+mean 5+ and 6+,after_tool,user_8564fcca,0.70887
+mean 5+ and 6+,after_tool,user_8f0d1c58,0.601511
+mean 5+ and 6+,after_tool,user_945bd434,0.759667
+mean 5+ and 6+,after_tool,user_95bac259,0.665954
+mean 5+ and 6+,after_tool,user_98c35388,0.706758
+mean 5+ and 6+,after_tool,user_9be6c295,0.660519
+mean 5+ and 6+,after_tool,user_a11b5273,0.579887
+mean 5+ and 6+,after_tool,user_a442b9c8,0.645595
+mean 5+ and 6+,after_tool,user_b23004fb,0.726057
+mean 5+ and 6+,after_tool,user_b87fa13e,0.71366
+mean 5+ and 6+,after_tool,user_b8c64253,0.786271
+mean 5+ and 6+,after_tool,user_c70e0b0e,0.848884
+mean 5+ and 6+,after_tool,user_d317b646,0.753571
+mean 5+ and 6+,after_tool,user_e761fff2,0.569117
+mean 5+ and 6+,after_tool,user_ec128d0d,0.738968
+mean 5+ and 6+,after_tool,user_ed2c7c76,0.49063
+mean 5+ and 6+,after_no_tool,user_0596f8fb,0.928047
+mean 5+ and 6+,after_no_tool,user_14b3ad03,0.969502
+mean 5+ and 6+,after_no_tool,user_1d4f7b9c,0.867231
+mean 5+ and 6+,after_no_tool,user_204453b8,0.980496
+mean 5+ and 6+,after_no_tool,user_232d59a5,1.0
+mean 5+ and 6+,after_no_tool,user_28a23203,1.0
+mean 5+ and 6+,after_no_tool,user_302ef0b1,0.918652
+mean 5+ and 6+,after_no_tool,user_323bb370,0.986178
+mean 5+ and 6+,after_no_tool,user_3f1f317e,0.994766
+mean 5+ and 6+,after_no_tool,user_42ea2bc5,0.993398
+mean 5+ and 6+,after_no_tool,user_4f6150da,0.994985
+mean 5+ and 6+,after_no_tool,user_5aef0aa1,0.980547
+mean 5+ and 6+,after_no_tool,user_713b9ad6,0.998112
+mean 5+ and 6+,after_no_tool,user_8564fcca,0.916089
+mean 5+ and 6+,after_no_tool,user_8f0d1c58,1.0
+mean 5+ and 6+,after_no_tool,user_945bd434,0.7962
+mean 5+ and 6+,after_no_tool,user_95bac259,0.995448
+mean 5+ and 6+,after_no_tool,user_98c35388,0.826813
+mean 5+ and 6+,after_no_tool,user_9be6c295,0.95607
+mean 5+ and 6+,after_no_tool,user_a11b5273,0.949521
+mean 5+ and 6+,after_no_tool,user_a442b9c8,0.917974
+mean 5+ and 6+,after_no_tool,user_b23004fb,0.989796
+mean 5+ and 6+,after_no_tool,user_b87fa13e,0.973588
+mean 5+ and 6+,after_no_tool,user_b8c64253,0.997498
+mean 5+ and 6+,after_no_tool,user_c70e0b0e,1.0
+mean 5+ and 6+,after_no_tool,user_d317b646,0.952546
+mean 5+ and 6+,after_no_tool,user_e761fff2,0.952135
+mean 5+ and 6+,after_no_tool,user_ec128d0d,0.96348
+mean 5+ and 6+,after_no_tool,user_ed2c7c76,0.976897
+mean 5+ and 6+,first_50,user_0596f8fb,0.92452
+mean 5+ and 6+,first_50,user_14b3ad03,0.967463
+mean 5+ and 6+,first_50,user_1d4f7b9c,0.536975
+mean 5+ and 6+,first_50,user_204453b8,0.875874
+mean 5+ and 6+,first_50,user_28a23203,0.986343
+mean 5+ and 6+,first_50,user_302ef0b1,0.803554
+mean 5+ and 6+,first_50,user_323bb370,0.803708
+mean 5+ and 6+,first_50,user_3f1f317e,0.699927
+mean 5+ and 6+,first_50,user_42ea2bc5,0.962911
+mean 5+ and 6+,first_50,user_4f6150da,0.997835
+mean 5+ and 6+,first_50,user_5aef0aa1,0.865958
+mean 5+ and 6+,first_50,user_713b9ad6,0.873563
+mean 5+ and 6+,first_50,user_8564fcca,0.444444
+mean 5+ and 6+,first_50,user_8f0d1c58,0.988889
+mean 5+ and 6+,first_50,user_945bd434,0.636436
+mean 5+ and 6+,first_50,user_95bac259,0.457547
+mean 5+ and 6+,first_50,user_98c35388,0.710991
+mean 5+ and 6+,first_50,user_a11b5273,0.589233
+mean 5+ and 6+,first_50,user_a442b9c8,0.655593
+mean 5+ and 6+,first_50,user_b23004fb,0.975673
+mean 5+ and 6+,first_50,user_b87fa13e,0.161441
+mean 5+ and 6+,first_50,user_b8c64253,0.880525
+mean 5+ and 6+,first_50,user_c70e0b0e,1.0
+mean 5+ and 6+,first_50,user_d317b646,0.813591
+mean 5+ and 6+,first_50,user_ec128d0d,0.887409
+mean 5+ and 6+,first_50,user_ed2c7c76,0.754479
+mean 5+ and 6+,50_to_200,user_0596f8fb,0.648796
+mean 5+ and 6+,50_to_200,user_14b3ad03,0.958268
+mean 5+ and 6+,50_to_200,user_1d4f7b9c,0.664474
+mean 5+ and 6+,50_to_200,user_204453b8,0.667738
+mean 5+ and 6+,50_to_200,user_232d59a5,0.695071
+mean 5+ and 6+,50_to_200,user_28a23203,0.959475
+mean 5+ and 6+,50_to_200,user_302ef0b1,0.778898
+mean 5+ and 6+,50_to_200,user_323bb370,0.361309
+mean 5+ and 6+,50_to_200,user_3f1f317e,0.940736
+mean 5+ and 6+,50_to_200,user_42ea2bc5,0.956255
+mean 5+ and 6+,50_to_200,user_4f6150da,0.995251
+mean 5+ and 6+,50_to_200,user_5aef0aa1,0.913589
+mean 5+ and 6+,50_to_200,user_713b9ad6,0.759529
+mean 5+ and 6+,50_to_200,user_8564fcca,0.811755
+mean 5+ and 6+,50_to_200,user_8f0d1c58,0.936032
+mean 5+ and 6+,50_to_200,user_945bd434,0.794867
+mean 5+ and 6+,50_to_200,user_95bac259,0.779748
+mean 5+ and 6+,50_to_200,user_98c35388,0.705939
+mean 5+ and 6+,50_to_200,user_a11b5273,0.779849
+mean 5+ and 6+,50_to_200,user_a442b9c8,0.918272
+mean 5+ and 6+,50_to_200,user_b23004fb,0.926145
+mean 5+ and 6+,50_to_200,user_b87fa13e,0.917234
+mean 5+ and 6+,50_to_200,user_b8c64253,0.895891
+mean 5+ and 6+,50_to_200,user_c70e0b0e,0.918219
+mean 5+ and 6+,50_to_200,user_d317b646,0.721257
+mean 5+ and 6+,50_to_200,user_e761fff2,0.036021
+mean 5+ and 6+,50_to_200,user_ec128d0d,0.919485
+mean 5+ and 6+,50_to_200,user_ed2c7c76,0.875975
+mean 5+ and 6+,200_to_1000,user_0596f8fb,0.900716
+mean 5+ and 6+,200_to_1000,user_14b3ad03,0.747986
+mean 5+ and 6+,200_to_1000,user_1d4f7b9c,0.867627
+mean 5+ and 6+,200_to_1000,user_204453b8,0.729149
+mean 5+ and 6+,200_to_1000,user_232d59a5,0.883521
+mean 5+ and 6+,200_to_1000,user_28a23203,1.0
+mean 5+ and 6+,200_to_1000,user_302ef0b1,0.759821
+mean 5+ and 6+,200_to_1000,user_323bb370,0.825512
+mean 5+ and 6+,200_to_1000,user_3f1f317e,0.97806
+mean 5+ and 6+,200_to_1000,user_42ea2bc5,0.934544
+mean 5+ and 6+,200_to_1000,user_4f6150da,0.90302
+mean 5+ and 6+,200_to_1000,user_5aef0aa1,0.879439
+mean 5+ and 6+,200_to_1000,user_713b9ad6,0.924943
+mean 5+ and 6+,200_to_1000,user_8564fcca,0.862586
+mean 5+ and 6+,200_to_1000,user_8f0d1c58,0.815219
+mean 5+ and 6+,200_to_1000,user_945bd434,0.759143
+mean 5+ and 6+,200_to_1000,user_95bac259,0.923098
+mean 5+ and 6+,200_to_1000,user_98c35388,0.74086
+mean 5+ and 6+,200_to_1000,user_9be6c295,0.414667
+mean 5+ and 6+,200_to_1000,user_a11b5273,0.811276
+mean 5+ and 6+,200_to_1000,user_a442b9c8,0.667512
+mean 5+ and 6+,200_to_1000,user_b23004fb,0.922631
+mean 5+ and 6+,200_to_1000,user_b87fa13e,0.895564
+mean 5+ and 6+,200_to_1000,user_b8c64253,0.918803
+mean 5+ and 6+,200_to_1000,user_c70e0b0e,0.816341
+mean 5+ and 6+,200_to_1000,user_d317b646,0.828475
+mean 5+ and 6+,200_to_1000,user_e761fff2,0.658259
+mean 5+ and 6+,200_to_1000,user_ec128d0d,0.881775
+mean 5+ and 6+,200_to_1000,user_ed2c7c76,0.762761
+mean 5+ and 6+,over_1000,user_1d4f7b9c,0.840997
+mean 5+ and 6+,over_1000,user_302ef0b1,0.636699
+mean 5+ and 6+,over_1000,user_323bb370,0.886766
+mean 5+ and 6+,over_1000,user_3f1f317e,0.838261
+mean 5+ and 6+,over_1000,user_4f6150da,0.832826
+mean 5+ and 6+,over_1000,user_5aef0aa1,0.9014
+mean 5+ and 6+,over_1000,user_713b9ad6,0.871495
+mean 5+ and 6+,over_1000,user_95bac259,0.879981
+mean 5+ and 6+,over_1000,user_9be6c295,0.827646
+mean 5+ and 6+,over_1000,user_a11b5273,0.741276
+mean 5+ and 6+,over_1000,user_a442b9c8,0.720781
+mean 5+ and 6+,over_1000,user_b23004fb,0.928566
+mean 5+ and 6+,over_1000,user_b87fa13e,0.867577
+mean 5+ and 6+,over_1000,user_d317b646,0.911746
+mean 5+ and 6+,over_1000,user_e761fff2,0.800449
+mean 5+ and 6+,over_1000,user_ed2c7c76,0.938341
