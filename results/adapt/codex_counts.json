@@ -1,0 +1,87 @@
+{
+ "sessions": 1589,
+ "sessions_without_tool_times_dropped": 109,
+ "calls_in_dropped_sessions": 14635,
+ "sessions_with_repeated_rounds_dropped": 0,
+ "pairs": {
+  "pairs": 200855,
+  "round index jumps": 0,
+  "no output time": 31,
+  "no input before the next output": 91
+ },
+ "copies_not_counted": 75,
+ "after_cleaning": {
+  "sessions_with_a_pause": 1438,
+  "pauses": 200682,
+  "users": 21,
+  "users_with_200_or_more": 14,
+  "smallest_user": 12,
+  "largest_user_share": 0.3078,
+  "negative_set_to_zero": 1,
+  "long_rate_5s": 0.2716,
+  "long_rate_10s": 0.1759,
+  "long_rate_30s": 0.125,
+  "median_s": 0.621,
+  "p75_s": 5.002,
+  "p90_s": 30.04,
+  "after_no_tool": {
+   "pauses": 14637,
+   "long_rate_5s": 0.9564
+  },
+  "after_tool": {
+   "pauses": 186045,
+   "long_rate_5s": 0.2177
+  }
+ },
+ "big_users": {
+  "all": 14,
+  "not_in_claude_data": 6,
+  "with_only_long_or_only_short_pauses": 0
+ },
+ "share_of_two_largest_users": 0.5075,
+ "tools": {
+  "exec_command": 102568,
+  "write_stdin": 53735,
+  "apply_patch": 22304,
+  "NONE": 14637,
+  "shell_command": 5412,
+  "update_plan": 1055,
+  "view_image": 293,
+  "wait_agent": 282,
+  "spawn_agent": 185,
+  "close_agent": 76,
+  "request_user_input": 52,
+  "send_input": 39
+ },
+ "check_tool_timers": {
+  "pauses_compared": 117328,
+  "same_label_5s": 0.976,
+  "gap_ms_at_5_50_95_percent": [
+   0.0,
+   69.0,
+   199.0
+  ],
+  "by_tool_size_and_same_label": {
+   "exec_command": [
+    60427,
+    0.981
+   ],
+   "write_stdin": [
+    49098,
+    0.9675
+   ],
+   "shell_command": [
+    5265,
+    0.9939
+   ],
+   "apply_patch": [
+    2537,
+    0.9858
+   ],
+   "_search_branches": [
+    1,
+    1.0
+   ]
+  }
+ }
+}
