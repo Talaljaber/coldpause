@@ -1,0 +1,13 @@
+{
+ "kept": "gru hiding personal",
+ "hidden_names_in_training_kept": true,
+ "personal_layer_kept": true,
+ "gain_over_main_rival_with_hidden_names": 0.04061317948402632,
+ "beats_main_rival": true,
+ "change_with_known_names": 0.004461889978462086,
+ "no_loss_with_known_names": true,
+ "lambda": {
+  "gru": 3,
+  "trees": 10
+ }
+}

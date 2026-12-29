@@ -1,0 +1,1094 @@
+{
+ "note": "Claude validation users, a rehearsal, not blind",
+ "noise_bar": 0.004133640771680924,
+ "lambda": {
+  "gru": 3,
+  "trees": 10
+ },
+ "lambda_scores": {
+  "gru": {
+   "3": 0.8084425777328076,
+   "10": 0.8078580879886678,
+   "30": 0.8069335339248688,
+   "100": 0.8062316632397395
+  },
+  "trees": {
+   "3": 0.8135542455930753,
+   "10": 0.8152154482780045,
+   "30": 0.8150937515980968,
+   "100": 0.8146455821167762
+  }
+ },
+ "scores": {
+  "known/gru unchanged": {
+   "all": 0.8328880885043675,
+   "after_tool": 0.6372655947412321,
+   "first_50_pooled": 0.8486157773845728,
+   "by_position_pooled": {
+    "first_50": 0.8486157773845728,
+    "50_to_200": 0.8619880654247888,
+    "200_to_1000": 0.8589980601732045,
+    "over_1000": 0.8304733095640208
+   },
+   "log_loss": 0.2914900237655987
+  },
+  "known/gru normal fixed": {
+   "all": 0.8327756957282564,
+   "after_tool": 0.6374405991135427,
+   "first_50_pooled": 0.8480036936707446,
+   "by_position_pooled": {
+    "first_50": 0.8480036936707446,
+    "50_to_200": 0.861904277174748,
+    "200_to_1000": 0.8590319748297057,
+    "over_1000": 0.8304298475861351
+   },
+   "log_loss": 0.29146000895793406
+  },
+  "known/gru normal personal": {
+   "all": 0.8383872984339412,
+   "after_tool": 0.6474872939365595,
+   "first_50_pooled": 0.8033879829075397,
+   "by_position_pooled": {
+    "first_50": 0.8033879829075397,
+    "50_to_200": 0.8714866166829941,
+    "200_to_1000": 0.8762675010577844,
+    "over_1000": 0.8515003929862704
+   },
+   "log_loss": 0.27364909388248937
+  },
+  "known/gru normal scale and shift": {
+   "all": 0.8318050223489815,
+   "after_tool": 0.6366777204786608,
+   "first_50_pooled": 0.8414444834838556,
+   "by_position_pooled": {
+    "first_50": 0.8414444834838556,
+    "50_to_200": 0.8674715228491845,
+    "200_to_1000": 0.8626368438554864,
+    "over_1000": 0.8352967227924472
+   },
+   "log_loss": 0.28655524639076313
+  },
+  "known/gru hiding fixed": {
+   "all": 0.832789835152339,
+   "after_tool": 0.6397193206331396,
+   "first_50_pooled": 0.8525782263875082,
+   "by_position_pooled": {
+    "first_50": 0.8525782263875082,
+    "50_to_200": 0.8627700838183382,
+    "200_to_1000": 0.861116996765745,
+    "over_1000": 0.8305754130040288
+   },
+   "log_loss": 0.29100046345496106
+  },
+  "known/gru hiding personal": {
+   "all": 0.8372375857067185,
+   "after_tool": 0.647001471262002,
+   "first_50_pooled": 0.8122312327001743,
+   "by_position_pooled": {
+    "first_50": 0.8122312327001743,
+    "50_to_200": 0.8716316349292846,
+    "200_to_1000": 0.8764434466345503,
+    "over_1000": 0.8512073788327328
+   },
+   "log_loss": 0.27380466781924456
+  },
+  "known/gru hiding scale and shift": {
+   "all": 0.8320374083148936,
+   "after_tool": 0.6385968074549812,
+   "first_50_pooled": 0.851365665475893,
+   "by_position_pooled": {
+    "first_50": 0.851365665475893,
+    "50_to_200": 0.8683225690520066,
+    "200_to_1000": 0.8646835687051668,
+    "over_1000": 0.8359041161148438
+   },
+   "log_loss": 0.28642206326728736
+  },
+  "hidden/gru unchanged": {
+   "all": 0.7104833820154517,
+   "after_tool": 0.3640718457529727,
+   "first_50_pooled": 0.7150651682343542,
+   "by_position_pooled": {
+    "first_50": 0.7150651682343542,
+    "50_to_200": 0.7218742156748,
+    "200_to_1000": 0.7541562266356688,
+    "over_1000": 0.7327856898738524
+   },
+   "log_loss": 0.3994143893864382
+  },
+  "hidden/gru normal fixed": {
+   "all": 0.7695375514653298,
+   "after_tool": 0.4848689178276735,
+   "first_50_pooled": 0.7567032315112326,
+   "by_position_pooled": {
+    "first_50": 0.7567032315112326,
+    "50_to_200": 0.7805887330278468,
+    "200_to_1000": 0.8020108615497564,
+    "over_1000": 0.7743703472595564
+   },
+   "log_loss": 0.3583245394229078
+  },
+  "hidden/gru normal personal": {
+   "all": 0.791814312256345,
+   "after_tool": 0.5391188897479922,
+   "first_50_pooled": 0.7534376245010415,
+   "by_position_pooled": {
+    "first_50": 0.7534376245010415,
+    "50_to_200": 0.81344213272974,
+    "200_to_1000": 0.8453851345430117,
+    "over_1000": 0.8313006949113967
+   },
+   "log_loss": 0.2995863887027174
+  },
+  "hidden/gru normal scale and shift": {
+   "all": 0.7643999903777483,
+   "after_tool": 0.48097001812439377,
+   "first_50_pooled": 0.7716593847473997,
+   "by_position_pooled": {
+    "first_50": 0.7716593847473997,
+    "50_to_200": 0.8000579370363039,
+    "200_to_1000": 0.8209292471629922,
+    "over_1000": 0.7984859075108722
+   },
+   "log_loss": 0.32695589168865213
+  },
+  "hidden/gru hiding fixed": {
+   "all": 0.8036839519216528,
+   "after_tool": 0.5657107207674145,
+   "first_50_pooled": 0.800527285822651,
+   "by_position_pooled": {
+    "first_50": 0.800527285822651,
+    "50_to_200": 0.8297583308787249,
+    "200_to_1000": 0.8374533699062422,
+    "over_1000": 0.8163370221889618
+   },
+   "log_loss": 0.3083439510759792
+  },
+  "hidden/gru hiding personal": {
+   "all": 0.8101507309493561,
+   "after_tool": 0.5839929940019296,
+   "first_50_pooled": 0.7799512997750576,
+   "by_position_pooled": {
+    "first_50": 0.7799512997750576,
+    "50_to_200": 0.8330149413047369,
+    "200_to_1000": 0.8570606089042664,
+    "over_1000": 0.8411588230194443
+   },
+   "log_loss": 0.28886341087614925
+  },
+  "hidden/gru hiding scale and shift": {
+   "all": 0.800634406596163,
+   "after_tool": 0.561302151456127,
+   "first_50_pooled": 0.8007536762323474,
+   "by_position_pooled": {
+    "first_50": 0.8007536762323474,
+    "50_to_200": 0.8320139785946372,
+    "200_to_1000": 0.8458920148744461,
+    "over_1000": 0.8205375241001779
+   },
+   "log_loss": 0.30423246931969133
+  },
+  "known/trees unchanged": {
+   "all": 0.8312686594881858,
+   "after_tool": 0.633395592584855,
+   "first_50_pooled": 0.8564294330076647,
+   "by_position_pooled": {
+    "first_50": 0.8564294330076647,
+    "50_to_200": 0.8591173930092865,
+    "200_to_1000": 0.8577919601316358,
+    "over_1000": 0.8182751904465309
+   },
+   "log_loss": 0.3008218554227641
+  },
+  "known/trees normal fixed": {
+   "all": 0.8332645467625168,
+   "after_tool": 0.636447809819504,
+   "first_50_pooled": 0.8560017611844991,
+   "by_position_pooled": {
+    "first_50": 0.8560017611844991,
+    "50_to_200": 0.8615098246115022,
+    "200_to_1000": 0.8587624935629801,
+    "over_1000": 0.8185188912287992
+   },
+   "log_loss": 0.3002222292578733
+  },
+  "known/trees normal personal": {
+   "all": 0.8364162188068083,
+   "after_tool": 0.6465992698706112,
+   "first_50_pooled": 0.8288753776268655,
+   "by_position_pooled": {
+    "first_50": 0.8288753776268655,
+    "50_to_200": 0.8666470076613676,
+    "200_to_1000": 0.8696276014502401,
+    "over_1000": 0.8397054387168129
+   },
+   "log_loss": 0.28335173343805814
+  },
+  "known/trees normal scale and shift": {
+   "all": 0.8325463425200313,
+   "after_tool": 0.6365791736170172,
+   "first_50_pooled": 0.8573126219856784,
+   "by_position_pooled": {
+    "first_50": 0.8573126219856784,
+    "50_to_200": 0.8660344924404315,
+    "200_to_1000": 0.8638223193668572,
+    "over_1000": 0.8324032699105732
+   },
+   "log_loss": 0.28768165597913115
+  },
+  "known/trees hiding fixed": {
+   "all": 0.8273863725159257,
+   "after_tool": 0.6289666163619213,
+   "first_50_pooled": 0.8515128533474038,
+   "by_position_pooled": {
+    "first_50": 0.8515128533474038,
+    "50_to_200": 0.8608539057815616,
+    "200_to_1000": 0.8535463504958557,
+    "over_1000": 0.8220959217211187
+   },
+   "log_loss": 0.2996461792095803
+  },
+  "known/trees hiding personal": {
+   "all": 0.8307850945575279,
+   "after_tool": 0.6406679203291608,
+   "first_50_pooled": 0.8292641087816339,
+   "by_position_pooled": {
+    "first_50": 0.8292641087816339,
+    "50_to_200": 0.8635473932467257,
+    "200_to_1000": 0.8662601352862356,
+    "over_1000": 0.8391606484005325
+   },
+   "log_loss": 0.28439915592620996
+  },
+  "known/trees hiding scale and shift": {
+   "all": 0.8269995595770292,
+   "after_tool": 0.6282179158200392,
+   "first_50_pooled": 0.8546460206435809,
+   "by_position_pooled": {
+    "first_50": 0.8546460206435809,
+    "50_to_200": 0.8636281475703581,
+    "200_to_1000": 0.8594858025534409,
+    "over_1000": 0.8316176574206015
+   },
+   "log_loss": 0.2887540076253376
+  },
+  "known/own record table": {
+   "all": 0.7653769623552465,
+   "after_tool": 0.5132950065316355,
+   "first_50_pooled": 0.8219104998170761,
+   "by_position_pooled": {
+    "first_50": 0.8219104998170761,
+    "50_to_200": 0.8440191077035778,
+    "200_to_1000": 0.8422895251515787,
+    "over_1000": 0.7951777903888981
+   },
+   "log_loss": 0.31635355799180465
+  },
+  "hidden/trees unchanged": {
+   "all": 0.725061618139655,
+   "after_tool": 0.38716462666550555,
+   "first_50_pooled": 0.7618628434753905,
+   "by_position_pooled": {
+    "first_50": 0.7618628434753905,
+    "50_to_200": 0.7524361372197181,
+    "200_to_1000": 0.742234352283298,
+    "over_1000": 0.7380974840758214
+   },
+   "log_loss": 0.386242692923391
+  },
+  "hidden/trees normal fixed": {
+   "all": 0.7980644553207918,
+   "after_tool": 0.5469654045437309,
+   "first_50_pooled": 0.7989948061905323,
+   "by_position_pooled": {
+    "first_50": 0.7989948061905323,
+    "50_to_200": 0.8233508090427315,
+    "200_to_1000": 0.8211304678845468,
+    "over_1000": 0.803763738123531
+   },
+   "log_loss": 0.3239431350078915
+  },
+  "hidden/trees normal personal": {
+   "all": 0.8082514624068684,
+   "after_tool": 0.5747281646322526,
+   "first_50_pooled": 0.8049725251888128,
+   "by_position_pooled": {
+    "first_50": 0.8049725251888128,
+    "50_to_200": 0.8310830549968118,
+    "200_to_1000": 0.8481988722838985,
+    "over_1000": 0.8323728059299061
+   },
+   "log_loss": 0.2947750477109756
+  },
+  "hidden/trees normal scale and shift": {
+   "all": 0.7969810652793818,
+   "after_tool": 0.5438102259038585,
+   "first_50_pooled": 0.8130847394950997,
+   "by_position_pooled": {
+    "first_50": 0.8130847394950997,
+    "50_to_200": 0.8332173476646019,
+    "200_to_1000": 0.8377962675978617,
+    "over_1000": 0.8231628972894224
+   },
+   "log_loss": 0.30263040568067706
+  },
+  "hidden/trees hiding fixed": {
+   "all": 0.8110367382686835,
+   "after_tool": 0.5847397758767509,
+   "first_50_pooled": 0.8194457493817958,
+   "by_position_pooled": {
+    "first_50": 0.8194457493817958,
+    "50_to_200": 0.840807316982021,
+    "200_to_1000": 0.8400227830201337,
+    "over_1000": 0.8209489106878091
+   },
+   "log_loss": 0.3027404040013185
+  },
+  "hidden/trees hiding personal": {
+   "all": 0.8152154482780045,
+   "after_tool": 0.5970848118227601,
+   "first_50_pooled": 0.8032437670133085,
+   "by_position_pooled": {
+    "first_50": 0.8032437670133085,
+    "50_to_200": 0.8425597326427665,
+    "200_to_1000": 0.8566948570790648,
+    "over_1000": 0.8361829177981577
+   },
+   "log_loss": 0.2899887189500613
+  },
+  "hidden/trees hiding scale and shift": {
+   "all": 0.8104634731019756,
+   "after_tool": 0.5847236430081366,
+   "first_50_pooled": 0.8223842222445064,
+   "by_position_pooled": {
+    "first_50": 0.8223842222445064,
+    "50_to_200": 0.8443152636450417,
+    "200_to_1000": 0.8466846961599467,
+    "over_1000": 0.8276388098343698
+   },
+   "log_loss": 0.2955037160181146
+  },
+  "hidden/own record table": {
+   "all": 0.7454403259251264,
+   "after_tool": 0.4581941731919144,
+   "first_50_pooled": 0.7890652900998719,
+   "by_position_pooled": {
+    "first_50": 0.7890652900998719,
+    "50_to_200": 0.8197318904570682,
+    "200_to_1000": 0.8133146706133199,
+    "over_1000": 0.7915291760265762
+   },
+   "log_loss": 0.32719333326241506
+  },
+  "known/7 local trees": {
+   "all": 0.6938203984196086,
+   "after_tool": 0.4317961823066334,
+   "first_50_pooled": 0.49836415392430267,
+   "by_position_pooled": {
+    "first_50": 0.49836415392430267,
+    "50_to_200": 0.6037026210143875,
+    "200_to_1000": 0.7214252104095636,
+    "over_1000": 0.789686195650122
+   },
+   "log_loss": 0.4226755964381698
+  },
+  "hidden/7 local trees": {
+   "all": 0.6938203984196086,
+   "after_tool": 0.4317961823066334,
+   "first_50_pooled": 0.49836415392430267,
+   "by_position_pooled": {
+    "first_50": 0.49836415392430267,
+    "50_to_200": 0.6037026210143875,
+    "200_to_1000": 0.7214252104095636,
+    "over_1000": 0.789686195650122
+   },
+   "log_loss": 0.4226755964381698
+  }
+ },
+ "comparisons": {
+  "hidden/gru hiding personal minus gru normal fixed": {
+   "all": {
+    "difference": 0.040613179484026686,
+    "low": 0.029083581861690112,
+    "high": 0.05359073778126943,
+    "users": 29,
+    "users_better": 26
+   },
+   "after_tool": {
+    "difference": 0.09912407617425614,
+    "low": 0.07939576795199296,
+    "high": 0.11996281408349538,
+    "users": 29,
+    "users_better": 28
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/gru hiding personal minus gru unchanged": {
+   "all": {
+    "difference": 0.09966734893390457,
+    "low": 0.08188922041690232,
+    "high": 0.11890360976442328,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.219921148248957,
+    "low": 0.1884704441341806,
+    "high": 0.2534858364872868,
+    "users": 29,
+    "users_better": 29
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/gru hiding personal minus gru hiding fixed": {
+   "all": {
+    "difference": 0.006466779027703459,
+    "low": 0.0007377632972912452,
+    "high": 0.01214464318330795,
+    "users": 29,
+    "users_better": 21
+   },
+   "after_tool": {
+    "difference": 0.018282273234515114,
+    "low": 0.008802696235554398,
+    "high": 0.027730818048247088,
+    "users": 29,
+    "users_better": 24
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "hidden/gru hiding personal minus gru normal personal": {
+   "all": {
+    "difference": 0.018336418693011204,
+    "low": 0.01177321749642096,
+    "high": 0.025371121392023507,
+    "users": 29,
+    "users_better": 26
+   },
+   "after_tool": {
+    "difference": 0.04487410425393759,
+    "low": 0.03085483218051327,
+    "high": 0.060196254244909424,
+    "users": 29,
+    "users_better": 26
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/gru hiding personal minus gru hiding scale and shift": {
+   "all": {
+    "difference": 0.009516324353193231,
+    "low": 0.004304728160987914,
+    "high": 0.014784581801506349,
+    "users": 29,
+    "users_better": 23
+   },
+   "after_tool": {
+    "difference": 0.022690842545802604,
+    "low": 0.01246644639925993,
+    "high": 0.03302807990985471,
+    "users": 29,
+    "users_better": 25
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/gru hiding fixed minus gru normal fixed": {
+   "all": {
+    "difference": 0.03414640045632323,
+    "low": 0.024895396643079715,
+    "high": 0.0456583749693708,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.08084180293974103,
+    "low": 0.06436517228474584,
+    "high": 0.09843081122182375,
+    "users": 29,
+    "users_better": 28
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/gru normal fixed minus gru unchanged": {
+   "all": {
+    "difference": 0.059054169449877854,
+    "low": 0.047481509402618804,
+    "high": 0.07191583294251362,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.12079707207470086,
+    "low": 0.09793879219521459,
+    "high": 0.14440123285569442,
+    "users": 29,
+    "users_better": 28
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/gru normal personal minus gru unchanged": {
+   "all": {
+    "difference": 0.08133093024089334,
+    "low": 0.06748800275597937,
+    "high": 0.09587439087648368,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.1750470439950194,
+    "low": 0.15119073453317994,
+    "high": 0.20016600690347577,
+    "users": 29,
+    "users_better": 29
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/trees hiding personal minus trees normal fixed": {
+   "all": {
+    "difference": 0.01715099295721256,
+    "low": 0.009099698944653012,
+    "high": 0.025747420740745337,
+    "users": 29,
+    "users_better": 26
+   },
+   "after_tool": {
+    "difference": 0.05011940727902921,
+    "low": 0.03627228373133479,
+    "high": 0.06526225469697366,
+    "users": 29,
+    "users_better": 27
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/trees hiding personal minus trees unchanged": {
+   "all": {
+    "difference": 0.0901538301383494,
+    "low": 0.06784857022493382,
+    "high": 0.11451008581588257,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.2099201851572545,
+    "low": 0.17357387610901537,
+    "high": 0.24772833924245927,
+    "users": 29,
+    "users_better": 29
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/trees hiding personal minus trees hiding fixed": {
+   "all": {
+    "difference": 0.004178710009320769,
+    "low": -0.0006128573959199555,
+    "high": 0.008707242115910405,
+    "users": 29,
+    "users_better": 18
+   },
+   "after_tool": {
+    "difference": 0.012345035946009207,
+    "low": 0.004713222917464981,
+    "high": 0.019982925832785874,
+    "users": 29,
+    "users_better": 21
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "hidden/trees hiding personal minus trees normal personal": {
+   "all": {
+    "difference": 0.006963985871136102,
+    "low": 0.004302365922290716,
+    "high": 0.009692369850072687,
+    "users": 29,
+    "users_better": 25
+   },
+   "after_tool": {
+    "difference": 0.022356647190507336,
+    "low": 0.015721522750420703,
+    "high": 0.02910366839623397,
+    "users": 29,
+    "users_better": 26
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/trees hiding personal minus trees hiding scale and shift": {
+   "all": {
+    "difference": 0.004751975176028629,
+    "low": 0.00018472833480501878,
+    "high": 0.009184867006004835,
+    "users": 29,
+    "users_better": 20
+   },
+   "after_tool": {
+    "difference": 0.01236116881462353,
+    "low": 0.0053937372508814484,
+    "high": 0.01954781055455254,
+    "users": 29,
+    "users_better": 21
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/trees hiding fixed minus trees normal fixed": {
+   "all": {
+    "difference": 0.01297228294789179,
+    "low": 0.006713268884934337,
+    "high": 0.0202107903512306,
+    "users": 29,
+    "users_better": 25
+   },
+   "after_tool": {
+    "difference": 0.03777437133302,
+    "low": 0.02620128411089173,
+    "high": 0.049500766258527375,
+    "users": 29,
+    "users_better": 26
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/trees normal fixed minus trees unchanged": {
+   "all": {
+    "difference": 0.07300283718113686,
+    "low": 0.05127884564444568,
+    "high": 0.09639188503125154,
+    "users": 29,
+    "users_better": 28
+   },
+   "after_tool": {
+    "difference": 0.1598007778782253,
+    "low": 0.12062649764542627,
+    "high": 0.2011349671504037,
+    "users": 29,
+    "users_better": 27
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/trees normal personal minus trees unchanged": {
+   "all": {
+    "difference": 0.08318984426721329,
+    "low": 0.06202836673743679,
+    "high": 0.10641339477841923,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.18756353796674718,
+    "low": 0.1507833367437246,
+    "high": 0.22590475024139775,
+    "users": 29,
+    "users_better": 29
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/gru hiding personal minus trees hiding personal": {
+   "all": {
+    "difference": -0.005064717328648121,
+    "low": -0.013582770223840693,
+    "high": 0.0015073733420177943,
+    "users": 29,
+    "users_better": 13
+   },
+   "after_tool": {
+    "difference": -0.013091817820830319,
+    "low": -0.028133096509959103,
+    "high": 0.0006006055190020665,
+    "users": 29,
+    "users_better": 10
+   },
+   "rounds_better": 2,
+   "keep": false
+  },
+  "hidden/gru hiding personal minus 7 local trees": {
+   "all": {
+    "difference": 0.11633033252974759,
+    "low": 0.09147858282644226,
+    "high": 0.14187709107495158,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.15219681169529617,
+    "low": 0.12688046361101607,
+    "high": 0.1820334587878657,
+    "users": 29,
+    "users_better": 29
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "hidden/gru hiding personal minus own record table": {
+   "all": {
+    "difference": 0.06471040502422991,
+    "low": 0.046476075701019755,
+    "high": 0.08385102513641196,
+    "users": 29,
+    "users_better": 27
+   },
+   "after_tool": {
+    "difference": 0.12579882081001517,
+    "low": 0.09372638784440115,
+    "high": 0.1576514859745987,
+    "users": 29,
+    "users_better": 27
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "known/gru hiding personal minus gru normal fixed": {
+   "all": {
+    "difference": 0.004461889978462197,
+    "low": -0.0014924984365320103,
+    "high": 0.010289817273561054,
+    "users": 29,
+    "users_better": 19
+   },
+   "after_tool": {
+    "difference": 0.00956087214845915,
+    "low": -0.0016895969589345334,
+    "high": 0.02050832433867181,
+    "users": 29,
+    "users_better": 19
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "known/gru hiding personal minus gru unchanged": {
+   "all": {
+    "difference": 0.004349497202350943,
+    "low": -0.0016453484767436184,
+    "high": 0.010233930949903602,
+    "users": 29,
+    "users_better": 19
+   },
+   "after_tool": {
+    "difference": 0.00973587652076978,
+    "low": -0.0013881062303723072,
+    "high": 0.020613529056111354,
+    "users": 29,
+    "users_better": 19
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "known/gru hiding personal minus gru hiding fixed": {
+   "all": {
+    "difference": 0.004447750554379396,
+    "low": -0.0004727868661428197,
+    "high": 0.009322743861675397,
+    "users": 29,
+    "users_better": 18
+   },
+   "after_tool": {
+    "difference": 0.007282150628862164,
+    "low": -0.0044476393746532405,
+    "high": 0.01825756958126396,
+    "users": 29,
+    "users_better": 19
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "known/gru hiding personal minus gru normal personal": {
+   "all": {
+    "difference": -0.0011497127272227208,
+    "low": -0.002945687160186877,
+    "high": 0.000533499140762485,
+    "users": 29,
+    "users_better": 12
+   },
+   "after_tool": {
+    "difference": -0.0004858226745575532,
+    "low": -0.002959807629099065,
+    "high": 0.0020440252307556677,
+    "users": 29,
+    "users_better": 15
+   },
+   "rounds_better": 1,
+   "keep": false
+  },
+  "known/gru hiding personal minus gru hiding scale and shift": {
+   "all": {
+    "difference": 0.005200177391824867,
+    "low": 0.00024714380158690174,
+    "high": 0.010277121193333487,
+    "users": 29,
+    "users_better": 18
+   },
+   "after_tool": {
+    "difference": 0.008404663807020795,
+    "low": -0.0024045603209754914,
+    "high": 0.018247534519974788,
+    "users": 29,
+    "users_better": 19
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "known/gru hiding fixed minus gru normal fixed": {
+   "all": {
+    "difference": 1.4139424082800663e-05,
+    "low": -0.0030424044259834623,
+    "high": 0.002850027625633613,
+    "users": 29,
+    "users_better": 14
+   },
+   "after_tool": {
+    "difference": 0.002278721519596985,
+    "low": -0.0017676403250636993,
+    "high": 0.00650998278397842,
+    "users": 29,
+    "users_better": 19
+   },
+   "rounds_better": 2,
+   "keep": false
+  },
+  "known/gru normal fixed minus gru unchanged": {
+   "all": {
+    "difference": -0.00011239277611125329,
+    "low": -0.00031494410130794494,
+    "high": 4.998146003371856e-05,
+    "users": 29,
+    "users_better": 12
+   },
+   "after_tool": {
+    "difference": 0.0001750043723106322,
+    "low": -0.00022242419124547194,
+    "high": 0.0006730711737359528,
+    "users": 29,
+    "users_better": 13
+   },
+   "rounds_better": 2,
+   "keep": false
+  },
+  "known/gru normal personal minus gru unchanged": {
+   "all": {
+    "difference": 0.005499209929573664,
+    "low": 0.00019924880753763882,
+    "high": 0.010725422872302324,
+    "users": 29,
+    "users_better": 18
+   },
+   "after_tool": {
+    "difference": 0.010221699195327335,
+    "low": -0.0002023129647995674,
+    "high": 0.020666615123991837,
+    "users": 29,
+    "users_better": 21
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "known/trees hiding personal minus trees normal fixed": {
+   "all": {
+    "difference": -0.0024794522049890228,
+    "low": -0.0067915272276888984,
+    "high": 0.0014417586186665557,
+    "users": 29,
+    "users_better": 14
+   },
+   "after_tool": {
+    "difference": 0.004220110509656914,
+    "low": -0.0033485826797760216,
+    "high": 0.012883646020269474,
+    "users": 29,
+    "users_better": 14
+   },
+   "rounds_better": 1,
+   "keep": false
+  },
+  "known/trees hiding personal minus trees unchanged": {
+   "all": {
+    "difference": -0.00048356493065788937,
+    "low": -0.005438871362014277,
+    "high": 0.0040551261521022085,
+    "users": 29,
+    "users_better": 15
+   },
+   "after_tool": {
+    "difference": 0.007272327744305878,
+    "low": -0.0005739760165264788,
+    "high": 0.016290306083794937,
+    "users": 29,
+    "users_better": 18
+   },
+   "rounds_better": 3,
+   "keep": false
+  },
+  "known/trees hiding personal minus trees hiding fixed": {
+   "all": {
+    "difference": 0.003398722041602183,
+    "low": -0.00197035262804016,
+    "high": 0.008450900188593,
+    "users": 29,
+    "users_better": 19
+   },
+   "after_tool": {
+    "difference": 0.011701303967239552,
+    "low": 0.005544101775538132,
+    "high": 0.018508928591791693,
+    "users": 29,
+    "users_better": 20
+   },
+   "rounds_better": 4,
+   "keep": false
+  },
+  "known/trees hiding personal minus trees normal personal": {
+   "all": {
+    "difference": -0.0056311242492803155,
+    "low": -0.00937857776807921,
+    "high": -0.002375994733057679,
+    "users": 29,
+    "users_better": 6
+   },
+   "after_tool": {
+    "difference": -0.005931349541450372,
+    "low": -0.010607862224280588,
+    "high": -0.001159754768892508,
+    "users": 29,
+    "users_better": 8
+   },
+   "rounds_better": 1,
+   "keep": false
+  },
+  "known/trees hiding personal minus trees hiding scale and shift": {
+   "all": {
+    "difference": 0.0037855349804987743,
+    "low": -0.0010025586274289653,
+    "high": 0.00827932286070893,
+    "users": 29,
+    "users_better": 21
+   },
+   "after_tool": {
+    "difference": 0.012450004509121704,
+    "low": 0.006036645951453987,
+    "high": 0.019683826504828483,
+    "users": 29,
+    "users_better": 20
+   },
+   "rounds_better": 4,
+   "keep": false
+  },
+  "known/trees hiding fixed minus trees normal fixed": {
+   "all": {
+    "difference": -0.005878174246591206,
+    "low": -0.009477514580383053,
+    "high": -0.0025311857947952943,
+    "users": 29,
+    "users_better": 4
+   },
+   "after_tool": {
+    "difference": -0.007481193457582639,
+    "low": -0.015145093792387192,
+    "high": 0.0005539668170662347,
+    "users": 29,
+    "users_better": 11
+   },
+   "rounds_better": 0,
+   "keep": false
+  },
+  "known/trees normal fixed minus trees unchanged": {
+   "all": {
+    "difference": 0.0019958872743311333,
+    "low": 0.00022492006696310702,
+    "high": 0.003857053186136473,
+    "users": 29,
+    "users_better": 14
+   },
+   "after_tool": {
+    "difference": 0.0030522172346489638,
+    "low": -0.002147742811612846,
+    "high": 0.00835269494447597,
+    "users": 29,
+    "users_better": 12
+   },
+   "rounds_better": 4,
+   "keep": false
+  },
+  "known/trees normal personal minus trees unchanged": {
+   "all": {
+    "difference": 0.0051475593186224265,
+    "low": 0.0005603866328373447,
+    "high": 0.009973883186436138,
+    "users": 29,
+    "users_better": 18
+   },
+   "after_tool": {
+    "difference": 0.01320367728575625,
+    "low": 0.005636092560204554,
+    "high": 0.021545767838483474,
+    "users": 29,
+    "users_better": 22
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "known/gru hiding personal minus trees hiding personal": {
+   "all": {
+    "difference": 0.006452491149190458,
+    "low": 0.0014458025826582753,
+    "high": 0.011227626050648299,
+    "users": 29,
+    "users_better": 22
+   },
+   "after_tool": {
+    "difference": 0.006333550932841044,
+    "low": -0.006282535919509671,
+    "high": 0.018655139623738225,
+    "users": 29,
+    "users_better": 22
+   },
+   "rounds_better": 4,
+   "keep": true
+  },
+  "known/gru hiding personal minus 7 local trees": {
+   "all": {
+    "difference": 0.14341718728710984,
+    "low": 0.11381199000962447,
+    "high": 0.1728813297080653,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.2152052889553684,
+    "low": 0.18043059003507078,
+    "high": 0.2511119535492919,
+    "users": 29,
+    "users_better": 29
+   },
+   "rounds_better": 5,
+   "keep": true
+  },
+  "known/gru hiding personal minus own record table": {
+   "all": {
+    "difference": 0.07186062335147168,
+    "low": 0.05711174158473961,
+    "high": 0.08863876915932589,
+    "users": 29,
+    "users_better": 29
+   },
+   "after_tool": {
+    "difference": 0.13370646473036638,
+    "low": 0.109903261677851,
+    "high": 0.15868367245330423,
+    "users": 29,
+    "users_better": 28
+   },
+   "rounds_better": 5,
+   "keep": true
+  }
+ }
+}
